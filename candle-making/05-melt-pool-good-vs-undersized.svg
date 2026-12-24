@@ -1,0 +1,32 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">Full Melt Pool vs Undersized Pool</text>
+  <path d="M108 66 l6 7 l11 -13" fill="none" stroke="#3E9B6B" stroke-width="3"/>
+  <text x="196" y="74" text-anchor="middle" font-size="15" font-weight="bold" fill="#3E9B6B">Full melt pool</text>
+  <line x1="440" y1="62" x2="452" y2="74" stroke="#C4683A" stroke-width="3"/>
+  <line x1="452" y1="62" x2="440" y2="74" stroke="#C4683A" stroke-width="3"/>
+  <text x="536" y="74" text-anchor="middle" font-size="15" font-weight="bold" fill="#C4683A">Undersized pool</text>
+  <path d="M72 196 V330 Q72 338 80 338 H300 Q308 338 308 330 V196 Z" fill="#D4AF37"/>
+  <rect x="72" y="178" width="236" height="18" fill="#C4683A"/>
+  <line x1="190" y1="335" x2="190" y2="160" stroke="#111827" stroke-width="4"/>
+  <path d="M70 110 V330 Q70 340 80 340 H300 Q310 340 310 330 V110" fill="none" stroke="#374151" stroke-width="3"/>
+  <path d="M190 120 C208.9 138.9 206.8 162 190 162 C173.2 162 171.1 138.9 190 120 Z" fill="#C4683A"/>
+  <path d="M190 141 C199.45 150.45 198.4 162 190 162 C181.6 162 180.55 150.45 190 141 Z" fill="#D4AF37"/>
+  <line x1="76" y1="187" x2="110" y2="187" stroke="#FFFFFF" stroke-width="2"/>
+  <polygon points="74.0,187.0 82.0,182.6 82.0,191.4" fill="#FFFFFF"/>
+  <line x1="270" y1="187" x2="304" y2="187" stroke="#FFFFFF" stroke-width="2"/>
+  <polygon points="306.0,187.0 298.0,191.4 298.0,182.6" fill="#FFFFFF"/>
+  <path d="M412 178 V330 Q412 338 420 338 H640 Q648 338 648 330 V178 Z" fill="#D4AF37"/>
+  <rect x="500" y="176" width="60" height="30" fill="#FFFFFF"/>
+  <path d="M500 205 V255 Q500 272 530 272 Q560 272 560 255 V205 Z" fill="#C4683A"/>
+  <line x1="530" y1="335" x2="530" y2="190" stroke="#111827" stroke-width="4"/>
+  <path d="M410 110 V330 Q410 340 420 340 H640 Q650 340 650 330 V110" fill="none" stroke="#374151" stroke-width="3"/>
+  <path d="M530 156 C546.2 172.2 544.4 192 530 192 C515.6 192 513.8 172.2 530 156 Z" fill="#C4683A"/>
+  <path d="M530 174 C538.1 182.1 537.2 192 530 192 C522.8 192 521.9 182.1 530 174 Z" fill="#D4AF37"/>
+  <text x="455" y="240" text-anchor="middle" font-size="11" fill="#111827">wax ring</text>
+  <text x="605" y="240" text-anchor="middle" font-size="11" fill="#111827">wax ring</text>
+  <text x="190" y="366" text-anchor="middle" font-size="12" fill="#374151">Reaches both glass walls at a</text>
+  <text x="190" y="382" text-anchor="middle" font-size="12" fill="#374151">shallow, even depth.</text>
+  <text x="530" y="366" text-anchor="middle" font-size="12" fill="#374151">Narrow, deep well. The thick memory ring</text>
+  <text x="530" y="382" text-anchor="middle" font-size="12" fill="#374151">climbing both sides will turn into a tunnel.</text>
+</svg>

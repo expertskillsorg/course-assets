@@ -1,0 +1,53 @@
+<svg viewBox="0 0 720 440" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="440" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">What a Brand Checks Before Replying</text>
+  <path d="M232 66 H222 V344 H232" fill="none" stroke="#D4AF37" stroke-width="3"/>
+  <text x="120" y="198" text-anchor="middle" font-size="13" fill="#374151">Reviewed in</text>
+  <text x="120" y="222" text-anchor="middle" font-size="18" font-weight="bold" fill="#141B5C">60 seconds</text>
+  <rect x="560" y="66" width="136" height="278" rx="8" fill="#C4683A"/>
+  <text x="628" y="202" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">PASS</text>
+  <text x="628" y="222" text-anchor="middle" font-size="12" fill="#FFFFFF">no reply</text>
+  <rect x="250" y="66" width="220" height="38" rx="6" fill="#1E2A8E"/>
+  <text x="360" y="90" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">1. Profile quality</text>
+  <line x1="472" y1="85" x2="549.0" y2="85.0" stroke="#C4683A" stroke-width="2.5"/>
+  <polygon points="557.0,85.0 547.0,90.5 547.0,79.5" fill="#C4683A"/>
+  <text x="512" y="79" text-anchor="middle" font-size="11" font-weight="bold" fill="#C4683A">no</text>
+  <line x1="360" y1="104" x2="360.0" y2="118.0" stroke="#3E9B6B" stroke-width="2.5"/>
+  <polygon points="360.0,125.0 355.1,116.0 364.9,116.0" fill="#3E9B6B"/>
+  <text x="372" y="119" font-size="11" font-weight="bold" fill="#3E9B6B">yes</text>
+  <rect x="250" y="126" width="220" height="38" rx="6" fill="#1E2A8E"/>
+  <text x="360" y="150" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">2. Media kit completeness</text>
+  <line x1="472" y1="145" x2="549.0" y2="145.0" stroke="#C4683A" stroke-width="2.5"/>
+  <polygon points="557.0,145.0 547.0,150.5 547.0,139.5" fill="#C4683A"/>
+  <text x="512" y="139" text-anchor="middle" font-size="11" font-weight="bold" fill="#C4683A">no</text>
+  <line x1="360" y1="164" x2="360.0" y2="178.0" stroke="#3E9B6B" stroke-width="2.5"/>
+  <polygon points="360.0,185.0 355.1,176.0 364.9,176.0" fill="#3E9B6B"/>
+  <text x="372" y="179" font-size="11" font-weight="bold" fill="#3E9B6B">yes</text>
+  <rect x="250" y="186" width="220" height="38" rx="6" fill="#1E2A8E"/>
+  <text x="360" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">3. Engagement rate</text>
+  <line x1="472" y1="205" x2="549.0" y2="205.0" stroke="#C4683A" stroke-width="2.5"/>
+  <polygon points="557.0,205.0 547.0,210.5 547.0,199.5" fill="#C4683A"/>
+  <text x="512" y="199" text-anchor="middle" font-size="11" font-weight="bold" fill="#C4683A">no</text>
+  <line x1="360" y1="224" x2="360.0" y2="238.0" stroke="#3E9B6B" stroke-width="2.5"/>
+  <polygon points="360.0,245.0 355.1,236.0 364.9,236.0" fill="#3E9B6B"/>
+  <text x="372" y="239" font-size="11" font-weight="bold" fill="#3E9B6B">yes</text>
+  <rect x="250" y="246" width="220" height="38" rx="6" fill="#1E2A8E"/>
+  <text x="360" y="270" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">4. Content-niche fit</text>
+  <line x1="472" y1="265" x2="549.0" y2="265.0" stroke="#C4683A" stroke-width="2.5"/>
+  <polygon points="557.0,265.0 547.0,270.5 547.0,259.5" fill="#C4683A"/>
+  <text x="512" y="259" text-anchor="middle" font-size="11" font-weight="bold" fill="#C4683A">no</text>
+  <line x1="360" y1="284" x2="360.0" y2="298.0" stroke="#3E9B6B" stroke-width="2.5"/>
+  <polygon points="360.0,305.0 355.1,296.0 364.9,296.0" fill="#3E9B6B"/>
+  <text x="372" y="299" font-size="11" font-weight="bold" fill="#3E9B6B">yes</text>
+  <rect x="250" y="306" width="220" height="38" rx="6" fill="#1E2A8E"/>
+  <text x="360" y="330" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">5. Clear contact</text>
+  <line x1="472" y1="325" x2="549.0" y2="325.0" stroke="#C4683A" stroke-width="2.5"/>
+  <polygon points="557.0,325.0 547.0,330.5 547.0,319.5" fill="#C4683A"/>
+  <text x="512" y="319" text-anchor="middle" font-size="11" font-weight="bold" fill="#C4683A">no</text>
+  <line x1="360" y1="344" x2="360.0" y2="358.0" stroke="#3E9B6B" stroke-width="2.5"/>
+  <polygon points="360.0,365.0 355.1,356.0 364.9,356.0" fill="#3E9B6B"/>
+  <text x="372" y="359" font-size="11" font-weight="bold" fill="#3E9B6B">yes</text>
+  <rect x="250" y="366" width="220" height="38" rx="6" fill="#3E9B6B"/>
+  <text x="360" y="391" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">REPLY</text>
+  <text x="360" y="428" text-anchor="middle" font-size="12" fill="#374151">Your whole media kit exists to answer these five questions in one glance.</text>
+</svg>

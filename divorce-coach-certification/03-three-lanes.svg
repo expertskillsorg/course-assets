@@ -1,0 +1,52 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">Stay in the Coaching Lane</text>
+  <rect x="20" y="56" width="210" height="250" rx="8" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+  <rect x="20" y="56" width="210" height="52" rx="8" fill="#1E2A8E"/>
+  <text x="125" y="78" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">LEGAL LANE</text>
+  <text x="125" y="96" text-anchor="middle" font-size="11" fill="#FFFFFF">belongs to the attorney</text>
+  <text x="125" y="130" text-anchor="middle" font-size="11" font-weight="bold" fill="#141B5C">Only they may:</text>
+  <text x="125" y="156" text-anchor="middle" font-size="11" fill="#374151">Interpret the law</text>
+  <text x="125" y="183" text-anchor="middle" font-size="11" fill="#374151">Predict how a judge will rule</text>
+  <text x="125" y="210" text-anchor="middle" font-size="11" fill="#374151">Recommend a settlement</text>
+  <text x="125" y="237" text-anchor="middle" font-size="11" fill="#374151">Draft or edit a</text>
+  <text x="125" y="252" text-anchor="middle" font-size="11" fill="#374151">legal agreement</text>
+  <rect x="490" y="56" width="210" height="250" rx="8" fill="#FFFFFF" stroke="#C4683A" stroke-width="2"/>
+  <rect x="490" y="56" width="210" height="52" rx="8" fill="#C4683A"/>
+  <text x="595" y="78" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">FINANCIAL LANE</text>
+  <text x="595" y="96" text-anchor="middle" font-size="11" fill="#FFFFFF">belongs to the financial pro</text>
+  <text x="595" y="130" text-anchor="middle" font-size="11" font-weight="bold" fill="#141B5C">Only they may:</text>
+  <text x="595" y="156" text-anchor="middle" font-size="11" fill="#374151">Recommend how to</text>
+  <text x="595" y="171" text-anchor="middle" font-size="11" fill="#374151">divide assets</text>
+  <text x="595" y="198" text-anchor="middle" font-size="11" fill="#374151">Advise how to handle taxes</text>
+  <text x="595" y="225" text-anchor="middle" font-size="11" fill="#374151">Say what support figure</text>
+  <text x="595" y="240" text-anchor="middle" font-size="11" fill="#374151">to accept</text>
+  <text x="595" y="267" text-anchor="middle" font-size="11" fill="#374151">Advise how to invest</text>
+  <text x="595" y="282" text-anchor="middle" font-size="11" fill="#374151">a settlement</text>
+  <rect x="250" y="56" width="220" height="250" rx="8" fill="#D4AF37"/>
+  <text x="360" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#141B5C">COACHING LANE</text>
+  <text x="360" y="104" text-anchor="middle" font-size="12" fill="#141B5C">you stay here</text>
+  <text x="360" y="138" text-anchor="middle" font-size="12" font-weight="bold" fill="#141B5C">Help the client:</text>
+  <text x="360" y="160" text-anchor="middle" font-size="12" fill="#111827">think clearly</text>
+  <text x="360" y="180" text-anchor="middle" font-size="12" fill="#111827">make their own decisions</text>
+  <text x="360" y="200" text-anchor="middle" font-size="12" fill="#111827">take action</text>
+  <line x1="280" y1="222" x2="440" y2="222" stroke="#141B5C" stroke-width="1"/>
+  <text x="360" y="244" text-anchor="middle" font-size="12" fill="#141B5C">When a question crosses</text>
+  <text x="360" y="260" text-anchor="middle" font-size="12" fill="#141B5C">a line, notice it and</text>
+  <text x="360" y="276" text-anchor="middle" font-size="12" fill="#141B5C">hand it off.</text>
+  <line x1="250" y1="180" x2="240" y2="180" stroke="#141B5C" stroke-width="3"/>
+  <polygon points="232,180 242.5,174.9 242.5,185.1" fill="#141B5C"/>
+  <line x1="470" y1="180" x2="480" y2="180" stroke="#141B5C" stroke-width="3"/>
+  <polygon points="488,180 477.5,185.1 477.5,174.9" fill="#141B5C"/>
+  <line x1="360" y1="306" x2="360" y2="316" stroke="#141B5C" stroke-width="3"/>
+  <polygon points="360,324 354.9,313.5 365.1,313.5" fill="#141B5C"/>
+  <rect x="20" y="326" width="680" height="80" rx="8" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+  <rect x="20" y="326" width="210" height="80" rx="8" fill="#3E9B6B"/>
+  <text x="125" y="360" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">THERAPY LANE</text>
+  <text x="125" y="380" text-anchor="middle" font-size="11" fill="#FFFFFF">belongs to the therapist</text>
+  <text x="465" y="350" text-anchor="middle" font-size="11" font-weight="bold" fill="#141B5C">Only they may:</text>
+  <text x="330" y="380" text-anchor="middle" font-size="11" fill="#374151">Diagnose a mental-</text>
+  <text x="330" y="395" text-anchor="middle" font-size="11" fill="#374151">health condition</text>
+  <text x="465" y="387" text-anchor="middle" font-size="11" fill="#374151">Treat trauma</text>
+  <text x="610" y="387" text-anchor="middle" font-size="11" fill="#374151">Work to heal the past</text>
+</svg>

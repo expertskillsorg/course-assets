@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 460" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="460" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">Cost to Make One 8oz Candle</text>
+  <rect x="170" y="371.94" width="110" height="28.06" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="284" y1="385.96999999999997" x2="322" y2="385.96999999999997" stroke="#374151" stroke-width="1"/>
+  <text x="330" y="390.96999999999997" font-size="13" font-weight="bold" fill="#111827">Wax</text>
+  <text x="540" y="390.96999999999997" text-anchor="end" font-size="13" font-weight="bold" fill="#111827">$0.61</text>
+  <rect x="170" y="327.78" width="110" height="44.16" fill="#141B5C" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="284" y1="349.85999999999996" x2="322" y2="349.85999999999996" stroke="#374151" stroke-width="1"/>
+  <text x="330" y="354.85999999999996" font-size="13" font-weight="bold" fill="#111827">Fragrance</text>
+  <text x="540" y="354.85999999999996" text-anchor="end" font-size="13" font-weight="bold" fill="#111827">$0.96</text>
+  <rect x="170" y="318.58" width="110" height="9.200000000000001" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="284" y1="323.18" x2="322" y2="323.18" stroke="#374151" stroke-width="1"/>
+  <text x="330" y="328.18" font-size="13" font-weight="bold" fill="#111827">Wick</text>
+  <text x="540" y="328.18" text-anchor="end" font-size="13" font-weight="bold" fill="#111827">$0.20</text>
+  <rect x="170" y="231.18" width="110" height="87.39999999999999" fill="#141B5C" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="284" y1="274.88" x2="322" y2="274.88" stroke="#374151" stroke-width="1"/>
+  <text x="330" y="279.88" font-size="13" font-weight="bold" fill="#111827">Vessel</text>
+  <text x="540" y="279.88" text-anchor="end" font-size="13" font-weight="bold" fill="#111827">$1.90</text>
+  <rect x="170" y="192.08" width="110" height="39.1" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="284" y1="211.63000000000002" x2="322" y2="211.63000000000002" stroke="#374151" stroke-width="1"/>
+  <text x="330" y="216.63000000000002" font-size="13" font-weight="bold" fill="#111827">Label and packaging</text>
+  <text x="540" y="216.63000000000002" text-anchor="end" font-size="13" font-weight="bold" fill="#111827">$0.85</text>
+  <rect x="170" y="123.08000000000001" width="110" height="69" fill="#D4AF37" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="284" y1="157.58" x2="322" y2="157.58" stroke="#374151" stroke-width="1"/>
+  <text x="330" y="162.58" font-size="13" font-weight="bold" fill="#111827">Labor</text>
+  <text x="540" y="162.58" text-anchor="end" font-size="13" font-weight="bold" fill="#111827">$1.50</text>
+  <rect x="170" y="100.08000000000001" width="110" height="23" fill="#C4683A" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="284" y1="111.58000000000001" x2="322" y2="111.58000000000001" stroke="#374151" stroke-width="1"/>
+  <text x="330" y="116.58000000000001" font-size="13" font-weight="bold" fill="#111827">Overhead</text>
+  <text x="540" y="116.58000000000001" text-anchor="end" font-size="13" font-weight="bold" fill="#111827">$0.50</text>
+  <path d="M160 400 H150 V194.08 H160" fill="none" stroke="#1E2A8E" stroke-width="2"/>
+  <text x="82" y="296.04" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E2A8E">Materials</text>
+  <text x="82" y="316.04" text-anchor="middle" font-size="15" font-weight="bold" fill="#1E2A8E">$4.52</text>
+  <path d="M160 190.08 H150 V100.08000000000001 H160" fill="none" stroke="#C4683A" stroke-width="2"/>
+  <text x="82" y="134.08" text-anchor="middle" font-size="13" font-weight="bold" fill="#C4683A">Labor and</text>
+  <text x="82" y="150.08" text-anchor="middle" font-size="13" font-weight="bold" fill="#C4683A">overhead</text>
+  <text x="82" y="170.08" text-anchor="middle" font-size="15" font-weight="bold" fill="#C4683A">$2.00</text>
+  <rect x="576" y="200" width="120" height="80" rx="8" fill="#D4AF37"/>
+  <text x="636" y="232" text-anchor="middle" font-size="14" font-weight="bold" fill="#141B5C">Total COGS</text>
+  <text x="636" y="260" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">$6.52</text>
+  <text x="360" y="438" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Materials $4.52 + labor and overhead $2.00 = $6.52 COGS</text>
+</svg>

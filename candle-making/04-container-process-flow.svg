@@ -1,0 +1,45 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">The Container Candle Method</text>
+  <text x="360" y="64" text-anchor="middle" font-size="13" fill="#374151">Five stages, end to end. Each stage feeds the next.</text>
+  <rect x="32" y="130" width="112" height="140" rx="8" fill="#1E2A8E"/>
+  <circle cx="88" cy="130" r="17" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="88" y="135" text-anchor="middle" font-size="15" font-weight="bold" fill="#141B5C">1</text>
+  <text x="88" y="178" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Prep and wick</text>
+  <text x="88" y="204" text-anchor="middle" font-size="11" fill="#FFFFFF">Clean and dry</text>
+  <text x="88" y="220" text-anchor="middle" font-size="11" fill="#FFFFFF">the jar, then fix</text>
+  <text x="88" y="236" text-anchor="middle" font-size="11" fill="#FFFFFF">the wick tab</text>
+  <line x1="146" y1="200" x2="157.0" y2="200.0" stroke="#D4AF37" stroke-width="4"/>
+  <polygon points="166.0,200.0 155.0,206.1 155.0,193.9" fill="#D4AF37"/>
+  <rect x="168" y="130" width="112" height="140" rx="8" fill="#1E2A8E"/>
+  <circle cx="224" cy="130" r="17" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="224" y="135" text-anchor="middle" font-size="15" font-weight="bold" fill="#141B5C">2</text>
+  <text x="224" y="178" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Melt the wax</text>
+  <text x="224" y="204" text-anchor="middle" font-size="11" fill="#FFFFFF">Weigh everything</text>
+  <text x="224" y="220" text-anchor="middle" font-size="11" fill="#FFFFFF">before you start</text>
+  <line x1="282" y1="200" x2="293.0" y2="200.0" stroke="#D4AF37" stroke-width="4"/>
+  <polygon points="302.0,200.0 291.0,206.1 291.0,193.9" fill="#D4AF37"/>
+  <rect x="304" y="130" width="112" height="140" rx="8" fill="#1E2A8E"/>
+  <circle cx="360" cy="130" r="17" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="360" y="135" text-anchor="middle" font-size="15" font-weight="bold" fill="#141B5C">3</text>
+  <text x="360" y="178" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Add fragrance</text>
+  <text x="360" y="204" text-anchor="middle" font-size="11" fill="#FFFFFF">At the right</text>
+  <text x="360" y="220" text-anchor="middle" font-size="11" fill="#FFFFFF">temperature</text>
+  <line x1="418" y1="200" x2="429.0" y2="200.0" stroke="#D4AF37" stroke-width="4"/>
+  <polygon points="438.0,200.0 427.0,206.1 427.0,193.9" fill="#D4AF37"/>
+  <rect x="440" y="130" width="112" height="140" rx="8" fill="#1E2A8E"/>
+  <circle cx="496" cy="130" r="17" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="496" y="135" text-anchor="middle" font-size="15" font-weight="bold" fill="#141B5C">4</text>
+  <text x="496" y="178" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Pour</text>
+  <text x="496" y="204" text-anchor="middle" font-size="11" fill="#FFFFFF">Directly into</text>
+  <text x="496" y="220" text-anchor="middle" font-size="11" fill="#FFFFFF">the vessel</text>
+  <line x1="554" y1="200" x2="565.0" y2="200.0" stroke="#D4AF37" stroke-width="4"/>
+  <polygon points="574.0,200.0 563.0,206.1 563.0,193.9" fill="#D4AF37"/>
+  <rect x="576" y="130" width="112" height="140" rx="8" fill="#3E9B6B"/>
+  <circle cx="632" cy="130" r="17" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="632" y="135" text-anchor="middle" font-size="15" font-weight="bold" fill="#141B5C">5</text>
+  <text x="632" y="178" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Let it set</text>
+  <text x="632" y="204" text-anchor="middle" font-size="11" fill="#FFFFFF">Undisturbed</text>
+  <text x="360" y="318" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Each step exists to prevent a specific defect, so the order is not optional.</text>
+  <text x="360" y="346" text-anchor="middle" font-size="12" fill="#374151">In this lesson you follow the method for a single vanilla soy jar.</text>
+</svg>

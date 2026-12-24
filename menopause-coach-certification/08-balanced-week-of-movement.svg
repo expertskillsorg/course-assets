@@ -1,0 +1,62 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">A Balanced Week of Movement</text>
+  <rect x="26" y="92" width="92" height="124" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="26" y="58" width="92" height="34" fill="#141B5C"/>
+  <text x="72" y="81" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Mon</text>
+  <rect x="32" y="100" width="80" height="52" rx="6" fill="#1E2A8E"/>
+  <text x="72" y="131" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Strength</text>
+  <rect x="32" y="156" width="80" height="52" rx="6" fill="#C4683A"/>
+  <text x="72" y="187" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Cardio</text>
+  <rect x="122" y="92" width="92" height="124" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="122" y="58" width="92" height="34" fill="#141B5C"/>
+  <text x="168" y="81" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Tue</text>
+  <rect x="128" y="100" width="80" height="52" rx="6" fill="#C4683A"/>
+  <text x="168" y="131" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Cardio</text>
+  <rect x="128" y="156" width="80" height="52" rx="6" fill="#3E9B6B"/>
+  <text x="168" y="187" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Mobility</text>
+  <rect x="218" y="92" width="92" height="124" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="218" y="58" width="92" height="34" fill="#141B5C"/>
+  <text x="264" y="81" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Wed</text>
+  <rect x="224" y="100" width="80" height="108" rx="6" fill="#D4AF37"/>
+  <text x="264" y="159" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Rest</text>
+  <rect x="314" y="92" width="92" height="124" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="314" y="58" width="92" height="34" fill="#141B5C"/>
+  <text x="360" y="81" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Thu</text>
+  <rect x="320" y="100" width="80" height="52" rx="6" fill="#1E2A8E"/>
+  <text x="360" y="131" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Strength</text>
+  <rect x="320" y="156" width="80" height="52" rx="6" fill="#C4683A"/>
+  <text x="360" y="187" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Cardio</text>
+  <rect x="410" y="92" width="92" height="124" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="410" y="58" width="92" height="34" fill="#141B5C"/>
+  <text x="456" y="81" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Fri</text>
+  <rect x="416" y="100" width="80" height="52" rx="6" fill="#C4683A"/>
+  <text x="456" y="131" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Cardio</text>
+  <rect x="416" y="156" width="80" height="52" rx="6" fill="#3E9B6B"/>
+  <text x="456" y="187" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Mobility</text>
+  <rect x="506" y="92" width="92" height="124" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="506" y="58" width="92" height="34" fill="#141B5C"/>
+  <text x="552" y="81" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Sat</text>
+  <rect x="512" y="100" width="80" height="108" rx="6" fill="#C4683A"/>
+  <text x="552" y="159" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Cardio</text>
+  <rect x="602" y="92" width="92" height="124" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="602" y="58" width="92" height="34" fill="#141B5C"/>
+  <text x="648" y="81" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Sun</text>
+  <rect x="608" y="100" width="80" height="108" rx="6" fill="#D4AF37"/>
+  <text x="648" y="159" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Rest</text>
+  <text x="26" y="246" text-anchor="start" font-size="11" font-weight="bold" fill="#374151">COLOR KEY</text>
+  <rect x="40" y="258" width="22" height="22" rx="4" fill="#1E2A8E"/>
+  <text x="72" y="268" text-anchor="start" font-size="13" font-weight="bold" fill="#141B5C">Strength</text>
+  <text x="72" y="284" text-anchor="start" font-size="11" fill="#374151">two or so sessions that challenge the muscles</text>
+  <rect x="376" y="258" width="22" height="22" rx="4" fill="#C4683A"/>
+  <text x="408" y="268" text-anchor="start" font-size="13" font-weight="bold" fill="#141B5C">Cardio</text>
+  <text x="408" y="284" text-anchor="start" font-size="11" fill="#374151">lifts the heart rate, spread across most days</text>
+  <rect x="40" y="308" width="22" height="22" rx="4" fill="#3E9B6B"/>
+  <text x="72" y="318" text-anchor="start" font-size="13" font-weight="bold" fill="#141B5C">Mobility and balance</text>
+  <text x="72" y="334" text-anchor="start" font-size="11" fill="#374151">gentler work like stretching or yoga</text>
+  <rect x="376" y="308" width="22" height="22" rx="4" fill="#D4AF37"/>
+  <text x="408" y="318" text-anchor="start" font-size="13" font-weight="bold" fill="#141B5C">Rest</text>
+  <text x="408" y="334" text-anchor="start" font-size="11" fill="#374151">recovery days: part of the plan</text>
+  <text x="360" y="372" text-anchor="middle" font-size="12" fill="#111827">Two strength days, cardio on most days, mobility and balance days, two rest days.</text>
+  <text x="360" y="396" text-anchor="middle" font-size="11" fill="#374151">One general picture, not a program. Each client finds her own version.</text>
+</svg>

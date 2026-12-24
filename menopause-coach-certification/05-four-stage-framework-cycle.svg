@@ -1,0 +1,26 @@
+<svg viewBox="0 0 720 444" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="444" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">The Four-Stage Coaching Framework</text>
+  <path d="M435,96 Q570,96 570.0,199.0" fill="none" stroke="#1E2A8E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="570.0,208.0 564.0,196.0 576.0,196.0" fill="#1E2A8E"/>
+  <path d="M570,264 Q570,376 444.0,376.0" fill="none" stroke="#1E2A8E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="435.0,376.0 447.0,370.0 447.0,382.0" fill="#1E2A8E"/>
+  <path d="M285,376 Q150,376 150.0,273.0" fill="none" stroke="#1E2A8E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="150.0,264.0 156.0,276.0 144.0,276.0" fill="#1E2A8E"/>
+  <path d="M150,208 Q150,96 276.0,96.0" fill="none" stroke="#D4AF37" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="285.0,96.0 273.0,102.0 273.0,90.0" fill="#D4AF37"/>
+  <rect x="285" y="68" width="150" height="56" rx="10" fill="#1E2A8E"/>
+  <text x="360" y="101" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">1. ASSESS</text>
+  <rect x="495" y="208" width="150" height="56" rx="10" fill="#1E2A8E"/>
+  <text x="570" y="241" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">2. SET GOALS</text>
+  <rect x="285" y="348" width="150" height="56" rx="10" fill="#1E2A8E"/>
+  <text x="360" y="381" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">3. PLAN</text>
+  <rect x="75" y="208" width="150" height="56" rx="10" fill="#3E9B6B"/>
+  <text x="150" y="241" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">4. FOLLOW UP</text>
+  <circle cx="360" cy="236" r="56" fill="#D4AF37" stroke="#141B5C" stroke-width="2"/>
+  <text x="360" y="232" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">THE</text>
+  <text x="360" y="250" text-anchor="middle" font-size="15" font-weight="bold" fill="#141B5C">CLIENT</text>
+  <text x="24" y="76" text-anchor="start" font-size="11" fill="#374151">Follow-up feeds the next</text>
+  <text x="24" y="90" text-anchor="start" font-size="11" fill="#374151">round of assessment</text>
+  <text x="360" y="430" text-anchor="middle" font-size="12" fill="#374151">A wheel that keeps turning, not a ladder you climb once.</text>
+</svg>

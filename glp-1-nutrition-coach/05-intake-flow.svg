@@ -1,0 +1,49 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="400" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">The Six-Part GLP-1 Intake Call</text>
+  <line x1="228" y1="124" x2="250.0" y2="124.0" stroke="#D4AF37" stroke-width="3"/>
+  <polygon points="258.0,124.0 247.0,130.0 247.0,118.0" fill="#D4AF37"/>
+  <line x1="462" y1="124" x2="484.0" y2="124.0" stroke="#D4AF37" stroke-width="3"/>
+  <polygon points="492.0,124.0 481.0,130.0 481.0,118.0" fill="#D4AF37"/>
+  <line x1="594" y1="172" x2="594.0" y2="228.0" stroke="#D4AF37" stroke-width="3"/>
+  <polygon points="594.0,236.0 588.0,225.0 600.0,225.0" fill="#D4AF37"/>
+  <line x1="492" y1="284" x2="470.0" y2="284.0" stroke="#D4AF37" stroke-width="3"/>
+  <polygon points="462.0,284.0 473.0,278.0 473.0,290.0" fill="#D4AF37"/>
+  <line x1="258" y1="284" x2="236.0" y2="284.0" stroke="#D4AF37" stroke-width="3"/>
+  <polygon points="228.0,284.0 239.0,278.0 239.0,290.0" fill="#D4AF37"/>
+  <rect x="24" y="76" width="204" height="96" rx="8" fill="#1E2A8E"/>
+  <circle cx="46" cy="98" r="13" fill="#D4AF37"/>
+  <text x="46" y="103" text-anchor="middle" font-size="14" font-weight="bold" fill="#141B5C">1</text>
+  <text x="126" y="136" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Set the frame</text>
+  <rect x="258" y="76" width="204" height="96" rx="8" fill="#1E2A8E"/>
+  <circle cx="280" cy="98" r="13" fill="#D4AF37"/>
+  <text x="280" y="103" text-anchor="middle" font-size="14" font-weight="bold" fill="#141B5C">2</text>
+  <text x="360" y="126" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Medication</text>
+  <text x="360" y="144" text-anchor="middle" font-size="11" fill="#FFFFFF">track dose changes,</text>
+  <text x="360" y="159" text-anchor="middle" font-size="11" fill="#FFFFFF">do not advise on them</text>
+  <rect x="492" y="76" width="204" height="96" rx="8" fill="#1E2A8E"/>
+  <circle cx="514" cy="98" r="13" fill="#D4AF37"/>
+  <text x="514" y="103" text-anchor="middle" font-size="14" font-weight="bold" fill="#141B5C">3</text>
+  <text x="594" y="126" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Health history</text>
+  <text x="594" y="144" text-anchor="middle" font-size="11" fill="#FFFFFF">conditions, surgeries,</text>
+  <text x="594" y="159" text-anchor="middle" font-size="11" fill="#FFFFFF">other medications</text>
+  <rect x="492" y="236" width="204" height="96" rx="8" fill="#1E2A8E"/>
+  <circle cx="514" cy="258" r="13" fill="#D4AF37"/>
+  <text x="514" y="263" text-anchor="middle" font-size="14" font-weight="bold" fill="#141B5C">4</text>
+  <text x="594" y="286" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Food story</text>
+  <text x="594" y="304" text-anchor="middle" font-size="11" fill="#FFFFFF">a normal day of eating</text>
+  <text x="594" y="319" text-anchor="middle" font-size="11" fill="#FFFFFF">right now</text>
+  <rect x="258" y="236" width="204" height="96" rx="8" fill="#1E2A8E"/>
+  <circle cx="280" cy="258" r="13" fill="#D4AF37"/>
+  <text x="280" y="263" text-anchor="middle" font-size="14" font-weight="bold" fill="#141B5C">5</text>
+  <text x="360" y="286" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Goals</text>
+  <text x="360" y="304" text-anchor="middle" font-size="11" fill="#FFFFFF">what she actually wants,</text>
+  <text x="360" y="319" text-anchor="middle" font-size="11" fill="#FFFFFF">not just a number</text>
+  <rect x="24" y="236" width="204" height="96" rx="8" fill="#3E9B6B"/>
+  <circle cx="46" cy="258" r="13" fill="#D4AF37"/>
+  <text x="46" y="263" text-anchor="middle" font-size="14" font-weight="bold" fill="#141B5C">6</text>
+  <text x="126" y="286" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Baselines and next steps</text>
+  <text x="126" y="304" text-anchor="middle" font-size="11" fill="#FFFFFF">what you will both track,</text>
+  <text x="126" y="319" text-anchor="middle" font-size="11" fill="#FFFFFF">book the next check-in</text>
+  <text x="360" y="366" text-anchor="middle" font-size="12" fill="#374151">Listen more than you talk: gather, reflect back, and write it down. The plan comes after.</text>
+</svg>

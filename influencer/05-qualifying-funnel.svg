@@ -1,0 +1,26 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">The 3-Filter Qualifying Test</text>
+  <text x="176" y="70" text-anchor="end" font-size="13" font-weight="bold" fill="#141B5C">Brands</text>
+  <circle cx="200" cy="66" r="6" fill="#374151"/>
+  <circle cx="240" cy="66" r="6" fill="#374151"/>
+  <circle cx="280" cy="66" r="6" fill="#374151"/>
+  <circle cx="320" cy="66" r="6" fill="#374151"/>
+  <circle cx="360" cy="66" r="6" fill="#374151"/>
+  <circle cx="400" cy="66" r="6" fill="#374151"/>
+  <circle cx="440" cy="66" r="6" fill="#374151"/>
+  <circle cx="480" cy="66" r="6" fill="#374151"/>
+  <circle cx="520" cy="66" r="6" fill="#374151"/>
+  <polygon points="140,84 580,84 540,150 180,150" fill="#1E2A8E"/>
+  <text x="360" y="122" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Filter 1: Niche alignment</text>
+  <polygon points="184,158 536,158 496,224 224,224" fill="#D4AF37"/>
+  <text x="360" y="196" text-anchor="middle" font-size="14" font-weight="bold" fill="#141B5C">Filter 2: Budget signals</text>
+  <polygon points="228,232 492,232 452,298 268,298" fill="#C4683A"/>
+  <text x="360" y="270" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Filter 3: Creator fit</text>
+  <line x1="360" y1="300" x2="360.0" y2="320.0" stroke="#3E9B6B" stroke-width="4"/>
+  <polygon points="360.0,330.0 353.4,318.0 366.6,318.0" fill="#3E9B6B"/>
+  <rect x="250" y="332" width="220" height="50" rx="8" fill="#3E9B6B"/>
+  <text x="360" y="355" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Qualified prospect</text>
+  <text x="360" y="373" text-anchor="middle" font-size="11" fill="#FFFFFF">earns a spot on your list</text>
+  <text x="360" y="406" text-anchor="middle" font-size="12" fill="#374151">Two out of three is enough to stay on your list. Fail two or more and the brand comes off.</text>
+</svg>

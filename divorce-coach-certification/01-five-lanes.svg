@@ -1,0 +1,64 @@
+<svg viewBox="0 0 720 480" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="480" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">The Five Lanes of Divorce Support</text>
+  <rect x="20" y="52" width="680" height="30" rx="6" fill="#141B5C"/>
+  <text x="85" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">ROLE</text>
+  <text x="225" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">FOCUS</text>
+  <text x="400" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">ONLY THEY MAY</text>
+  <text x="600" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">TIME DIRECTION</text>
+  <rect x="20" y="90" width="680" height="64" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <rect x="20" y="90" width="130" height="64" rx="6" fill="#D4AF37"/>
+  <line x1="300" y1="98" x2="300" y2="146" stroke="#E5E7EB" stroke-width="1.5"/>
+  <line x1="500" y1="98" x2="500" y2="146" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="85" y="118" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Divorce</text>
+  <text x="85" y="134" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">coach</text>
+  <text x="225" y="126" text-anchor="middle" font-size="12" font-weight="bold" fill="#111827">Future and action</text>
+  <text x="400" y="118" text-anchor="middle" font-size="11" fill="#374151">Walk the whole journey with</text>
+  <text x="400" y="134" text-anchor="middle" font-size="11" fill="#374151">one client as thinking partner</text>
+  <text x="600" y="118" text-anchor="middle" font-size="11" fill="#374151">Forward: toward the</text>
+  <text x="600" y="134" text-anchor="middle" font-size="11" fill="#374151">next clear step</text>
+  <rect x="20" y="162" width="680" height="64" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <rect x="20" y="162" width="130" height="64" rx="6" fill="#3E9B6B"/>
+  <line x1="300" y1="170" x2="300" y2="218" stroke="#E5E7EB" stroke-width="1.5"/>
+  <line x1="500" y1="170" x2="500" y2="218" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="85" y="198" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Therapist</text>
+  <text x="225" y="190" text-anchor="middle" font-size="12" font-weight="bold" fill="#111827">Healing and</text>
+  <text x="225" y="206" text-anchor="middle" font-size="12" font-weight="bold" fill="#111827">the past</text>
+  <text x="400" y="190" text-anchor="middle" font-size="11" fill="#374151">Diagnose and treat</text>
+  <text x="400" y="206" text-anchor="middle" font-size="11" fill="#374151">mental-health conditions</text>
+  <text x="600" y="190" text-anchor="middle" font-size="11" fill="#374151">Backward: looks back</text>
+  <text x="600" y="206" text-anchor="middle" font-size="11" fill="#374151">to heal the wound</text>
+  <rect x="20" y="234" width="680" height="64" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <rect x="20" y="234" width="130" height="64" rx="6" fill="#1E2A8E"/>
+  <line x1="300" y1="242" x2="300" y2="290" stroke="#E5E7EB" stroke-width="1.5"/>
+  <line x1="500" y1="242" x2="500" y2="290" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="85" y="270" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Attorney</text>
+  <text x="225" y="262" text-anchor="middle" font-size="12" font-weight="bold" fill="#111827">Rights and</text>
+  <text x="225" y="278" text-anchor="middle" font-size="12" font-weight="bold" fill="#111827">representation</text>
+  <text x="400" y="262" text-anchor="middle" font-size="11" fill="#374151">Give legal advice and speak</text>
+  <text x="400" y="278" text-anchor="middle" font-size="11" fill="#374151">for the client legally</text>
+  <text x="600" y="262" text-anchor="middle" font-size="11" fill="#374151">A slice: narrow technical</text>
+  <text x="600" y="278" text-anchor="middle" font-size="11" fill="#374151">questions inside the license</text>
+  <rect x="20" y="306" width="680" height="64" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <rect x="20" y="306" width="130" height="64" rx="6" fill="#C4683A"/>
+  <line x1="300" y1="314" x2="300" y2="362" stroke="#E5E7EB" stroke-width="1.5"/>
+  <line x1="500" y1="314" x2="500" y2="362" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="85" y="342" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Mediator</text>
+  <text x="225" y="342" text-anchor="middle" font-size="12" font-weight="bold" fill="#111827">Neutral settlement</text>
+  <text x="400" y="334" text-anchor="middle" font-size="11" fill="#374151">Serve the couple as a neutral</text>
+  <text x="400" y="350" text-anchor="middle" font-size="11" fill="#374151">third party, taking no side</text>
+  <text x="600" y="334" text-anchor="middle" font-size="11" fill="#374151">A slice: stays neutral</text>
+  <text x="600" y="350" text-anchor="middle" font-size="11" fill="#374151">between two people</text>
+  <rect x="20" y="378" width="680" height="64" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <rect x="20" y="378" width="130" height="64" rx="6" fill="#141B5C"/>
+  <line x1="300" y1="386" x2="300" y2="434" stroke="#E5E7EB" stroke-width="1.5"/>
+  <line x1="500" y1="386" x2="500" y2="434" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="85" y="406" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Financial</text>
+  <text x="85" y="422" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">professional</text>
+  <text x="225" y="414" text-anchor="middle" font-size="12" font-weight="bold" fill="#111827">Money and numbers</text>
+  <text x="400" y="406" text-anchor="middle" font-size="11" fill="#374151">Give financial advice on</text>
+  <text x="400" y="422" text-anchor="middle" font-size="11" fill="#374151">assets, taxes, support figures</text>
+  <text x="600" y="406" text-anchor="middle" font-size="11" fill="#374151">A slice: narrow technical</text>
+  <text x="600" y="422" text-anchor="middle" font-size="11" fill="#374151">questions inside the license</text>
+  <text x="360" y="466" text-anchor="middle" font-size="12" fill="#374151">The coach complements every other professional and replaces none.</text>
+</svg>

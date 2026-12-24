@@ -1,0 +1,47 @@
+<svg viewBox="0 0 720 440" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="440" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">The Coaching Lane and the Medical Lane</text>
+  <rect x="24" y="52" width="300" height="264" rx="10" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+  <rect x="24" y="52" width="300" height="36" rx="10" fill="#3E9B6B"/>
+  <rect x="24" y="76" width="300" height="12" fill="#3E9B6B"/>
+  <text x="174" y="76" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">COACHING LANE: inside your scope</text>
+  <rect x="36" y="100" width="276" height="44" rx="6" fill="#E5E7EB"/>
+  <text x="174" y="119" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Education</text>
+  <text x="174" y="135" text-anchor="middle" font-size="11" fill="#374151">stages of menopause, from trusted sources</text>
+  <rect x="36" y="152" width="276" height="44" rx="6" fill="#E5E7EB"/>
+  <text x="174" y="171" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Habit change</text>
+  <text x="174" y="187" text-anchor="middle" font-size="11" fill="#374151">coaching sleep and food habits</text>
+  <rect x="36" y="204" width="276" height="44" rx="6" fill="#E5E7EB"/>
+  <text x="174" y="223" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Support</text>
+  <text x="174" y="239" text-anchor="middle" font-size="11" fill="#374151">accountability and emotional support</text>
+  <rect x="36" y="256" width="276" height="44" rx="6" fill="#E5E7EB"/>
+  <text x="174" y="275" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Doctor prep</text>
+  <text x="174" y="291" text-anchor="middle" font-size="11" fill="#374151">helping her prepare questions for her doctor</text>
+  <rect x="396" y="52" width="300" height="264" rx="10" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+  <rect x="396" y="52" width="300" height="36" rx="10" fill="#1E2A8E"/>
+  <rect x="396" y="76" width="300" height="12" fill="#1E2A8E"/>
+  <text x="546" y="76" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">MEDICAL LANE: outside your scope</text>
+  <rect x="408" y="100" width="276" height="44" rx="6" fill="#E5E7EB"/>
+  <text x="546" y="119" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Diagnosis</text>
+  <text x="546" y="135" text-anchor="middle" font-size="11" fill="#374151">diagnosing conditions</text>
+  <rect x="408" y="152" width="276" height="44" rx="6" fill="#E5E7EB"/>
+  <text x="546" y="171" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Prescribing</text>
+  <text x="546" y="187" text-anchor="middle" font-size="11" fill="#374151">recommending hormone therapy or supplements</text>
+  <rect x="408" y="204" width="276" height="44" rx="6" fill="#E5E7EB"/>
+  <text x="546" y="223" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Lab interpretation</text>
+  <text x="546" y="239" text-anchor="middle" font-size="11" fill="#374151">interpreting lab results</text>
+  <rect x="408" y="256" width="276" height="44" rx="6" fill="#E5E7EB"/>
+  <text x="546" y="275" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Treatment</text>
+  <text x="546" y="291" text-anchor="middle" font-size="11" fill="#374151">treating clinical depression or anxiety</text>
+  <line x1="360" y1="52" x2="360" y2="376" stroke="#C4683A" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="round"/>
+  <rect x="322" y="172" width="76" height="24" rx="4" fill="#FFFFFF" stroke="#C4683A" stroke-width="1.5"/>
+  <text x="360" y="188" text-anchor="middle" font-size="11" font-weight="bold" fill="#C4683A">BOUNDARY</text>
+  <rect x="60" y="340" width="100" height="32" rx="16" fill="#3E9B6B"/>
+  <text x="110" y="361" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Coach</text>
+  <rect x="560" y="340" width="100" height="32" rx="16" fill="#1E2A8E"/>
+  <text x="610" y="361" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Doctor</text>
+  <line x1="168" y1="356" x2="545" y2="356" stroke="#D4AF37" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="554.0,356.0 542.0,362.0 542.0,350.0" fill="#D4AF37"/>
+  <text x="360" y="396" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">REFERRAL HANDOFF</text>
+  <text x="360" y="424" text-anchor="middle" font-size="11" fill="#374151">If it touches diagnosis, medication, or treatment, it goes to the doctor.</text>
+</svg>

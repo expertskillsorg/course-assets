@@ -1,0 +1,20 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">The 70-20-10 Content Mix</text>
+  <text x="30" y="107" font-size="15" font-weight="bold" fill="#141B5C">Niche value</text>
+  <rect x="190" y="80" width="420" height="40" fill="#E5E7EB"/>
+  <rect x="190" y="80" width="420" height="40" fill="#1E2A8E"/>
+  <text x="620" y="107" font-size="18" font-weight="bold" fill="#111827">70%</text>
+  <text x="190" y="140" font-size="12" fill="#374151">Tips and how-tos that help your audience</text>
+  <text x="30" y="207" font-size="15" font-weight="bold" fill="#141B5C">Personal</text>
+  <rect x="190" y="180" width="420" height="40" fill="#E5E7EB"/>
+  <rect x="190" y="180" width="120" height="40" fill="#D4AF37"/>
+  <text x="320" y="207" font-size="18" font-weight="bold" fill="#111827">20%</text>
+  <text x="190" y="240" font-size="12" fill="#374151">Your story and the moments that make people trust you</text>
+  <text x="30" y="307" font-size="15" font-weight="bold" fill="#141B5C">Branded</text>
+  <rect x="190" y="280" width="420" height="40" fill="#E5E7EB"/>
+  <rect x="190" y="280" width="60" height="40" fill="#C4683A"/>
+  <text x="260" y="307" font-size="18" font-weight="bold" fill="#111827">10%</text>
+  <text x="190" y="340" font-size="12" fill="#374151">Products you genuinely use</text>
+  <text x="360" y="396" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Keep branded content small and honest.</text>
+</svg>

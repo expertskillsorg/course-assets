@@ -1,0 +1,57 @@
+<svg viewBox="0 0 720 440" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="440" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">Red Flag Referral Flow</text>
+  <rect x="20" y="176" width="140" height="96" rx="10" fill="#141B5C"/>
+  <text x="90" y="204" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">RED FLAG</text>
+  <text x="90" y="226" text-anchor="middle" font-size="11" fill="#FFFFFF">Do not coach</text>
+  <text x="90" y="241" text-anchor="middle" font-size="11" fill="#FFFFFF">through it. Refer.</text>
+  <text x="310" y="64" text-anchor="middle" font-size="11" font-weight="bold" fill="#C4683A">WHAT YOU RECOGNIZE</text>
+  <text x="590" y="64" text-anchor="middle" font-size="11" font-weight="bold" fill="#3E9B6B">WHO YOU CONNECT THEM TO</text>
+  <path d="M160,224 H185 V110 H202" fill="none" stroke="#374151" stroke-width="2"/>
+  <polygon points="210,110 200.6,114.5 200.6,105.5" fill="#374151"/>
+  <rect x="210" y="76" width="200" height="68" rx="8" fill="#C4683A"/>
+  <text x="310" y="98" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Safety risk</text>
+  <text x="310" y="116" text-anchor="middle" font-size="11" fill="#FFFFFF">harm, threats, stalking,</text>
+  <text x="310" y="131" text-anchor="middle" font-size="11" fill="#FFFFFF">coercive control</text>
+  <line x1="410" y1="110" x2="470" y2="110" stroke="#3E9B6B" stroke-width="3"/>
+  <polygon points="478,110 467.5,115.1 467.5,104.9" fill="#3E9B6B"/>
+  <rect x="480" y="76" width="220" height="68" rx="8" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+  <text x="590" y="96" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Domestic violence</text>
+  <text x="590" y="112" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">resources</text>
+  <text x="590" y="131" text-anchor="middle" font-size="11" fill="#374151">hotline or emergency services</text>
+  <path d="M160,224 H185 V190 H202" fill="none" stroke="#374151" stroke-width="2"/>
+  <polygon points="210,190 200.6,194.5 200.6,185.5" fill="#374151"/>
+  <rect x="210" y="156" width="200" height="68" rx="8" fill="#C4683A"/>
+  <text x="310" y="178" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Suicidal crisis</text>
+  <text x="310" y="196" text-anchor="middle" font-size="11" fill="#FFFFFF">not wanting to be here,</text>
+  <text x="310" y="211" text-anchor="middle" font-size="11" fill="#FFFFFF">cannot stay safe</text>
+  <line x1="410" y1="190" x2="470" y2="190" stroke="#3E9B6B" stroke-width="3"/>
+  <polygon points="478,190 467.5,195.1 467.5,184.9" fill="#3E9B6B"/>
+  <rect x="480" y="156" width="220" height="68" rx="8" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+  <text x="590" y="176" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Emergency and</text>
+  <text x="590" y="192" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">mental-health care</text>
+  <text x="590" y="211" text-anchor="middle" font-size="11" fill="#374151">an emergency, not a topic</text>
+  <path d="M160,224 H185 V270 H202" fill="none" stroke="#374151" stroke-width="2"/>
+  <polygon points="210,270 200.6,274.5 200.6,265.5" fill="#374151"/>
+  <rect x="210" y="236" width="200" height="68" rx="8" fill="#C4683A"/>
+  <text x="310" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Substance abuse, trauma</text>
+  <text x="310" y="276" text-anchor="middle" font-size="11" fill="#FFFFFF">beyond what coaching</text>
+  <text x="310" y="291" text-anchor="middle" font-size="11" fill="#FFFFFF">can treat</text>
+  <line x1="410" y1="270" x2="470" y2="270" stroke="#3E9B6B" stroke-width="3"/>
+  <polygon points="478,270 467.5,275.1 467.5,264.9" fill="#3E9B6B"/>
+  <rect x="480" y="236" width="220" height="68" rx="8" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+  <text x="590" y="266" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Therapist</text>
+  <text x="590" y="286" text-anchor="middle" font-size="11" fill="#374151">trained for this care</text>
+  <path d="M160,224 H185 V350 H202" fill="none" stroke="#374151" stroke-width="2"/>
+  <polygon points="210,350 200.6,354.5 200.6,345.5" fill="#374151"/>
+  <rect x="210" y="316" width="200" height="68" rx="8" fill="#C4683A"/>
+  <text x="310" y="338" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Legal jeopardy</text>
+  <text x="310" y="356" text-anchor="middle" font-size="11" fill="#FFFFFF">an action that could</text>
+  <text x="310" y="371" text-anchor="middle" font-size="11" fill="#FFFFFF">damage legal position</text>
+  <line x1="410" y1="350" x2="470" y2="350" stroke="#3E9B6B" stroke-width="3"/>
+  <polygon points="478,350 467.5,355.1 467.5,344.9" fill="#3E9B6B"/>
+  <rect x="480" y="316" width="220" height="68" rx="8" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+  <text x="590" y="346" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Attorney</text>
+  <text x="590" y="366" text-anchor="middle" font-size="11" fill="#374151">now, not next week</text>
+  <text x="360" y="420" text-anchor="middle" font-size="12" fill="#374151">Your job is to recognize the flag and connect the client, with a warm handoff.</text>
+</svg>

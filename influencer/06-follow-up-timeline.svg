@@ -1,0 +1,39 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">The 3-Touch Follow-Up Sequence</text>
+  <line x1="50" y1="230" x2="690" y2="230" stroke="#E5E7EB" stroke-width="6"/>
+  <circle cx="70" cy="230" r="10" fill="#141B5C" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="70" y="268" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">First pitch</text>
+  <text x="70" y="285" text-anchor="middle" font-size="12" fill="#374151">Day 0</text>
+  <line x1="127" y1="230" x2="149.8" y2="230" stroke="#3E9B6B" stroke-width="14"/>
+  <circle cx="127" cy="230" r="7" fill="#3E9B6B"/>
+  <circle cx="149.8" cy="230" r="7" fill="#3E9B6B"/>
+  <line x1="138" y1="172" x2="138" y2="222" stroke="#3E9B6B" stroke-width="2"/>
+  <rect x="73" y="92" width="130" height="80" rx="8" fill="#3E9B6B"/>
+  <text x="138" y="116" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Touch 1</text>
+  <text x="138" y="136" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Value-add</text>
+  <text x="138" y="156" text-anchor="middle" font-size="12" fill="#FFFFFF">Day 5 to 7</text>
+  <line x1="263.8" y1="230" x2="309.4" y2="230" stroke="#1E2A8E" stroke-width="14"/>
+  <circle cx="263.8" cy="230" r="7" fill="#1E2A8E"/>
+  <circle cx="309.4" cy="230" r="7" fill="#1E2A8E"/>
+  <line x1="286" y1="172" x2="286" y2="222" stroke="#1E2A8E" stroke-width="2"/>
+  <rect x="211" y="92" width="150" height="80" rx="8" fill="#1E2A8E"/>
+  <text x="286" y="116" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Touch 2</text>
+  <text x="286" y="136" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Graceful breakup</text>
+  <text x="286" y="156" text-anchor="middle" font-size="12" fill="#FFFFFF">Day 17 to 21</text>
+  <line x1="605.8000000000001" y1="230" x2="651.4" y2="230" stroke="#C4683A" stroke-width="14"/>
+  <circle cx="605.8000000000001" cy="230" r="7" fill="#C4683A"/>
+  <circle cx="651.4" cy="230" r="7" fill="#C4683A"/>
+  <line x1="628" y1="172" x2="628" y2="222" stroke="#C4683A" stroke-width="2"/>
+  <rect x="553" y="92" width="150" height="80" rx="8" fill="#C4683A"/>
+  <text x="628" y="116" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Touch 3</text>
+  <text x="628" y="136" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Seasonal re-open</text>
+  <text x="628" y="156" text-anchor="middle" font-size="12" fill="#FFFFFF">Day 47 to 51</text>
+  <path d="M150 252 V260 H264 V252" fill="none" stroke="#374151" stroke-width="1.5"/>
+  <text x="207" y="280" text-anchor="middle" font-size="11" fill="#374151">about 2 to 3</text>
+  <text x="207" y="294" text-anchor="middle" font-size="11" fill="#374151">weeks later</text>
+  <path d="M309 252 V260 H606 V252" fill="none" stroke="#374151" stroke-width="1.5"/>
+  <text x="457" y="280" text-anchor="middle" font-size="11" fill="#374151">about a month after Touch 2</text>
+  <text x="360" y="350" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Touch 1 gives, Touch 2 closes the loop, Touch 3 brings a new reason to talk.</text>
+  <text x="360" y="380" text-anchor="middle" font-size="12" fill="#374151">Three touches spaced across about seven weeks.</text>
+</svg>

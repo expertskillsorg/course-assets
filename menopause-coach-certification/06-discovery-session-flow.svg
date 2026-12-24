@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="400" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">The Five Movements of a Discovery Session</text>
+  <rect x="18" y="130" width="104" height="100" rx="8" fill="#1E2A8E"/>
+  <circle cx="70" cy="130" r="13" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+  <text x="70" y="135" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E2A8E">1</text>
+  <text x="70" y="172" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Welcome</text>
+  <text x="70" y="189" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">and set</text>
+  <text x="70" y="206" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">the frame</text>
+  <rect x="140" y="96" width="196" height="168" rx="10" fill="#D4AF37"/>
+  <circle cx="238" cy="96" r="13" fill="#FFFFFF" stroke="#D4AF37" stroke-width="2"/>
+  <text x="238" y="101" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">2</text>
+  <text x="238" y="158" text-anchor="middle" font-size="17" font-weight="bold" fill="#141B5C">Explore her world</text>
+  <text x="238" y="184" text-anchor="middle" font-size="12" font-weight="bold" fill="#141B5C">takes most of the time</text>
+  <text x="238" y="212" text-anchor="middle" font-size="11" fill="#111827">What her days look like,</text>
+  <text x="238" y="227" text-anchor="middle" font-size="11" fill="#111827">what she most wants to change</text>
+  <rect x="354" y="130" width="104" height="100" rx="8" fill="#1E2A8E"/>
+  <circle cx="406" cy="130" r="13" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+  <text x="406" y="135" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E2A8E">3</text>
+  <text x="406" y="172" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Reflect back</text>
+  <text x="406" y="189" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">what you</text>
+  <text x="406" y="206" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">heard</text>
+  <rect x="476" y="130" width="104" height="100" rx="8" fill="#1E2A8E"/>
+  <circle cx="528" cy="130" r="13" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+  <text x="528" y="135" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E2A8E">4</text>
+  <text x="528" y="180" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Agree one</text>
+  <text x="528" y="197" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">next step</text>
+  <rect x="598" y="130" width="104" height="100" rx="8" fill="#1E2A8E"/>
+  <circle cx="650" cy="130" r="13" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+  <text x="650" y="135" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E2A8E">5</text>
+  <text x="650" y="180" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Close</text>
+  <text x="650" y="197" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">warmly</text>
+  <polygon points="125,171 125,189 138,180" fill="#374151"/>
+  <polygon points="339,171 339,189 352,180" fill="#374151"/>
+  <polygon points="461,171 461,189 474,180" fill="#374151"/>
+  <polygon points="583,171 583,189 596,180" fill="#374151"/>
+  <line x1="18" y1="300" x2="702" y2="300" stroke="#141B5C" stroke-width="3" stroke-linecap="round"/>
+  <line x1="18" y1="290" x2="18" y2="310" stroke="#141B5C" stroke-width="3" stroke-linecap="round"/>
+  <line x1="702" y1="290" x2="702" y2="310" stroke="#141B5C" stroke-width="3" stroke-linecap="round"/>
+  <rect x="246" y="286" width="228" height="28" fill="#FFFFFF"/>
+  <text x="360" y="305" text-anchor="middle" font-size="14" font-weight="bold" fill="#141B5C">About 45 to 60 minutes total</text>
+  <text x="360" y="350" text-anchor="middle" font-size="12" fill="#374151">Follow her, not your form. One step is plenty for a first session. End on time.</text>
+</svg>

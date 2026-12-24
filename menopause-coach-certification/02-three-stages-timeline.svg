@@ -1,0 +1,28 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">The Three Stages on One Timeline</text>
+  <rect x="40" y="190" width="360" height="40" rx="4" fill="#D4AF37"/>
+  <rect x="400" y="190" width="262" height="40" fill="#1E2A8E"/>
+  <polygon points="662,182 662,238 700,210" fill="#1E2A8E"/>
+  <text x="170" y="216" text-anchor="middle" font-size="15" font-weight="bold" fill="#141B5C">PERIMENOPAUSE</text>
+  <text x="540" y="216" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">POSTMENOPAUSE</text>
+  <line x1="300" y1="184" x2="300" y2="244" stroke="#141B5C" stroke-width="2" stroke-linecap="round"/>
+  <text x="300" y="260" text-anchor="middle" font-size="12" font-weight="bold" fill="#141B5C">Final period</text>
+  <line x1="300" y1="172" x2="400" y2="172" stroke="#374151" stroke-width="2" stroke-linecap="round"/>
+  <line x1="300" y1="166" x2="300" y2="178" stroke="#374151" stroke-width="2" stroke-linecap="round"/>
+  <text x="392" y="160" text-anchor="end" font-size="11" fill="#374151">12 months with no period</text>
+  <line x1="400" y1="136" x2="400" y2="196" stroke="#C4683A" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="400" cy="210" r="14" fill="#C4683A" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="400" y="96" text-anchor="middle" font-size="15" font-weight="bold" fill="#C4683A">MENOPAUSE</text>
+  <text x="400" y="114" text-anchor="middle" font-size="11" fill="#374151">a single day, twelve months after the final period,</text>
+  <text x="400" y="128" text-anchor="middle" font-size="11" fill="#374151">known only in hindsight</text>
+  <text x="150" y="296" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">The years-long lead-up</text>
+  <text x="150" y="314" text-anchor="middle" font-size="11" fill="#374151">Cycles turn irregular and</text>
+  <text x="150" y="328" text-anchor="middle" font-size="11" fill="#374151">most symptoms appear</text>
+  <text x="545" y="296" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">All of life afterward</text>
+  <text x="545" y="314" text-anchor="middle" font-size="11" fill="#374151">Symptoms often calm down; focus</text>
+  <text x="545" y="328" text-anchor="middle" font-size="11" fill="#374151">shifts to long-term health like</text>
+  <text x="545" y="342" text-anchor="middle" font-size="11" fill="#374151">bone and heart wellbeing</text>
+  <line x1="40" y1="368" x2="680" y2="368" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="360" y="392" text-anchor="middle" font-size="11" fill="#374151">Last period eleven months ago? Still perimenopause. A period in month eleven resets the clock.</text>
+</svg>

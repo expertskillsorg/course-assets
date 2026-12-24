@@ -1,0 +1,29 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">The Client-Getting Funnel</text>
+  <polygon points="40,66 420,66 380,156 80,156" fill="#1E2A8E"/>
+  <polygon points="84,166 376,166 336,256 124,256" fill="#D4AF37"/>
+  <polygon points="128,266 332,266 292,356 168,356" fill="#3E9B6B"/>
+  <text x="230" y="106" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">AWARE</text>
+  <text x="230" y="128" text-anchor="middle" font-size="11" fill="#FFFFFF">many people know what you now do</text>
+  <text x="230" y="206" text-anchor="middle" font-size="17" font-weight="bold" fill="#141B5C">INTERESTED</text>
+  <text x="230" y="228" text-anchor="middle" font-size="11" fill="#141B5C">some show genuine interest</text>
+  <text x="230" y="306" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">PAYING CLIENT</text>
+  <text x="230" y="326" text-anchor="middle" font-size="11" fill="#FFFFFF">a few of those</text>
+  <line x1="404" y1="111" x2="440" y2="111" stroke="#1E2A8E" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
+  <rect x="440" y="75" width="6" height="72" fill="#1E2A8E"/>
+  <text x="456" y="94" text-anchor="start" font-size="13" font-weight="bold" fill="#141B5C">Keep the top filled</text>
+  <text x="456" y="114" text-anchor="start" font-size="11" fill="#374151">personal network: friends, family,</text>
+  <text x="456" y="130" text-anchor="start" font-size="11" fill="#374151">former colleagues; warm referrals</text>
+  <line x1="360" y1="211" x2="440" y2="211" stroke="#D4AF37" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
+  <rect x="440" y="175" width="6" height="72" fill="#D4AF37"/>
+  <text x="456" y="194" text-anchor="start" font-size="13" font-weight="bold" fill="#141B5C">Guide the warmest toward</text>
+  <text x="456" y="214" text-anchor="start" font-size="11" fill="#374151">a real conversation with you;</text>
+  <text x="456" y="230" text-anchor="start" font-size="11" fill="#374151">a little social proof helps</text>
+  <line x1="316" y1="311" x2="440" y2="311" stroke="#3E9B6B" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
+  <rect x="440" y="275" width="6" height="72" fill="#3E9B6B"/>
+  <text x="456" y="294" text-anchor="start" font-size="13" font-weight="bold" fill="#141B5C">Make it easy to say yes</text>
+  <text x="456" y="314" text-anchor="start" font-size="11" fill="#374151">a free-then-paid path: a low-cost</text>
+  <text x="456" y="330" text-anchor="start" font-size="11" fill="#374151">or no-cost first conversation</text>
+  <text x="360" y="394" text-anchor="middle" font-size="11" fill="#374151">Runs on real conversations, referrals, and small, consistent visibility, not paid advertising.</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">Cold Throw vs Hot Throw</text>
+  <text x="185" y="64" text-anchor="middle" font-size="15" font-weight="bold" fill="#1E2A8E">Cold throw</text>
+  <text x="185" y="82" text-anchor="middle" font-size="12" fill="#374151">Unlit candle</text>
+  <text x="535" y="64" text-anchor="middle" font-size="15" font-weight="bold" fill="#C4683A">Hot throw</text>
+  <text x="535" y="82" text-anchor="middle" font-size="12" fill="#374151">Burning candle</text>
+  <rect x="30" y="94" width="310" height="228" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="380" y="94" width="310" height="228" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <path d="M137 240 V300 Q137 308 145 308 H225 Q233 308 233 300 V240 Z" fill="#D4AF37"/>
+  <line x1="185" y1="240" x2="185" y2="230" stroke="#111827" stroke-width="3"/>
+  <path d="M135 225 V300 Q135 310 145 310 H225 Q235 310 235 300 V225" fill="none" stroke="#374151" stroke-width="3"/>
+  <path d="M170 216 Q157 210 168 203 T166 190" fill="none" stroke="#3E9B6B" stroke-width="2.5"/>
+  <path d="M185 214 Q173 207 185 199 T185 184" fill="none" stroke="#3E9B6B" stroke-width="2.5"/>
+  <path d="M200 216 Q189 210 202 203 T204 190" fill="none" stroke="#3E9B6B" stroke-width="2.5"/>
+  <circle cx="160" cy="200" r="3" fill="#3E9B6B"/>
+  <circle cx="212" cy="202" r="3" fill="#3E9B6B"/>
+  <path d="M487 250 V300 Q487 308 495 308 H575 Q583 308 583 300 V250 Z" fill="#D4AF37"/>
+  <rect x="487" y="240" width="96" height="10" fill="#C4683A"/>
+  <line x1="535" y1="244" x2="535" y2="228" stroke="#111827" stroke-width="3"/>
+  <path d="M485 225 V300 Q485 310 495 310 H575 Q585 310 585 300 V225" fill="none" stroke="#374151" stroke-width="3"/>
+  <path d="M535 202 C547.6 214.6 546.2 230 535 230 C523.8 230 522.4 214.6 535 202 Z" fill="#C4683A"/>
+  <path d="M535 216 C541.3 222.3 540.6 230 535 230 C529.4 230 528.7 222.3 535 216 Z" fill="#D4AF37"/>
+  <path d="M499 196 Q463 181 451 166 T403 136" fill="none" stroke="#3E9B6B" stroke-width="2.5"/>
+  <path d="M508 196 Q478 180 472 163 T436 130" fill="none" stroke="#3E9B6B" stroke-width="2.5"/>
+  <path d="M517 196 Q493 178 493 160 T469 124" fill="none" stroke="#3E9B6B" stroke-width="2.5"/>
+  <path d="M526 196 Q508 177 514 157 T502 118" fill="none" stroke="#3E9B6B" stroke-width="2.5"/>
+  <path d="M535 196 Q523 175 535 154 T535 112" fill="none" stroke="#3E9B6B" stroke-width="2.5"/>
+  <path d="M544 196 Q538 177 556 157 T568 118" fill="none" stroke="#3E9B6B" stroke-width="2.5"/>
+  <path d="M553 196 Q553 178 577 160 T601 124" fill="none" stroke="#3E9B6B" stroke-width="2.5"/>
+  <path d="M562 196 Q568 180 598 163 T634 130" fill="none" stroke="#3E9B6B" stroke-width="2.5"/>
+  <path d="M571 196 Q583 181 619 166 T667 136" fill="none" stroke="#3E9B6B" stroke-width="2.5"/>
+  <circle cx="402" cy="125" r="3" fill="#3E9B6B"/>
+  <circle cx="432" cy="168" r="3" fill="#3E9B6B"/>
+  <circle cx="410" cy="222" r="3" fill="#3E9B6B"/>
+  <circle cx="405" cy="285" r="3" fill="#3E9B6B"/>
+  <circle cx="445" cy="258" r="3" fill="#3E9B6B"/>
+  <circle cx="640" cy="258" r="3" fill="#3E9B6B"/>
+  <circle cx="670" cy="292" r="3" fill="#3E9B6B"/>
+  <circle cx="664" cy="150" r="3" fill="#3E9B6B"/>
+  <circle cx="625" cy="205" r="3" fill="#3E9B6B"/>
+  <circle cx="448" cy="205" r="3" fill="#3E9B6B"/>
+  <circle cx="672" cy="212" r="3" fill="#3E9B6B"/>
+  <circle cx="468" cy="300" r="3" fill="#3E9B6B"/>
+  <circle cx="610" cy="300" r="3" fill="#3E9B6B"/>
+  <circle cx="398" cy="180" r="3" fill="#3E9B6B"/>
+  <text x="185" y="344" text-anchor="middle" font-size="12" fill="#374151">Only a little fragrance escapes cool,</text>
+  <text x="185" y="360" text-anchor="middle" font-size="12" fill="#374151">solid wax. Gentle, best up close.</text>
+  <text x="535" y="344" text-anchor="middle" font-size="12" fill="#374151">The warm melt pool evaporates fragrance</text>
+  <text x="535" y="360" text-anchor="middle" font-size="12" fill="#374151">far faster and fills the room.</text>
+  <text x="360" y="400" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Each is driven by different things, so you have to test both.</text>
+</svg>

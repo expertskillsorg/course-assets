@@ -1,0 +1,57 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">Matching Wax and Wick to Each Format</text>
+  <rect x="24" y="56" width="672" height="32" fill="#1E2A8E"/>
+  <text x="34" y="77" font-size="13" font-weight="bold" fill="#FFFFFF">Format</text>
+  <text x="234" y="77" font-size="13" font-weight="bold" fill="#FFFFFF">Wax firmness</text>
+  <text x="494" y="77" font-size="13" font-weight="bold" fill="#FFFFFF">Wick</text>
+  <rect x="24" y="88" width="672" height="70" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="224" y1="88" x2="224" y2="158" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="484" y1="88" x2="484" y2="158" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="34" y="112" font-size="14" font-weight="bold" fill="#141B5C">Container</text>
+  <text x="34" y="130" font-size="11" fill="#374151">Jar or tumbler</text>
+  <text x="34" y="145" font-size="11" fill="#374151">Supported, with a flame</text>
+  <rect x="232" y="110" width="44" height="24" rx="12" fill="#3E9B6B"/>
+  <text x="254" y="126" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFFFFF">SOFT</text>
+  <text x="286" y="119" font-size="13" font-weight="bold" fill="#111827">Soft container wax</text>
+  <text x="286" y="136" font-size="11" fill="#374151">soy or a soy-coconut blend</text>
+  <text x="494" y="119" font-size="12" fill="#111827">Wick sized to the</text>
+  <text x="494" y="136" font-size="12" fill="#111827">jar's diameter</text>
+  <rect x="24" y="158" width="672" height="70" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="224" y1="158" x2="224" y2="228" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="484" y1="158" x2="484" y2="228" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="34" y="182" font-size="14" font-weight="bold" fill="#141B5C">Pillar</text>
+  <text x="34" y="200" font-size="11" fill="#374151">Molded</text>
+  <text x="34" y="215" font-size="11" fill="#374151">Freestanding, with a flame</text>
+  <rect x="232" y="180" width="44" height="24" rx="12" fill="#141B5C"/>
+  <text x="254" y="196" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFFFFF">FIRM</text>
+  <text x="286" y="189" font-size="13" font-weight="bold" fill="#111827">Firm, high-melt wax</text>
+  <text x="286" y="206" font-size="11" fill="#374151">pillar paraffin or hard beeswax</text>
+  <text x="494" y="189" font-size="12" fill="#111827">Wick sized to its diameter;</text>
+  <text x="494" y="206" font-size="12" fill="#111827">burns on a heat-safe dish</text>
+  <rect x="24" y="228" width="672" height="70" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="224" y1="228" x2="224" y2="298" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="484" y1="228" x2="484" y2="298" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="34" y="252" font-size="14" font-weight="bold" fill="#141B5C">Votive and tealight</text>
+  <text x="34" y="270" font-size="11" fill="#374151">Used in a holder</text>
+  <text x="34" y="285" font-size="11" fill="#374151">Supported, with a flame</text>
+  <rect x="232" y="250" width="44" height="24" rx="12" fill="#3E9B6B"/>
+  <text x="254" y="266" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFFFFF">SOFT</text>
+  <text x="286" y="259" font-size="13" font-weight="bold" fill="#111827">Container-type wax</text>
+  <text x="286" y="276" font-size="11" fill="#374151">the holder catches melted wax</text>
+  <text x="494" y="259" font-size="12" fill="#111827">A small wick matched</text>
+  <text x="494" y="276" font-size="12" fill="#111827">to the narrow cup</text>
+  <rect x="24" y="298" width="672" height="70" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="224" y1="298" x2="224" y2="368" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="484" y1="298" x2="484" y2="368" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="34" y="322" font-size="14" font-weight="bold" fill="#141B5C">Wax melt</text>
+  <text x="34" y="340" font-size="11" fill="#374151">Warmed, not burned</text>
+  <text x="34" y="355" font-size="11" fill="#374151">No flame</text>
+  <rect x="232" y="320" width="44" height="24" rx="12" fill="#141B5C"/>
+  <text x="254" y="336" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFFFFF">FIRM</text>
+  <text x="286" y="329" font-size="13" font-weight="bold" fill="#111827">Firm tart or melt wax</text>
+  <text x="286" y="346" font-size="11" fill="#374151">snaps clean and holds shape</text>
+  <text x="494" y="337" font-size="12" font-weight="bold" fill="#C4683A">No wick at all</text>
+  <text x="360" y="390" text-anchor="middle" font-size="11" fill="#374151">Soft, low-melt wax suits anything a container supports. Firm, high-melt wax suits anything freestanding.</text>
+  <text x="360" y="407" text-anchor="middle" font-size="11" font-weight="bold" fill="#141B5C">A wick is needed only when there is a flame.</text>
+</svg>

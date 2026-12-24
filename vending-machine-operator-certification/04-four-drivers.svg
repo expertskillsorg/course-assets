@@ -1,0 +1,44 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">The Four Drivers of a Profitable Location</text>
+
+  <!-- four drivers -->
+  <rect x="30" y="66" width="150" height="84" rx="8" fill="#1E2A8E"/>
+  <text x="105" y="96" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Foot traffic</text>
+  <text x="105" y="118" text-anchor="middle" font-size="11" fill="#FFFFFF">gives you bodies</text>
+
+  <rect x="200" y="66" width="150" height="84" rx="8" fill="#1E2A8E"/>
+  <text x="275" y="96" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Captive audience</text>
+  <text x="275" y="118" text-anchor="middle" font-size="11" fill="#FFFFFF">turns bodies</text>
+  <text x="275" y="132" text-anchor="middle" font-size="11" fill="#FFFFFF">into buyers</text>
+
+  <rect x="370" y="66" width="150" height="84" rx="8" fill="#1E2A8E"/>
+  <text x="445" y="96" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Few nearby options</text>
+  <text x="445" y="118" text-anchor="middle" font-size="11" fill="#FFFFFF">your machine is</text>
+  <text x="445" y="132" text-anchor="middle" font-size="11" fill="#FFFFFF">the only choice</text>
+
+  <rect x="540" y="66" width="150" height="84" rx="8" fill="#1E2A8E"/>
+  <text x="615" y="96" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Dwell time</text>
+  <text x="615" y="118" text-anchor="middle" font-size="11" fill="#FFFFFF">turns each buyer into</text>
+  <text x="615" y="132" text-anchor="middle" font-size="11" fill="#FFFFFF">more than one sale</text>
+
+  <!-- converging arrows -->
+  <line x1="105" y1="150" x2="290" y2="222" stroke="#374151" stroke-width="3"/>
+  <polygon points="300,226 287,226.3 290.6,216.9" fill="#374151"/>
+  <line x1="275" y1="150" x2="333" y2="218" stroke="#374151" stroke-width="3"/>
+  <polygon points="340,226 328.4,220.1 336,213.6" fill="#374151"/>
+  <line x1="445" y1="150" x2="387" y2="218" stroke="#374151" stroke-width="3"/>
+  <polygon points="380,226 391.6,220.1 384,213.6" fill="#374151"/>
+  <line x1="615" y1="150" x2="430" y2="222" stroke="#374151" stroke-width="3"/>
+  <polygon points="420,226 433,226.3 429.4,216.9" fill="#374151"/>
+
+  <!-- result -->
+  <rect x="220" y="230" width="280" height="72" rx="10" fill="#D4AF37"/>
+  <text x="360" y="262" text-anchor="middle" font-size="17" font-weight="bold" fill="#141B5C">PROFITABLE LOCATION</text>
+  <text x="360" y="284" text-anchor="middle" font-size="12" fill="#141B5C">wins when all four line up</text>
+
+  <!-- note -->
+  <rect x="110" y="330" width="500" height="62" rx="8" fill="#FFFFFF" stroke="#C4683A" stroke-width="2"/>
+  <text x="360" y="356" text-anchor="middle" font-size="14" font-weight="bold" fill="#C4683A">A location is only as strong as its weakest driver.</text>
+  <text x="360" y="377" text-anchor="middle" font-size="12" fill="#374151">The weakest one sets the ceiling.</text>
+</svg>

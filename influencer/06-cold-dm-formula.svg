@@ -1,0 +1,31 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">The 4-Element Cold DM Formula</text>
+  <rect x="24" y="62" width="424" height="266" rx="14" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+  <rect x="36" y="76" width="6" height="50" fill="#1E2A8E"/>
+  <text x="52" y="97" font-size="12" fill="#111827">Hi [name], I have used [product] in my [routine] for</text>
+  <text x="52" y="114" font-size="12" fill="#111827">[time] and genuinely love it.</text>
+  <line x1="448" y1="101" x2="470" y2="101" stroke="#1E2A8E" stroke-width="2.5"/>
+  <rect x="470" y="76" width="226" height="50" rx="8" fill="#1E2A8E"/>
+  <text x="583" y="106" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">1. Personalized opener</text>
+  <rect x="36" y="138" width="6" height="50" fill="#3E9B6B"/>
+  <text x="52" y="159" font-size="12" fill="#111827">I create [niche] content for [audience], and my posts</text>
+  <text x="52" y="176" font-size="12" fill="#111827">average [engagement signal].</text>
+  <line x1="448" y1="163" x2="470" y2="163" stroke="#3E9B6B" stroke-width="2.5"/>
+  <rect x="470" y="138" width="226" height="50" rx="8" fill="#3E9B6B"/>
+  <text x="583" y="168" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">2. Niche and audience hook</text>
+  <rect x="36" y="200" width="6" height="50" fill="#C4683A"/>
+  <text x="52" y="221" font-size="12" fill="#111827">I would love to feature [product] in a Reel showing</text>
+  <text x="52" y="238" font-size="12" fill="#111827">my morning routine.</text>
+  <line x1="448" y1="225" x2="470" y2="225" stroke="#C4683A" stroke-width="2.5"/>
+  <rect x="470" y="200" width="226" height="50" rx="8" fill="#C4683A"/>
+  <text x="583" y="230" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">3. Specific content idea</text>
+  <rect x="36" y="262" width="6" height="50" fill="#D4AF37"/>
+  <text x="52" y="291" font-size="12" fill="#111827">Happy to send my media kit if it sounds like a fit.</text>
+  <line x1="448" y1="287" x2="470" y2="287" stroke="#D4AF37" stroke-width="2.5"/>
+  <rect x="470" y="262" width="226" height="50" rx="8" fill="#D4AF37"/>
+  <text x="583" y="292" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">4. Soft call to action</text>
+  <path d="M24 340 V348 H448 V340" fill="none" stroke="#141B5C" stroke-width="2"/>
+  <text x="236" y="370" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Whole DM: five sentences or fewer</text>
+  <text x="360" y="402" text-anchor="middle" font-size="12" fill="#374151">A short message gets read, and a read message is the only one that can earn a reply.</text>
+</svg>

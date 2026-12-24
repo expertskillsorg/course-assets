@@ -1,0 +1,36 @@
+<svg viewBox="0 0 720 500" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="500" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">One Plan, Three Appetite Tiers</text>
+  <line x1="40" y1="78" x2="40.0" y2="428.0" stroke="#D4AF37" stroke-width="4"/>
+  <polygon points="40.0,436.0 34.0,425.0 46.0,425.0" fill="#D4AF37"/>
+  <text x="28" y="255" text-anchor="middle" font-size="12" font-weight="bold" fill="#141B5C" transform="rotate(-90 28 255)">volume grows</text>
+  <circle cx="140" cy="108" r="33" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="3"/>
+  <path d="M140,108 L140.0,80.0 A28,28 0 1 1 123.5,130.7 Z" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M140,108 L123.5,130.7 A28,28 0 0 1 118.6,90.0 Z" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M140,108 L118.6,90.0 A28,28 0 0 1 140.0,80.0 Z" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="240" y="96" text-anchor="start" font-size="17" font-weight="bold" fill="#C4683A">Low appetite</text>
+  <text x="240" y="118" text-anchor="start" font-size="12" fill="#374151">smallest volume: yogurt, a few bites of egg, a slow shake</text>
+  <text x="240" y="135" text-anchor="start" font-size="12" fill="#374151">blander, easy foods; trigger foods scaled back</text>
+  <circle cx="140" cy="228" r="49.28" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="3"/>
+  <path d="M140,228 L140.0,184.0 A44,44 0 1 1 114.1,263.6 Z" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M140,228 L114.1,263.6 A44,44 0 0 1 106.3,199.7 Z" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M140,228 L106.3,199.7 A44,44 0 0 1 140.0,184.0 Z" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="240" y="216" text-anchor="start" font-size="17" font-weight="bold" fill="#1E2A8E">Medium appetite</text>
+  <text x="240" y="238" text-anchor="start" font-size="12" fill="#374151">more volume, still protein-first</text>
+  <circle cx="140" cy="366" r="69.44" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="3"/>
+  <path d="M140,366 L140.0,304.0 A62,62 0 1 1 103.6,416.2 Z" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M140,366 L103.6,416.2 A62,62 0 0 1 92.5,326.1 Z" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M140,366 L92.5,326.1 A62,62 0 0 1 140.0,304.0 Z" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="240" y="354" text-anchor="start" font-size="17" font-weight="bold" fill="#3E9B6B">Returning appetite</text>
+  <text x="240" y="376" text-anchor="start" font-size="12" fill="#374151">most volume and variety,</text>
+  <text x="240" y="393" text-anchor="start" font-size="12" fill="#374151">same protein-first shape</text>
+  <line x1="70" y1="164" x2="696" y2="164" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="70" y1="290" x2="696" y2="290" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="214" y="448" width="14" height="14" rx="2" fill="#1E2A8E"/>
+  <text x="234" y="460" text-anchor="start" font-size="12" fill="#111827">Protein</text>
+  <rect x="304" y="448" width="14" height="14" rx="2" fill="#3E9B6B"/>
+  <text x="324" y="460" text-anchor="start" font-size="12" fill="#111827">Produce</text>
+  <rect x="396" y="448" width="14" height="14" rx="2" fill="#D4AF37"/>
+  <text x="416" y="460" text-anchor="start" font-size="12" fill="#111827">Starch or fat</text>
+  <text x="360" y="486" text-anchor="middle" font-size="12" fill="#374151">Eat from the tier her stomach is at today, not the one she wishes for.</text>
+</svg>

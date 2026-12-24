@@ -1,0 +1,45 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">Pushback: Counter or Hold?</text>
+  <rect x="24" y="178" width="130" height="60" rx="8" fill="#1E2A8E"/>
+  <text x="89" y="204" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">The brand</text>
+  <text x="89" y="222" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">pushes back</text>
+  <path d="M154 208 H178 V104 H192" fill="none" stroke="#374151" stroke-width="2"/>
+  <polygon points="200.0,104.0 191.0,109.0 191.0,99.0" fill="#374151"/>
+  <rect x="200" y="80" width="150" height="48" rx="8" fill="#D4AF37"/>
+  <text x="275" y="109" text-anchor="middle" font-size="14" font-weight="bold" fill="#141B5C">Lower rate</text>
+  <line x1="350" y1="104" x2="408" y2="80" stroke="#3E9B6B" stroke-width="2.5"/>
+  <line x1="350" y1="104" x2="408" y2="128" stroke="#1E2A8E" stroke-width="2.5"/>
+  <rect x="410" y="62" width="286" height="36" rx="6" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/>
+  <text x="420" y="85" font-size="12" font-weight="bold" fill="#3E9B6B">Counter</text>
+  <text x="480" y="85" font-size="11" fill="#111827">meet partway, trade for the gap</text>
+  <rect x="410" y="110" width="286" height="36" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+  <text x="420" y="133" font-size="12" font-weight="bold" fill="#1E2A8E">Hold</text>
+  <text x="480" y="133" font-size="11" fill="#111827">the offer is below your floor</text>
+  <path d="M154 208 H178 V208 H192" fill="none" stroke="#374151" stroke-width="2"/>
+  <polygon points="200.0,208.0 191.0,212.9 191.0,203.1" fill="#374151"/>
+  <rect x="200" y="184" width="150" height="48" rx="8" fill="#D4AF37"/>
+  <text x="275" y="213" text-anchor="middle" font-size="14" font-weight="bold" fill="#141B5C">Gifted only</text>
+  <line x1="350" y1="208" x2="408" y2="184" stroke="#3E9B6B" stroke-width="2.5"/>
+  <line x1="350" y1="208" x2="408" y2="232" stroke="#1E2A8E" stroke-width="2.5"/>
+  <rect x="410" y="166" width="286" height="36" rx="6" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/>
+  <text x="420" y="189" font-size="12" font-weight="bold" fill="#3E9B6B">Counter</text>
+  <text x="480" y="189" font-size="11" fill="#111827">there is real room to trade</text>
+  <rect x="410" y="214" width="286" height="36" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+  <text x="420" y="237" font-size="12" font-weight="bold" fill="#1E2A8E">Hold</text>
+  <text x="480" y="237" font-size="11" fill="#111827">the offer is below your floor</text>
+  <path d="M154 208 H178 V312 H192" fill="none" stroke="#374151" stroke-width="2"/>
+  <polygon points="200.0,312.0 191.0,316.9 191.0,307.1" fill="#374151"/>
+  <rect x="200" y="288" width="150" height="48" rx="8" fill="#D4AF37"/>
+  <text x="275" y="317" text-anchor="middle" font-size="14" font-weight="bold" fill="#141B5C">Exclusivity</text>
+  <line x1="350" y1="312" x2="408" y2="288" stroke="#3E9B6B" stroke-width="2.5"/>
+  <line x1="350" y1="312" x2="408" y2="336" stroke="#1E2A8E" stroke-width="2.5"/>
+  <rect x="410" y="270" width="286" height="36" rx="6" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/>
+  <text x="420" y="293" font-size="12" font-weight="bold" fill="#3E9B6B">Counter</text>
+  <text x="480" y="293" font-size="11" fill="#111827">there is real room to trade</text>
+  <rect x="410" y="318" width="286" height="36" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+  <text x="420" y="341" font-size="12" font-weight="bold" fill="#1E2A8E">Hold</text>
+  <text x="480" y="341" font-size="11" fill="#111827">it is something you will not give</text>
+  <rect x="110" y="372" width="500" height="32" rx="16" fill="#141B5C"/>
+  <text x="360" y="393" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Rule: always ask for something when you give something up.</text>
+</svg>

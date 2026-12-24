@@ -1,0 +1,39 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">Three Green Lights Before You Add a Machine</text>
+
+  <!-- card 1 -->
+  <rect x="30" y="62" width="190" height="136" rx="10" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="3"/>
+  <circle cx="125" cy="104" r="24" fill="#3E9B6B"/>
+  <path d="M113 104 l9 10 l15 -20" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="125" y="156" text-anchor="middle" font-size="17" font-weight="bold" fill="#111827">Cash flow</text>
+  <text x="125" y="178" text-anchor="middle" font-size="12" fill="#374151">the cash is there</text>
+
+  <!-- card 2 -->
+  <rect x="265" y="62" width="190" height="136" rx="10" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="3"/>
+  <circle cx="360" cy="104" r="24" fill="#3E9B6B"/>
+  <path d="M348 104 l9 10 l15 -20" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="360" y="156" text-anchor="middle" font-size="17" font-weight="bold" fill="#111827">Time</text>
+  <text x="360" y="178" text-anchor="middle" font-size="12" fill="#374151">the time is there</text>
+
+  <!-- card 3 -->
+  <rect x="500" y="62" width="190" height="136" rx="10" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="3"/>
+  <circle cx="595" cy="104" r="24" fill="#3E9B6B"/>
+  <path d="M583 104 l9 10 l15 -20" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="595" y="156" text-anchor="middle" font-size="17" font-weight="bold" fill="#111827">Proven location</text>
+  <text x="595" y="178" text-anchor="middle" font-size="12" fill="#374151">the spot is already proven</text>
+
+  <!-- feeding lines -->
+  <line x1="125" y1="198" x2="125" y2="244" stroke="#3E9B6B" stroke-width="4"/>
+  <line x1="595" y1="198" x2="595" y2="244" stroke="#3E9B6B" stroke-width="4"/>
+  <line x1="123" y1="244" x2="597" y2="244" stroke="#3E9B6B" stroke-width="4"/>
+  <line x1="360" y1="198" x2="360" y2="276" stroke="#3E9B6B" stroke-width="4"/>
+  <polygon points="360,290 350,274 370,274" fill="#3E9B6B"/>
+  <text x="376" y="270" font-size="12" font-weight="bold" fill="#3E9B6B">all three green at once</text>
+
+  <!-- decision box -->
+  <rect x="220" y="292" width="280" height="64" rx="10" fill="#1E2A8E"/>
+  <text x="360" y="332" text-anchor="middle" font-size="22" font-weight="bold" fill="#FFFFFF">Add the machine</text>
+
+  <text x="360" y="394" text-anchor="middle" font-size="13" font-weight="bold" fill="#C4683A">Any one red light is a reason to wait.</text>
+</svg>

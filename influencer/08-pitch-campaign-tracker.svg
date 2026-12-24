@@ -1,0 +1,59 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">Your Pitch Campaign Tracker</text>
+  <rect x="24" y="60" width="672" height="40" fill="#1E2A8E"/>
+  <rect x="24" y="60" width="110" height="40" fill="#141B5C"/>
+  <text x="79" y="85" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Brand</text>
+  <text x="184" y="85" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Sent date</text>
+  <text x="294" y="85" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Contact method</text>
+  <text x="409" y="85" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Response</text>
+  <text x="519" y="85" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Follow-up due</text>
+  <text x="635" y="85" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Outcome</text>
+  <rect x="24" y="100" width="672" height="44" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="79" y="127" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Brand A</text>
+  <text x="184" y="127" text-anchor="middle" font-size="12" fill="#374151">[date]</text>
+  <text x="294" y="127" text-anchor="middle" font-size="12" fill="#111827">DM</text>
+  <text x="409" y="127" text-anchor="middle" font-size="12" fill="#111827">None yet</text>
+  <text x="519" y="127" text-anchor="middle" font-size="12" fill="#374151">[date]</text>
+  <rect x="580" y="109" width="110" height="26" rx="13" fill="#1E2A8E"/>
+  <text x="635" y="127" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFFFFF">Just sent</text>
+  <rect x="24" y="144" width="672" height="44" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="79" y="171" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Brand B</text>
+  <text x="184" y="171" text-anchor="middle" font-size="12" fill="#374151">[date]</text>
+  <text x="294" y="171" text-anchor="middle" font-size="12" fill="#111827">Email</text>
+  <text x="409" y="171" text-anchor="middle" font-size="12" fill="#111827">None yet</text>
+  <text x="519" y="171" text-anchor="middle" font-size="12" fill="#374151">[date]</text>
+  <rect x="580" y="153" width="110" height="26" rx="13" fill="#D4AF37"/>
+  <text x="635" y="171" text-anchor="middle" font-size="11" font-weight="bold" fill="#141B5C">Waiting</text>
+  <rect x="24" y="188" width="672" height="44" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="79" y="215" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Brand C</text>
+  <text x="184" y="215" text-anchor="middle" font-size="12" fill="#374151">[date]</text>
+  <text x="294" y="215" text-anchor="middle" font-size="12" fill="#111827">DM</text>
+  <text x="409" y="215" text-anchor="middle" font-size="12" fill="#111827">Replied</text>
+  <text x="519" y="215" text-anchor="middle" font-size="12" fill="#111827">-</text>
+  <rect x="580" y="197" width="110" height="26" rx="13" fill="#3E9B6B"/>
+  <text x="635" y="215" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFFFFF">In conversation</text>
+  <rect x="24" y="232" width="672" height="44" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="79" y="259" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Brand D</text>
+  <text x="184" y="259" text-anchor="middle" font-size="12" fill="#374151">[date]</text>
+  <text x="294" y="259" text-anchor="middle" font-size="12" fill="#111827">Email</text>
+  <text x="409" y="259" text-anchor="middle" font-size="12" fill="#111827">Said no</text>
+  <text x="519" y="259" text-anchor="middle" font-size="12" fill="#111827">-</text>
+  <rect x="580" y="241" width="110" height="26" rx="13" fill="#C4683A"/>
+  <text x="635" y="259" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFFFFF">Closed</text>
+  <rect x="24" y="276" width="672" height="44" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="79" y="303" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">Brand E</text>
+  <text x="184" y="303" text-anchor="middle" font-size="12" fill="#374151">[date]</text>
+  <text x="294" y="303" text-anchor="middle" font-size="12" fill="#111827">DM</text>
+  <text x="409" y="303" text-anchor="middle" font-size="12" fill="#111827">None</text>
+  <text x="519" y="303" text-anchor="middle" font-size="12" fill="#111827">-</text>
+  <rect x="580" y="285" width="110" height="26" rx="13" fill="#374151"/>
+  <text x="635" y="303" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFFFFF">Went quiet</text>
+  <line x1="134" y1="100" x2="134" y2="320" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="234" y1="100" x2="234" y2="320" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="354" y1="100" x2="354" y2="320" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="464" y1="100" x2="464" y2="320" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="574" y1="100" x2="574" y2="320" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="360" y="352" text-anchor="middle" font-size="13" font-weight="bold" fill="#141B5C">One row per brand, updated the moment anything changes.</text>
+  <text x="360" y="378" text-anchor="middle" font-size="12" fill="#374151">A moving pipeline: some just sent, some waiting on a follow-up, some in conversation.</text>
+</svg>

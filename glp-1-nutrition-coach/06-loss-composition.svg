@@ -1,0 +1,26 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="400" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">What the Lost Weight Is Made Of</text>
+  <text x="460" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#374151">Same pounds lost</text>
+  <line x1="240" y1="82" x2="680" y2="82" stroke="#E5E7EB" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="240" y1="82" x2="240" y2="300" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="680" y1="82" x2="680" y2="300" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="228" y="126" text-anchor="end" font-size="13" font-weight="bold" fill="#C4683A">Little protein</text>
+  <text x="228" y="143" text-anchor="end" font-size="13" font-weight="bold" fill="#C4683A">and movement</text>
+  <rect x="240" y="100" width="290" height="60" rx="0" fill="#1E2A8E"/>
+  <rect x="530" y="100" width="150" height="60" rx="0" fill="#C4683A"/>
+  <text x="385" y="135" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Fat lost</text>
+  <text x="605" y="135" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Muscle lost</text>
+  <text x="672" y="180" text-anchor="end" font-size="12" fill="#C4683A">a large share can come from muscle</text>
+  <text x="228" y="238" text-anchor="end" font-size="13" font-weight="bold" fill="#3E9B6B">Enough protein and</text>
+  <text x="228" y="255" text-anchor="end" font-size="13" font-weight="bold" fill="#3E9B6B">resistance movement</text>
+  <rect x="240" y="212" width="395" height="60" rx="0" fill="#1E2A8E"/>
+  <rect x="635" y="212" width="45" height="60" rx="0" fill="#C4683A"/>
+  <text x="437" y="247" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Fat lost</text>
+  <text x="672" y="292" text-anchor="end" font-size="12" font-weight="bold" fill="#3E9B6B">far more muscle kept</text>
+  <rect x="250" y="326" width="14" height="14" rx="2" fill="#1E2A8E"/>
+  <text x="270" y="338" text-anchor="start" font-size="12" fill="#111827">Fat lost</text>
+  <rect x="360" y="326" width="14" height="14" rx="2" fill="#C4683A"/>
+  <text x="380" y="338" text-anchor="start" font-size="12" fill="#111827">Muscle lost</text>
+  <text x="360" y="376" text-anchor="middle" font-size="11" fill="#374151">Bar sizes are illustrative, not measured figures.</text>
+</svg>

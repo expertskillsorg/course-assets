@@ -1,0 +1,49 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">BIFF Anatomy and Three Ways to Communicate</text>
+  <text x="180" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#1E2A8E">ANATOMY OF A BIFF RESPONSE</text>
+  <text x="530" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#1E2A8E">HOW THE THREE METHODS COMPARE</text>
+  <line x1="350" y1="60" x2="350" y2="392" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="20" y="86" width="316" height="68" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <rect x="20" y="86" width="60" height="68" rx="8" fill="#1E2A8E"/>
+  <text x="50" y="132" text-anchor="middle" font-size="34" font-weight="bold" fill="#D4AF37">B</text>
+  <text x="92" y="108" text-anchor="start" font-size="14" font-weight="bold" fill="#141B5C">Brief</text>
+  <text x="92" y="126" text-anchor="start" font-size="11" fill="#374151">A few sentences, not a wall of text.</text>
+  <text x="92" y="141" text-anchor="start" font-size="11" fill="#374151">Length invites a fight.</text>
+  <rect x="20" y="163" width="316" height="68" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <rect x="20" y="163" width="60" height="68" rx="8" fill="#141B5C"/>
+  <text x="50" y="209" text-anchor="middle" font-size="34" font-weight="bold" fill="#D4AF37">I</text>
+  <text x="92" y="185" text-anchor="start" font-size="14" font-weight="bold" fill="#141B5C">Informative</text>
+  <text x="92" y="203" text-anchor="start" font-size="11" fill="#374151">Stick to the useful facts,</text>
+  <text x="92" y="218" text-anchor="start" font-size="11" fill="#374151">not opinions or defenses.</text>
+  <rect x="20" y="240" width="316" height="68" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <rect x="20" y="240" width="60" height="68" rx="8" fill="#1E2A8E"/>
+  <text x="50" y="286" text-anchor="middle" font-size="34" font-weight="bold" fill="#D4AF37">F</text>
+  <text x="92" y="262" text-anchor="start" font-size="14" font-weight="bold" fill="#141B5C">Friendly</text>
+  <text x="92" y="280" text-anchor="start" font-size="11" fill="#374151">A neutral, civil tone,</text>
+  <text x="92" y="295" text-anchor="start" font-size="11" fill="#374151">even a simple "Thanks."</text>
+  <rect x="20" y="317" width="316" height="68" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <rect x="20" y="317" width="60" height="68" rx="8" fill="#141B5C"/>
+  <text x="50" y="363" text-anchor="middle" font-size="34" font-weight="bold" fill="#D4AF37">F</text>
+  <text x="92" y="339" text-anchor="start" font-size="14" font-weight="bold" fill="#141B5C">Firm</text>
+  <text x="92" y="357" text-anchor="start" font-size="11" fill="#374151">Closes the loop and does not</text>
+  <text x="92" y="372" text-anchor="start" font-size="11" fill="#374151">beg for the last word.</text>
+  <rect x="364" y="86" width="336" height="90" rx="8" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+  <rect x="364" y="86" width="336" height="28" rx="8" fill="#1E2A8E"/>
+  <text x="532" y="105" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">BIFF</text>
+  <text x="532" y="132" text-anchor="middle" font-size="12" font-weight="bold" fill="#111827">For messages that need a real answer.</text>
+  <text x="532" y="150" text-anchor="middle" font-size="11" fill="#374151">Answers the question and gives the</text>
+  <text x="532" y="165" text-anchor="middle" font-size="11" fill="#374151">conflict nothing to grab onto.</text>
+  <rect x="364" y="190" width="336" height="90" rx="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+  <rect x="364" y="190" width="336" height="28" rx="8" fill="#374151"/>
+  <text x="532" y="209" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Gray rock</text>
+  <text x="532" y="236" text-anchor="middle" font-size="12" font-weight="bold" fill="#111827">For provocations and bait.</text>
+  <text x="532" y="254" text-anchor="middle" font-size="11" fill="#374151">Flat, minimal, or no response.</text>
+  <text x="532" y="269" text-anchor="middle" font-size="11" fill="#374151">Starves the drama instead of feeding it.</text>
+  <rect x="364" y="294" width="336" height="90" rx="8" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+  <rect x="364" y="294" width="336" height="28" rx="8" fill="#3E9B6B"/>
+  <text x="532" y="313" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Direct communication</text>
+  <text x="532" y="340" text-anchor="middle" font-size="12" font-weight="bold" fill="#111827">For a cooperative co-parent.</text>
+  <text x="532" y="358" text-anchor="middle" font-size="11" fill="#374151">Open, warm, normal back-and-forth.</text>
+  <text x="532" y="373" text-anchor="middle" font-size="11" fill="#374151">The goal where it is possible.</text>
+</svg>

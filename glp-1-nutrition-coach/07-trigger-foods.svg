@@ -1,0 +1,54 @@
+<svg viewBox="0 0 720 430" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="430" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">Trigger Foods to Scale Back</text>
+  <rect x="19" y="60" width="160" height="170" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="19" y="60" width="160" height="40" rx="8" fill="#C4683A"/>
+  <text x="99" y="85" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Greasy and fried</text>
+  <text x="99" y="122" text-anchor="middle" font-size="11" fill="#111827">fried food, fatty fast</text>
+  <text x="99" y="137" text-anchor="middle" font-size="11" fill="#111827">food, oily dishes</text>
+  <line x1="39" y1="152" x2="159" y2="152" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="99" y="172" text-anchor="middle" font-size="11" font-weight="bold" fill="#C4683A">Tends to worsen</text>
+  <text x="99" y="190" text-anchor="middle" font-size="11" fill="#111827">nausea, overfull</text>
+  <text x="99" y="205" text-anchor="middle" font-size="11" fill="#111827">heavy feeling</text>
+  <line x1="99" y1="230" x2="99.0" y2="250.0" stroke="#374151" stroke-width="3"/>
+  <polygon points="99.0,258.0 93.0,247.0 105.0,247.0" fill="#374151"/>
+  <rect x="193" y="60" width="160" height="170" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="193" y="60" width="160" height="40" rx="8" fill="#C4683A"/>
+  <text x="273" y="85" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Very rich</text>
+  <text x="273" y="122" text-anchor="middle" font-size="11" fill="#111827">cream sauces, heavy</text>
+  <text x="273" y="137" text-anchor="middle" font-size="11" fill="#111827">cheese, rich desserts</text>
+  <line x1="213" y1="152" x2="333" y2="152" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="273" y="172" text-anchor="middle" font-size="11" font-weight="bold" fill="#C4683A">Tends to worsen</text>
+  <text x="273" y="190" text-anchor="middle" font-size="11" fill="#111827">reflux</text>
+  <line x1="273" y1="230" x2="273.0" y2="250.0" stroke="#374151" stroke-width="3"/>
+  <polygon points="273.0,258.0 267.0,247.0 279.0,247.0" fill="#374151"/>
+  <rect x="367" y="60" width="160" height="170" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="367" y="60" width="160" height="40" rx="8" fill="#C4683A"/>
+  <text x="447" y="85" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Very sweet</text>
+  <text x="447" y="122" text-anchor="middle" font-size="11" fill="#111827">sugary drinks, candy,</text>
+  <text x="447" y="137" text-anchor="middle" font-size="11" fill="#111827">large sweet portions</text>
+  <line x1="387" y1="152" x2="507" y2="152" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="447" y="172" text-anchor="middle" font-size="11" font-weight="bold" fill="#C4683A">Tends to worsen</text>
+  <text x="447" y="190" text-anchor="middle" font-size="11" fill="#111827">queasiness, shakiness,</text>
+  <text x="447" y="205" text-anchor="middle" font-size="11" fill="#111827">loose stools</text>
+  <line x1="447" y1="230" x2="447.0" y2="250.0" stroke="#374151" stroke-width="3"/>
+  <polygon points="447.0,258.0 441.0,247.0 453.0,247.0" fill="#374151"/>
+  <rect x="541" y="60" width="160" height="170" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="541" y="60" width="160" height="40" rx="8" fill="#C4683A"/>
+  <text x="621" y="85" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Large and fast meals</text>
+  <text x="621" y="122" text-anchor="middle" font-size="11" fill="#111827">big portions</text>
+  <text x="621" y="137" text-anchor="middle" font-size="11" fill="#111827">eaten quickly</text>
+  <line x1="561" y1="152" x2="681" y2="152" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="621" y="172" text-anchor="middle" font-size="11" font-weight="bold" fill="#C4683A">Tends to worsen</text>
+  <text x="621" y="190" text-anchor="middle" font-size="11" fill="#111827">GLP-1 symptoms</text>
+  <line x1="621" y1="230" x2="621.0" y2="250.0" stroke="#374151" stroke-width="3"/>
+  <polygon points="621.0,258.0 615.0,247.0 627.0,247.0" fill="#374151"/>
+  <rect x="19" y="260" width="682" height="42" rx="8" fill="#1E2A8E"/>
+  <text x="360" y="287" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Scale these back during the rough weeks</text>
+  <line x1="360" y1="302" x2="360.0" y2="326.0" stroke="#3E9B6B" stroke-width="4"/>
+  <polygon points="360.0,334.0 354.0,323.0 366.0,323.0" fill="#3E9B6B"/>
+  <rect x="160" y="336" width="400" height="58" rx="8" fill="#3E9B6B"/>
+  <text x="360" y="361" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">GLP-1 symptoms ease</text>
+  <text x="360" y="381" text-anchor="middle" font-size="11" fill="#FFFFFF">not banned forever: bring them back carefully later</text>
+  <text x="360" y="416" text-anchor="middle" font-size="11" fill="#374151">A slowed, sensitive stomach handles these foods worst.</text>
+</svg>

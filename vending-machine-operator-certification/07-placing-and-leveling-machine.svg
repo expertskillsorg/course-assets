@@ -1,0 +1,80 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">Placing and Leveling the Machine</text>
+
+  <!-- wall and floor -->
+  <rect x="30" y="56" width="380" height="274" fill="#E5E7EB" opacity="0.5"/>
+  <text x="44" y="78" font-size="12" font-weight="bold" fill="#374151">WALL</text>
+  <line x1="30" y1="330" x2="410" y2="330" stroke="#374151" stroke-width="2"/>
+
+  <!-- walkway band -->
+  <line x1="30" y1="346" x2="410" y2="346" stroke="#C4683A" stroke-width="2" stroke-dasharray="8 5"/>
+  <line x1="30" y1="380" x2="410" y2="380" stroke="#C4683A" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="220" y="368" text-anchor="middle" font-size="12" font-weight="bold" fill="#C4683A">Walkway kept clear</text>
+  <line x1="60" y1="363" x2="120" y2="363" stroke="#C4683A" stroke-width="2"/>
+  <polygon points="50,363 62,357 62,369" fill="#C4683A"/>
+  <line x1="320" y1="363" x2="380" y2="363" stroke="#C4683A" stroke-width="2"/>
+  <polygon points="390,363 378,357 378,369" fill="#C4683A"/>
+
+  <!-- machine against the wall -->
+  <rect x="90" y="112" width="130" height="210" rx="6" fill="#1E2A8E"/>
+  <rect x="102" y="126" width="80" height="140" fill="#FFFFFF"/>
+  <line x1="102" y1="161" x2="182" y2="161" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="102" y1="196" x2="182" y2="196" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="102" y1="231" x2="182" y2="231" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="192" y="136" width="18" height="36" rx="2" fill="#141B5C"/>
+  <rect x="195" y="141" width="12" height="8" fill="#D4AF37"/>
+  <rect x="102" y="280" width="80" height="26" rx="3" fill="#141B5C"/>
+  <rect x="98" y="322" width="14" height="8" fill="#141B5C"/>
+  <rect x="198" y="322" width="14" height="8" fill="#141B5C"/>
+
+  <!-- level on top of the machine -->
+  <rect x="115" y="102" width="80" height="10" rx="2" fill="#D4AF37"/>
+  <rect x="143" y="104" width="24" height="6" rx="3" fill="#FFFFFF"/>
+  <circle cx="155" cy="107" r="3" fill="#3E9B6B"/>
+  <text x="155" y="94" text-anchor="middle" font-size="11" font-weight="bold" fill="#111827">Against the wall</text>
+
+  <!-- grounded outlet -->
+  <rect x="268" y="232" width="26" height="36" rx="3" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+  <line x1="276" y1="240" x2="276" y2="250" stroke="#374151" stroke-width="2"/>
+  <line x1="286" y1="240" x2="286" y2="250" stroke="#374151" stroke-width="2"/>
+  <circle cx="281" cy="259" r="3" fill="#374151"/>
+  <path d="M220 296 C 250 300 281 300 281 270" fill="none" stroke="#111827" stroke-width="3"/>
+  <text x="250" y="204" font-size="12" font-weight="bold" fill="#111827">Grounded outlet,</text>
+  <text x="250" y="220" font-size="11" fill="#374151">own circuit where you can</text>
+
+  <!-- leader to close-up -->
+  <circle cx="205" cy="326" r="13" fill="none" stroke="#3E9B6B" stroke-width="2"/>
+  <line x1="218" y1="325" x2="440" y2="300" stroke="#3E9B6B" stroke-width="2" stroke-dasharray="5 4"/>
+
+  <!-- close-up inset -->
+  <rect x="440" y="56" width="250" height="290" rx="10" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+  <text x="565" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#141B5C">Close-up: corner leveling foot</text>
+
+  <rect x="456" y="94" width="150" height="96" fill="#1E2A8E"/>
+  <text x="531" y="146" text-anchor="middle" font-size="12" fill="#FFFFFF">machine corner</text>
+  <rect x="566" y="190" width="14" height="38" fill="#374151"/>
+  <line x1="566" y1="198" x2="580" y2="198" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="566" y1="207" x2="580" y2="207" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="566" y1="216" x2="580" y2="216" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="551" y="228" width="44" height="10" rx="3" fill="#141B5C"/>
+  <line x1="450" y1="238" x2="680" y2="238" stroke="#374151" stroke-width="2"/>
+
+  <line x1="612" y1="200" x2="612" y2="224" stroke="#C4683A" stroke-width="2"/>
+  <polygon points="612,192 606,203 618,203" fill="#C4683A"/>
+  <polygon points="612,232 606,221 618,221" fill="#C4683A"/>
+  <text x="624" y="208" font-size="11" fill="#111827">screws up</text>
+  <text x="624" y="222" font-size="11" fill="#111827">and down</text>
+  <text x="500" y="218" text-anchor="middle" font-size="11" fill="#111827">leveling foot</text>
+
+  <!-- level reading -->
+  <rect x="475" y="262" width="180" height="26" rx="4" fill="#D4AF37"/>
+  <rect x="535" y="268" width="60" height="14" rx="7" fill="#FFFFFF"/>
+  <line x1="554" y1="268" x2="554" y2="282" stroke="#141B5C" stroke-width="1.5"/>
+  <line x1="576" y1="268" x2="576" y2="282" stroke="#141B5C" stroke-width="1.5"/>
+  <ellipse cx="565" cy="275" rx="8" ry="5" fill="#3E9B6B"/>
+  <text x="565" y="310" text-anchor="middle" font-size="12" font-weight="bold" fill="#3E9B6B">Level reads flat</text>
+  <text x="565" y="328" text-anchor="middle" font-size="11" fill="#374151">machine sits flat and does not rock</text>
+
+  <text x="360" y="406" text-anchor="middle" font-size="12" fill="#374151">Against a wall, out of walkways, near the outlet it will use. Adjust the foot at each corner.</text>
+</svg>

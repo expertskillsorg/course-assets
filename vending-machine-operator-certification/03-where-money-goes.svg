@@ -1,0 +1,44 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">Where a Machine's Monthly Revenue Goes</text>
+  <text x="360" y="58" text-anchor="middle" font-size="12" fill="#374151">Example: about 25 sales a day, roughly 750 sales a month at about $1.50 each</text>
+
+  <!-- total bracket -->
+  <text x="360" y="90" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">Monthly revenue: about $1,125</text>
+  <line x1="30" y1="102" x2="690" y2="102" stroke="#374151" stroke-width="2"/>
+  <line x1="30" y1="96" x2="30" y2="108" stroke="#374151" stroke-width="2"/>
+  <line x1="690" y1="96" x2="690" y2="108" stroke="#374151" stroke-width="2"/>
+
+  <!-- breakdown bar: 660px = $1,125 -->
+  <rect x="30" y="116" width="264" height="70" fill="#C4683A"/>
+  <rect x="294" y="116" width="66" height="70" fill="#1E2A8E"/>
+  <rect x="360" y="116" width="24" height="70" fill="#D4AF37"/>
+  <rect x="384" y="116" width="41" height="70" fill="#374151"/>
+  <rect x="425" y="116" width="265" height="70" fill="#3E9B6B"/>
+
+  <text x="162" y="146" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Product cost</text>
+  <text x="162" y="170" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">$450</text>
+  <text x="327" y="156" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">$113</text>
+  <text x="404" y="156" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">$70</text>
+  <text x="557" y="146" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Operator's net profit</text>
+  <text x="557" y="170" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">$452</text>
+
+  <!-- leader lines -->
+  <line x1="327" y1="188" x2="250" y2="222" stroke="#1E2A8E" stroke-width="1.5"/>
+  <line x1="372" y1="188" x2="372" y2="280" stroke="#D4AF37" stroke-width="1.5"/>
+  <line x1="404" y1="188" x2="500" y2="222" stroke="#374151" stroke-width="1.5"/>
+
+  <text x="250" y="238" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E2A8E">Location commission</text>
+  <text x="250" y="255" text-anchor="middle" font-size="11" fill="#374151">10% of revenue, about $113</text>
+
+  <text x="372" y="296" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">Card fees</text>
+  <text x="372" y="313" text-anchor="middle" font-size="11" fill="#374151">roughly $40</text>
+
+  <text x="500" y="238" text-anchor="middle" font-size="13" font-weight="bold" fill="#374151">Operating costs</text>
+  <text x="500" y="255" text-anchor="middle" font-size="11" fill="#374151">gas plus repair reserve, about $70</text>
+
+  <!-- summary -->
+  <rect x="110" y="336" width="500" height="60" rx="8" fill="#FFFFFF" stroke="#D4AF37" stroke-width="2"/>
+  <text x="360" y="360" text-anchor="middle" font-size="15" font-weight="bold" fill="#141B5C">About $1,125 went in. About $452 stayed.</text>
+  <text x="360" y="382" text-anchor="middle" font-size="12" fill="#374151">Gross profit (revenue minus product cost) was about $675.</text>
+</svg>

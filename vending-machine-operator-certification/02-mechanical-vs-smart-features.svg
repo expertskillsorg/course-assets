@@ -1,0 +1,75 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <rect x="0" y="0" width="720" height="420" fill="#FFFFFF"/>
+  <text x="360" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#141B5C">Mechanical vs. Smart Machines</text>
+
+  <!-- header -->
+  <rect x="180" y="56" width="255" height="44" fill="#374151"/>
+  <text x="307" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Mechanical machine</text>
+  <rect x="435" y="56" width="255" height="44" fill="#1E2A8E"/>
+  <text x="562" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Smart machine</text>
+
+  <!-- row shading -->
+  <rect x="30" y="100" width="660" height="54" fill="#E5E7EB" opacity="0.45"/>
+  <rect x="30" y="208" width="660" height="54" fill="#E5E7EB" opacity="0.45"/>
+  <rect x="30" y="316" width="660" height="54" fill="#E5E7EB" opacity="0.45"/>
+
+  <!-- grid -->
+  <rect x="30" y="100" width="660" height="270" fill="none" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="180" y1="100" x2="180" y2="370" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="435" y1="100" x2="435" y2="370" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="30" y1="154" x2="690" y2="154" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="30" y1="208" x2="690" y2="208" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="30" y1="262" x2="690" y2="262" stroke="#E5E7EB" stroke-width="2"/>
+  <line x1="30" y1="316" x2="690" y2="316" stroke="#E5E7EB" stroke-width="2"/>
+
+  <!-- row labels -->
+  <text x="44" y="132" font-size="14" font-weight="bold" fill="#111827">Payment</text>
+  <text x="44" y="186" font-size="14" font-weight="bold" fill="#111827">Sales data</text>
+  <text x="44" y="240" font-size="14" font-weight="bold" fill="#111827">Fault alerts</text>
+  <text x="44" y="294" font-size="14" font-weight="bold" fill="#111827">Price changes</text>
+  <text x="44" y="348" font-size="14" font-weight="bold" fill="#111827">Cost</text>
+
+  <!-- Row 1: payment -->
+  <circle cx="202" cy="127" r="5" fill="#374151"/>
+  <text x="224" y="124" font-size="12" fill="#111827">Cash only:</text>
+  <text x="224" y="140" font-size="12" fill="#111827">coins and bills</text>
+  <path d="M449 127 l6 7 l10 -14" fill="none" stroke="#3E9B6B" stroke-width="3.5"/>
+  <text x="479" y="124" font-size="12" fill="#111827">Cash plus tap-to-pay cards</text>
+  <text x="479" y="140" font-size="12" fill="#111827">and phone wallets</text>
+
+  <!-- Row 2: sales data -->
+  <line x1="195" y1="174" x2="209" y2="188" stroke="#C4683A" stroke-width="3.5"/>
+  <line x1="209" y1="174" x2="195" y2="188" stroke="#C4683A" stroke-width="3.5"/>
+  <text x="224" y="178" font-size="12" fill="#111827">No data. Open the machine</text>
+  <text x="224" y="194" font-size="12" fill="#111827">and look</text>
+  <path d="M449 181 l6 7 l10 -14" fill="none" stroke="#3E9B6B" stroke-width="3.5"/>
+  <text x="479" y="178" font-size="12" fill="#111827">Telemetry reports sales</text>
+  <text x="479" y="194" font-size="12" fill="#111827">and stock to an app</text>
+
+  <!-- Row 3: alerts -->
+  <line x1="195" y1="228" x2="209" y2="242" stroke="#C4683A" stroke-width="3.5"/>
+  <line x1="209" y1="228" x2="195" y2="242" stroke="#C4683A" stroke-width="3.5"/>
+  <text x="224" y="232" font-size="12" fill="#111827">No alerts. You find out</text>
+  <text x="224" y="248" font-size="12" fill="#111827">on your next visit</text>
+  <path d="M449 235 l6 7 l10 -14" fill="none" stroke="#3E9B6B" stroke-width="3.5"/>
+  <text x="479" y="232" font-size="12" fill="#111827">Remote alert when</text>
+  <text x="479" y="248" font-size="12" fill="#111827">a machine goes down</text>
+
+  <!-- Row 4: price changes -->
+  <circle cx="202" cy="289" r="5" fill="#374151"/>
+  <text x="224" y="286" font-size="12" fill="#111827">At the keypad,</text>
+  <text x="224" y="302" font-size="12" fill="#111827">standing at the machine</text>
+  <path d="M449 289 l6 7 l10 -14" fill="none" stroke="#3E9B6B" stroke-width="3.5"/>
+  <text x="479" y="286" font-size="12" fill="#111827">Price control from an app,</text>
+  <text x="479" y="302" font-size="12" fill="#111827">without driving anywhere</text>
+
+  <!-- Row 5: cost -->
+  <circle cx="202" cy="343" r="5" fill="#374151"/>
+  <text x="224" y="340" font-size="12" fill="#111827">Cheaper to buy, fewer</text>
+  <text x="224" y="356" font-size="12" fill="#111827">electronics to break</text>
+  <circle cx="457" cy="343" r="5" fill="#374151"/>
+  <text x="479" y="340" font-size="12" fill="#111827">Costs more up front,</text>
+  <text x="479" y="356" font-size="12" fill="#111827">plus a small monthly fee</text>
+
+  <text x="360" y="398" text-anchor="middle" font-size="12" fill="#374151">The same cabinet, two different brains.</text>
+</svg>
