@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="What to do when an extension still holds">
+<title>What to do when an extension still holds</title>
+<rect width="800" height="500" fill="#FFFFFF"/>
+<text x="400" y="32" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#141B5C" text-anchor="middle">What to do when an extension still holds</text>
+<rect x="40" y="56" width="220" height="70" rx="12" fill="#EEF1FB" stroke="#1E2A8E" stroke-width="2.2" /><text x="150" y="86" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Label time is up.</text><text x="150" y="106" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Nudge one extension.</text>
+<path d="M260 91L312 91M303.2 86.2L312 91L303.2 95.8" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="318" y="56" width="164" height="70" rx="12" fill="#FFF" stroke="#1E2A8E" stroke-width="2.2" /><text x="400" y="96" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Does it glide?</text>
+<path d="M482 91L552 91M543.2 86.2L552 91L543.2 95.8" fill="none" stroke="#3E9B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="516" y="80" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#3E9B6B" text-anchor="middle">Yes</text>
+<rect x="558" y="56" width="202" height="70" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.2" /><text x="659" y="86" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Slide it off,</text><text x="659" y="106" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">lid to tip</text>
+<path d="M400 126L400 172M404.8 163.2L400 172L395.2 163.2" fill="none" stroke="#C4683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="414" y="154" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#C4683A" text-anchor="start">No</text>
+<rect x="290" y="178" width="220" height="70" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.2" /><text x="400" y="208" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Let go. Lift off the old</text><text x="400" y="228" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">remover, add fresh.</text>
+<path d="M400 248L400 290M404.8 281.2L400 290L395.2 281.2" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="290" y="296" width="220" height="70" rx="12" fill="#FFF" stroke="#1E2A8E" stroke-width="2.2" /><text x="400" y="326" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Wait, then nudge.</text><text x="400" y="346" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="middle">Inside the label limit?</text>
+<path d="M290 331H150V126" fill="none" stroke="#3E9B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 160L150 130M145.2 138.8L150 130L154.8 138.8" fill="none" stroke="#3E9B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="220" y="320" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#3E9B6B" text-anchor="middle">Yes, test again</text>
+<path d="M510 331L552 331M543.2 326.2L552 331L543.2 335.8" fill="none" stroke="#C4683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="530" y="320" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#C4683A" text-anchor="middle">No</text>
+<rect x="558" y="290" width="202" height="82" rx="12" fill="#FAEFE9" stroke="#C4683A" stroke-width="2.2" /><text x="659" y="316" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Clean it all away.</text><text x="659" y="336" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Leave the rest on and</text><text x="659" y="356" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">book another day.</text>
+<text x="400" y="426" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#C0392B" text-anchor="middle">Never the answer: a harder pull, fingers, oil, or scissors</text>
+<text x="400" y="458" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E2A8E" text-anchor="middle">Stinging or remover in the eye at any point: Stop, Rinse, Refer</text>
+</svg>

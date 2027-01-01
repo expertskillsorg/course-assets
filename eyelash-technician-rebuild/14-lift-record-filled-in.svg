@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-label="Filled-in lash lift record">
+<title>Filled-in lash lift record</title>
+<rect width="800" height="470" fill="#FFFFFF"/>
+<rect x="60" y="20" width="680" height="430" rx="14" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5" /><path d="M60 64V34a14 14 0 0 1 14 -14H726a14 14 0 0 1 14 14V64Z" fill="#1E2A8E"/><text x="400" y="49" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Lash Lift Record</text>
+<text x="90" y="94" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">Client: Mireille</text>
+<text x="470" y="94" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Photos: front and side</text>
+
+<path d="M80 110H720" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="139" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E2A8E" text-anchor="start">Lashes</text>
+<text x="250" y="139" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Average, 9 mm center, tinted 3 weeks ago</text>
+
+<path d="M80 156H720" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="185" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E2A8E" text-anchor="start">Shield</text>
+<text x="250" y="185" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Medium, round face, both eyes</text>
+
+<path d="M80 202H720" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="231" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E2A8E" text-anchor="start">Lift lotion</text>
+<text x="250" y="231" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Right 5 min, left 5 min, checked at 4</text>
+
+<path d="M80 248H720" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="277" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E2A8E" text-anchor="start">Setting lotion</text>
+<text x="250" y="277" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Right 5 min, left 5 min</text>
+
+<path d="M80 294H720" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="323" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E2A8E" text-anchor="start">Products</text>
+<text x="250" y="323" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Kit name, batch number for each lotion</text>
+
+<path d="M80 340H720" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="369" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E2A8E" text-anchor="start">Result</text>
+<text x="250" y="369" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Even lift, skin clear, no stinging</text>
+<rect x="76" y="388" width="648" height="44" rx="8" fill="#FBF5DF" />
+<path d="M80 386H720" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="415" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E2A8E" text-anchor="start">Next time</text>
+<text x="250" y="415" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">Same shield, start at 5 minutes</text>
+</svg>

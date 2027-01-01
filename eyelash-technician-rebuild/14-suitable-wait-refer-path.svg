@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-label="Decision path for lash lift suitability">
+<title>Decision path for lash lift suitability</title>
+<rect width="800" height="540" fill="#FFFFFF"/>
+<text x="400" y="34" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#141B5C" text-anchor="middle">Three questions before every lift</text>
+<rect x="40" y="70" width="390" height="76" rx="12" fill="#EEF1FB" stroke="#1E2A8E" stroke-width="2.5" /><text x="235" y="113" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Any sign on the eye, lid, or skin?</text>
+<ellipse cx="40" cy="70" rx="14" ry="14" fill="#1E2A8E" /><text x="40" y="75" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+<path d="M434 108L520 108M512.3 112.6L520 108L512.3 103.4" fill="none" stroke="#C0392B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="476" y="98" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#C0392B" text-anchor="middle">Yes</text>
+<rect x="528" y="66" width="252" height="84" rx="12" fill="#FFFFFF" stroke="#C0392B" stroke-width="2.5" />
+<text x="654" y="90" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#C0392B" text-anchor="middle">REFER</text>
+<text x="654" y="112" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">No service.</text><text x="654" y="132" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">A doctor looks first.</text>
+<path d="M235 148L235 186M230.4 178.3L235 186L239.6 178.3" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="248" y="172" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">No</text>
+<rect x="40" y="192" width="390" height="76" rx="12" fill="#EEF1FB" stroke="#1E2A8E" stroke-width="2.5" /><text x="235" y="225" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Allergy, recent surgery, pregnancy,</text><text x="235" y="245" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">medicine, or irritated skin?</text>
+<ellipse cx="40" cy="192" rx="14" ry="14" fill="#1E2A8E" /><text x="40" y="197" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+<path d="M434 230L520 230M512.3 234.6L520 230L512.3 225.4" fill="none" stroke="#9A7A12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="476" y="220" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#9A7A12" text-anchor="middle">Yes</text>
+<rect x="528" y="188" width="252" height="84" rx="12" fill="#FFFFFF" stroke="#9A7A12" stroke-width="2.5" />
+<text x="654" y="212" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#9A7A12" text-anchor="middle">WAIT</text>
+<text x="654" y="234" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">Clearance, doctor, or calm skin.</text><text x="654" y="254" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">Known allergy: not this kit.</text>
+<path d="M235 270L235 308M230.4 300.3L235 308L239.6 300.3" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="248" y="294" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">No</text>
+<rect x="40" y="314" width="390" height="76" rx="12" fill="#EEF1FB" stroke="#1E2A8E" stroke-width="2.5" /><text x="235" y="347" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Long and healthy enough, no extensions,</text><text x="235" y="367" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">and past the last lift?</text>
+<ellipse cx="40" cy="314" rx="14" ry="14" fill="#1E2A8E" /><text x="40" y="319" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+<path d="M434 352L520 352M512.3 356.6L520 352L512.3 347.4" fill="none" stroke="#9A7A12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="476" y="342" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#9A7A12" text-anchor="middle">No</text>
+<rect x="528" y="310" width="252" height="84" rx="12" fill="#FFFFFF" stroke="#9A7A12" stroke-width="2.5" />
+<text x="654" y="334" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#9A7A12" text-anchor="middle">WAIT</text>
+<text x="654" y="356" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">New growth first,</text><text x="654" y="376" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">then look again.</text>
+<path d="M235 392L235 430M230.4 422.3L235 430L239.6 422.3" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="248" y="416" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">Yes</text>
+<rect x="90" y="436" width="290" height="76" rx="12" fill="#3E9B6B" />
+<text x="235" y="468" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">SUITABLE</text>
+<text x="235" y="492" font-family="Arial, sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle">Test, consent, photos, then book</text>
+</svg>

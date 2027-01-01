@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" role="img" aria-label="Normal loss beside an early drop">
+<title>Normal loss beside an early drop</title>
+<rect width="800" height="490" fill="#FFFFFF"/>
+<text x="400" y="32" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#141B5C" text-anchor="middle">Normal loss beside an early drop</text>
+<path d="M80 400H560" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="405" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="end">0</text>
+<path d="M80 345H560" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="350" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="end">15</text>
+<path d="M80 290H560" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="295" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="end">30</text>
+<path d="M80 235H560" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="240" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="end">45</text>
+<path d="M80 180H560" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="185" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="end">60</text>
+<path d="M80 125H560" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="130" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="end">75</text>
+<path d="M80 70H560" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="75" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="end">90</text>
+<path d="M80 400v6" fill="none" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="426" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">Start</text>
+<path d="M148.57142857142856 400v6" fill="none" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="148.57142857142856" y="426" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">Day 3</text>
+<path d="M240 400v6" fill="none" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="240" y="426" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">Day 7</text>
+<path d="M400 400v6" fill="none" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="426" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">Day 14</text>
+<path d="M560 400v6" fill="none" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="426" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">Day 21</text>
+<rect x="80" y="70" width="68.57142857142856" height="330" rx="0" fill="#FAEFE9" />
+<path d="M80 70V400H560" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 70L148.57142857142856 92L240 121.33333333333331L400 172.66666666666666L560 224" fill="none" stroke="#3E9B6B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="148.6" cy="92" rx="6" ry="6" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" /><ellipse cx="240" cy="121.3" rx="6" ry="6" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" /><ellipse cx="400" cy="172.7" rx="6" ry="6" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" /><ellipse cx="560" cy="224" rx="6" ry="6" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" />
+<path d="M80 70L148.57142857142856 180L240 209.33333333333334L400 260.66666666666663L560 312" fill="none" stroke="#C4683A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="148.6" cy="180" rx="6" ry="6" fill="#C4683A" stroke="#FFFFFF" stroke-width="2" /><ellipse cx="240" cy="209.3" rx="6" ry="6" fill="#C4683A" stroke="#FFFFFF" stroke-width="2" /><ellipse cx="400" cy="260.7" rx="6" ry="6" fill="#C4683A" stroke="#FFFFFF" stroke-width="2" /><ellipse cx="560" cy="312" rx="6" ry="6" fill="#C4683A" stroke="#FFFFFF" stroke-width="2" />
+<text x="240" y="107.33333333333331" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2C7550" text-anchor="middle">76</text>
+<text x="400" y="158.66666666666666" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2C7550" text-anchor="middle">62</text>
+<text x="560" y="210" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2C7550" text-anchor="middle">48</text>
+<text x="164.57142857142856" y="172" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#C4683A" text-anchor="middle">60</text>
+<text x="240" y="233.33333333333334" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#C4683A" text-anchor="middle">52</text>
+<text x="400" y="284.66666666666663" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#C4683A" text-anchor="middle">38</text>
+<text x="560" y="336" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#C4683A" text-anchor="middle">24</text>
+<text x="590" y="205.66666666666666" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2C7550" text-anchor="start">Normal shedding</text>
+<text x="590" y="227.66666666666666" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">2 a day, every day</text><text x="590" y="246.66666666666666" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">53 percent at day 21</text>
+<text x="590" y="301" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#C4683A" text-anchor="start">Early drop</text>
+<text x="590" y="323" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">30 gone by day 3,</text><text x="590" y="342" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">then the same 2 a day</text>
+<text x="590" y="367" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">27 percent at day 21</text>
+<text x="320" y="466" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">Extensions left on one eye that started with 90</text>
+</svg>

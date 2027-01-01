@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 530" role="img" aria-label="The Retention Check: five suspects, always in this order">
+<title>The Retention Check: five suspects, always in this order</title>
+<rect width="800" height="530" fill="#FFFFFF"/>
+<text x="400" y="32" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#141B5C" text-anchor="middle">The Retention Check: five suspects, always in this order</text>
+<path d="M220.0 222.0L220.0 114.0A176 176 0 0 1 387.4 235.6L284.7 269.0A68 68 0 0 0 220.0 222.0Z" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="293" y="186" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="293" y="207" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Room</text>
+<rect x="430" y="88" width="350" height="72" rx="12" fill="#F5F7FC" />
+<rect x="430" y="88" width="8" height="72" rx="4" fill="#1E2A8E" />
+<text x="454" y="117" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E2A8E" text-anchor="start">1  Room</text>
+<text x="454" y="142" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="start">Was the reading in range all through the set?</text>
+<path d="M284.7 269.0L387.4 235.6A176 176 0 0 1 323.5 432.4L260.0 345.0A68 68 0 0 0 284.7 269.0Z" fill="#141B5C" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="338" y="324" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="338" y="345" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Adhesive</text>
+<rect x="430" y="172" width="350" height="72" rx="12" fill="#F5F7FC" />
+<rect x="430" y="172" width="8" height="72" rx="4" fill="#141B5C" />
+<text x="454" y="201" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#141B5C" text-anchor="start">2  Adhesive</text>
+<text x="454" y="226" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="start">Fresh bottle, shaken, and a new drop on the timer?</text>
+<path d="M260.0 345.0L323.5 432.4A176 176 0 0 1 116.5 432.4L180.0 345.0A68 68 0 0 0 260.0 345.0Z" fill="#2F7F58" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="220" y="410" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="220" y="431" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Prep</text>
+<rect x="430" y="256" width="350" height="72" rx="12" fill="#F5F7FC" />
+<rect x="430" y="256" width="8" height="72" rx="4" fill="#2F7F58" />
+<text x="454" y="285" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2F7F58" text-anchor="start">3  Prep</text>
+<text x="454" y="310" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="start">Were the lashes clean, rinsed, and dry?</text>
+<path d="M180.0 345.0L116.5 432.4A176 176 0 0 1 52.6 235.6L155.3 269.0A68 68 0 0 0 180.0 345.0Z" fill="#A9502A" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="324" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="102" y="345" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Placement</text>
+<rect x="430" y="340" width="350" height="72" rx="12" fill="#F5F7FC" />
+<rect x="430" y="340" width="8" height="72" rx="4" fill="#A9502A" />
+<text x="454" y="369" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#A9502A" text-anchor="start">4  Placement</text>
+<text x="454" y="394" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="start">Flat contact, right distance, safe load, held still?</text>
+<path d="M155.3 269.0L52.6 235.6A176 176 0 0 1 220.0 114.0L220.0 222.0A68 68 0 0 0 155.3 269.0Z" fill="#8A6D17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="147" y="186" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="147" y="207" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Aftercare</text>
+<rect x="430" y="424" width="350" height="72" rx="12" fill="#F5F7FC" />
+<rect x="430" y="424" width="8" height="72" rx="4" fill="#8A6D17" />
+<text x="454" y="453" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#8A6D17" text-anchor="start">5  Aftercare</text>
+<text x="454" y="478" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="start">What touched the lashes between visits?</text>
+<text x="220" y="284" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#141B5C" text-anchor="middle">Why did</text><text x="220" y="306" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#141B5C" text-anchor="middle">it let go?</text>
+</svg>
