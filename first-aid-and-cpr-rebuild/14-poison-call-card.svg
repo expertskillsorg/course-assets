@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 629" width="960" height="629" role="img">
+<title>Poison Call Card</title>
+<rect x="0" y="0" width="960" height="629" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Poison Call Card</text></g>
+<rect x="150" y="73" width="660" height="538" rx="20" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M150 165V93Q150 73 170 73H790Q810 73 810 93V165Z" fill="#1E2A8E" />
+<text x="480" y="109" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#FFFFFF" text-anchor="middle">Poison Help, free, 24 hours a day</text>
+<text x="480" y="149" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF" text-anchor="middle">1-800-222-1222</text>
+<rect x="170" y="179" width="620" height="52" rx="12" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="480" y="200.5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">Call 911: collapse, seizure, trouble breathing, cannot be woken,</text><text x="480" y="222.5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">chemical burn</text>
+<circle cx="190" cy="271" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="190" y="277.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="220" y="278" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Product</text>
+<text x="355" y="277" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="start">Name on the label</text>
+<path d="M560 283L780 283" fill="none" stroke="#8E97A8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="190" cy="329" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="190" y="335.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="220" y="336" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Amount</text>
+<text x="355" y="335" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="start">How much, or how many</text>
+<path d="M560 341L780 341" fill="none" stroke="#8E97A8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="190" cy="387" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="190" y="393.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="220" y="394" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Time</text>
+<text x="355" y="393" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="start">When it happened</text>
+<path d="M560 399L780 399" fill="none" stroke="#8E97A8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="190" cy="445" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="190" y="451.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="220" y="452" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Person</text>
+<text x="355" y="451" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="start">Age and weight</text>
+<path d="M560 457L780 457" fill="none" stroke="#8E97A8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="190" cy="503" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="190" y="509.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="220" y="510" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Symptoms</text>
+<text x="355" y="509" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="start">What you see right now</text>
+<path d="M560 515L780 515" fill="none" stroke="#8E97A8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="170" y="547" width="620" height="46" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="480" y="577" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Keep the container. Hold it while you talk.</text>
+</svg>

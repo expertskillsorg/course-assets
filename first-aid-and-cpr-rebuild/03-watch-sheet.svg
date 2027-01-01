@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 629" width="960" height="629" role="img">
+<title>A watch sheet with three rechecks</title>
+<rect x="0" y="0" width="960" height="629" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">A watch sheet with three rechecks</text></g>
+<rect x="24" y="73" width="288" height="58" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="38" y="110" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">It began at</text>
+<path d="M206 113L298 113" fill="none" stroke="#8E97A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"/>
+<rect x="336" y="73" width="288" height="58" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="350" y="110" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">I called 911 at</text>
+<path d="M518 113L610 113" fill="none" stroke="#8E97A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"/>
+<rect x="648" y="73" width="288" height="58" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="662" y="110" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">I started care at</text>
+<path d="M830 113L922 113" fill="none" stroke="#8E97A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 7"/>
+<rect x="24" y="157" width="336" height="46" rx="10" fill="#1E2A8E" />
+<text x="192" y="187" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Look and ask</text>
+<rect x="366" y="157" width="186" height="46" rx="10" fill="#1E2A8E" />
+<text x="459" y="187" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Check 1</text>
+<rect x="558" y="157" width="186" height="46" rx="10" fill="#1E2A8E" />
+<text x="651" y="187" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Check 2</text>
+<rect x="750" y="157" width="186" height="46" rx="10" fill="#1E2A8E" />
+<text x="843" y="187" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Check 3</text>
+<rect x="24" y="209" width="336" height="62" rx="10" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="366" y="209" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="558" y="209" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="750" y="209" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="247.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Time</text>
+<rect x="24" y="277" width="336" height="62" rx="10" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="366" y="277" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="558" y="277" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="750" y="277" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="315.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Do they answer you?</text>
+<rect x="24" y="345" width="336" height="62" rx="10" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="366" y="345" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="558" y="345" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="750" y="345" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="370.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Breathing: normal, fast, slow,</text><text x="40" y="395.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">noisy?</text>
+<rect x="24" y="413" width="336" height="62" rx="10" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="366" y="413" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="558" y="413" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="750" y="413" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="451.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Skin: color, cool or hot, damp?</text>
+<rect x="24" y="481" width="336" height="62" rx="10" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="366" y="481" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="558" y="481" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="750" y="481" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="506.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Bleeding: stopped, or coming</text><text x="40" y="531.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">through?</text>
+<rect x="24" y="549" width="336" height="62" rx="10" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="366" y="549" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="558" y="549" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="750" y="549" width="186" height="62" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="587.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">What I did</text>
+</svg>

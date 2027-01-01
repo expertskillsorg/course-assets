@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 783" width="960" height="783" role="img">
+<title>The whole course on one page</title>
+<rect x="0" y="0" width="960" height="783" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">The whole course on one page</text></g>
+<rect x="24" y="73" width="213" height="84" rx="16" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="130.5" y="111" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Safe</text>
+<text x="130.5" y="139" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Look first</text>
+<path d="M238 115L247.7 115" fill="none" stroke="#374151" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M256 115L245.6 121.2L245.6 108.8Z" fill="#374151" />
+<rect x="257" y="73" width="213" height="84" rx="16" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="363.5" y="111" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Check</text>
+<text x="363.5" y="139" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Respond? Breathe?</text>
+<path d="M471 115L480.7 115" fill="none" stroke="#374151" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M489 115L478.6 121.2L478.6 108.8Z" fill="#374151" />
+<rect x="490" y="73" width="213" height="84" rx="16" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="596.5" y="111" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Call</text>
+<text x="596.5" y="139" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">911, early</text>
+<path d="M704 115L713.7 115" fill="none" stroke="#374151" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M722 115L711.6 121.2L711.6 108.8Z" fill="#374151" />
+<rect x="723" y="73" width="213" height="84" rx="16" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="829.5" y="111" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Care</text>
+<text x="829.5" y="139" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Until help takes over</text>
+<rect x="24" y="175" width="912" height="44" rx="10" fill="#F5F7FC" />
+<rect x="24" y="175" width="9" height="44" rx="4" fill="#C0392B" />
+<text x="48" y="203.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Not responding, not breathing normally</text>
+<text x="446" y="203.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">CPR: 30 compressions, 2 breaths. Send for an AED</text>
+<rect x="24" y="226" width="912" height="68" rx="10" fill="#F5F7FC" />
+<rect x="24" y="226" width="9" height="68" rx="4" fill="#3E9B6B" />
+<text x="48" y="266.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Not responding, breathing normally</text>
+<text x="446" y="254.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Recovery position, keep watching. Injured: leave as</text><text x="446" y="278.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">found</text>
+<rect x="24" y="301" width="912" height="68" rx="10" fill="#F5F7FC" />
+<rect x="24" y="301" width="9" height="68" rx="4" fill="#C0392B" />
+<text x="48" y="341.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Choking, cannot speak or cough well</text>
+<text x="446" y="329.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">5 back blows, 5 abdominal thrusts. Infant: 5 back</text><text x="446" y="353.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">blows, 5 chest thrusts</text>
+<rect x="24" y="376" width="912" height="68" rx="10" fill="#F5F7FC" />
+<rect x="24" y="376" width="9" height="68" rx="4" fill="#C0392B" />
+<text x="48" y="416.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Blood flows, squirts or pools</text>
+<text x="446" y="404.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Press hard. Arm or leg: tourniquet, 2 to 3 inches</text><text x="446" y="428.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">above</text>
+<rect x="24" y="451" width="912" height="44" rx="10" fill="#F5F7FC" />
+<rect x="24" y="451" width="9" height="44" rx="4" fill="#D4AF37" />
+<text x="48" y="479.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Face, arm or speech trouble</text>
+<text x="446" y="479.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">FAST. Note the time. 911 even if it goes away</text>
+<rect x="24" y="502" width="912" height="44" rx="10" fill="#F5F7FC" />
+<rect x="24" y="502" width="9" height="44" rx="4" fill="#D4AF37" />
+<text x="48" y="530.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Hives with vomiting, or trouble breathing</text>
+<text x="446" y="530.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Epinephrine at once, and call 911 even if it helps</text>
+<rect x="24" y="553" width="912" height="44" rx="10" fill="#F5F7FC" />
+<rect x="24" y="553" width="9" height="44" rx="4" fill="#D4AF37" />
+<text x="48" y="581.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Confused or collapsed in the heat</text>
+<text x="446" y="581.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Move, call, cool, watch</text>
+<rect x="24" y="604" width="912" height="44" rx="10" fill="#F5F7FC" />
+<rect x="24" y="604" width="9" height="44" rx="4" fill="#1E2A8E" />
+<text x="48" y="632.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Burn, sprain, small wound</text>
+<text x="446" y="632.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Cool it, rest it, or wash and cover it</text>
+<rect x="24" y="655" width="912" height="44" rx="10" fill="#F5F7FC" />
+<rect x="24" y="655" width="9" height="44" rx="4" fill="#1E2A8E" />
+<text x="48" y="683.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Poison, and awake with no danger sign</text>
+<text x="446" y="683.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Poison Help 1-800-222-1222</text>
+<g><rect x="24" y="712" width="912" height="51" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="480" y="744.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Any change? Go back to check. Any doubt? Call 911</text></g>
+</svg>

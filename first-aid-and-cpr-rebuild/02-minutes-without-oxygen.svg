@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 436" width="960" height="436" role="img">
+<title>When blood stops reaching the brain</title>
+<rect x="0" y="0" width="960" height="436" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">When blood stops reaching the brain</text></g>
+<g transform="translate(130 131) scale(1)"><path d="M0 -32C46 -32 56 -2 50 22Q40 38 20 32Q10 40 0 32Q-10 40 -20 32Q-40 38 -50 22C-56 -2 -46 -32 0 -32Z" fill="#F0CFCB" stroke="#b0979d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 -30V30M-28 -18q12 8 2 20M28 -18q-12 8 -2 20" fill="none" stroke="#b0979d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(340 131) scale(1)"><path d="M0 -32C46 -32 56 -2 50 22Q40 38 20 32Q10 40 0 32Q-10 40 -20 32Q-40 38 -50 22C-56 -2 -46 -32 0 -32Z" fill="#d3bec1" stroke="#9c8c96" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 -30V30M-28 -18q12 8 2 20M28 -18q-12 8 -2 20" fill="none" stroke="#9c8c96" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(730 131) scale(1)"><path d="M0 -32C46 -32 56 -2 50 22Q40 38 20 32Q10 40 0 32Q-10 40 -20 32Q-40 38 -50 22C-56 -2 -46 -32 0 -32Z" fill="#a7a5b1" stroke="#7d7a8a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 -30V30M-28 -18q12 8 2 20M28 -18q-12 8 -2 20" fill="none" stroke="#7d7a8a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="70" y="211" width="820" height="44" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M480 211H880a10 10 0 0 1 10 10v24a10 10 0 0 1 -10 10H480Z" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="275" y="240" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">The gap you can close</text>
+<text x="685" y="240" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Lasting harm can begin</text>
+<path d="M70 255L70 285" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M480 195L480 285" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="136" y="305.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Blood flow</text><text x="136" y="330.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">stops</text>
+<text x="480" y="318.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">About 4 minutes</text>
+<text x="820" y="305.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">More minutes,</text><text x="820" y="330.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">more harm</text>
+<g><rect x="120" y="361" width="720" height="51" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="480" y="393.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">CPR moves some blood and buys the brain time</text></g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 681" width="960" height="681" role="img">
+<title>Where the AEDs hang: ground floor</title>
+<rect x="0" y="0" width="960" height="681" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Where the AEDs hang: ground floor</text></g>
+<rect x="40" y="77" width="880" height="520" rx="8" fill="#FFFFFF" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="44" y="291" width="872" height="106" rx="0" fill="#F5F7FC" />
+<path d="M40 291L250 291" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M310 291L560 291" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M640 291L790 291" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M850 291L920 291" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M300 77L300 291" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M610 77L610 291" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M40 397L130 397" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M190 397L330 397" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M650 397L740 397" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M800 397L920 397" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330 397L330 597" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M650 397L650 597" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="440" y="590" width="100" height="14" rx="0" fill="#FFFFFF" />
+<text x="490" y="585" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">Main door</text>
+<text x="170" y="147" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Meeting rooms</text>
+<text x="455" y="147" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Offices</text>
+<text x="765" y="123" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Gym</text>
+<text x="185" y="507" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Break room</text>
+<text x="790" y="507" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Parking and loading</text>
+<text x="490" y="437" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">Lobby</text>
+<rect x="360" y="245" width="58" height="46" rx="3" fill="#D5DBE8" stroke="#8E97A8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M389 245L389 291" fill="none" stroke="#8E97A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="426" y="245" width="58" height="46" rx="3" fill="#D5DBE8" stroke="#8E97A8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M455 245L455 291" fill="none" stroke="#8E97A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="422" y="232" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">Elevators</text>
+<path d="M400 527v-36a10 10 0 0 1 10 -10h160a10 10 0 0 1 10 10v36" fill="none" stroke="#C9A27A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+<text x="490" y="513" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">Front desk</text>
+<rect x="690" y="157" width="60" height="18" rx="4" fill="#8E97A8" />
+<rect x="785" y="157" width="60" height="18" rx="4" fill="#8E97A8" />
+<circle cx="720" cy="217" r="16" fill="none" stroke="#8E97A8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="815" cy="217" r="16" fill="none" stroke="#8E97A8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(535 323) scale(0.95)"><rect x="-22" y="-24" width="44" height="48" rx="6" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 15C-26 -3 -20 -22 0 -11C20 -22 26 -3 0 15Z" fill="#3E9B6B" /><path d="M2.25 -10.600000000000001l-6 10.5h6l-3.75 9.600000000000001l9 -12.450000000000001h-6l3 -7.6499999999999995z" fill="#FFFFFF" /></g>
+<g transform="translate(620 491) scale(0.95)"><rect x="-22" y="-24" width="44" height="48" rx="6" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 15C-26 -3 -20 -22 0 -11C20 -22 26 -3 0 15Z" fill="#3E9B6B" /><path d="M2.25 -10.600000000000001l-6 10.5h6l-3.75 9.600000000000001l9 -12.450000000000001h-6l3 -7.6499999999999995z" fill="#FFFFFF" /></g>
+<g transform="translate(880 257) scale(0.95)"><rect x="-22" y="-24" width="44" height="48" rx="6" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 15C-26 -3 -20 -22 0 -11C20 -22 26 -3 0 15Z" fill="#3E9B6B" /><path d="M2.25 -10.600000000000001l-6 10.5h6l-3.75 9.600000000000001l9 -12.450000000000001h-6l3 -7.6499999999999995z" fill="#FFFFFF" /></g>
+<circle cx="576" cy="323" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="576" y="329.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="620" cy="453" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="620" y="459.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="880" cy="219" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="880" y="225.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<circle cx="56" cy="639" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="56" y="645.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="80" y="633.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">By the elevators, in a wall</text><text x="80" y="657.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">cabinet</text>
+<circle cx="362" cy="639" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="362" y="645.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="386" y="645.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">Beside the front desk</text>
+<circle cx="668" cy="639" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="668" y="645.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="692" y="645.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">Inside the gym door</text>
+</svg>

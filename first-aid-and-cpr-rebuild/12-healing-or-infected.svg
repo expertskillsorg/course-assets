@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 563" width="960" height="563" role="img">
+<title>Is it healing, or getting worse?</title>
+<rect x="0" y="0" width="960" height="563" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Is it healing, or getting worse?</text></g>
+<rect x="24" y="73" width="446" height="470" rx="18" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<clipPath id="k6mhjj8c47"><rect x="38" y="87" width="418" height="260" rx="12"/></clipPath><g clip-path="url(#k6mhjj8c47)"><rect x="38" y="87" width="418" height="260" rx="0" fill="#A06A47" /><ellipse cx="247" cy="223" rx="74" ry="30" fill="#AC7560" /><path d="M187 223Q227 211 247 221T309 223Q267 235 247 231T187 223Z" fill="#5A332A" stroke="#40221C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="38" y="359" width="418" height="170" rx="14" fill="#EAF5EF" />
+<text x="247" y="393" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">Healing</text>
+<circle cx="66" cy="426" r="6" fill="#3E9B6B" />
+<text x="84" y="433" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">A little less sore each day</text>
+<circle cx="66" cy="462" r="6" fill="#3E9B6B" />
+<text x="84" y="469" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Color change stays close, then fades</text>
+<circle cx="66" cy="498" r="6" fill="#3E9B6B" />
+<text x="84" y="505" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">A dry scab. Little or no fluid</text>
+<rect x="490" y="73" width="446" height="470" rx="18" fill="#FFFFFF" stroke="#C4683A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<clipPath id="k6mhjj8c48"><rect x="504" y="87" width="418" height="260" rx="12"/></clipPath><g clip-path="url(#k6mhjj8c48)"><rect x="504" y="87" width="418" height="260" rx="0" fill="#A06A47" /><ellipse cx="713" cy="223" rx="150" ry="92" fill="#8F4F42" /><ellipse cx="713" cy="223" rx="104" ry="60" fill="#7E3A34" /><path d="M833 193C873 163 893 173 933 133" fill="none" stroke="#7E3A34" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path d="M653 223Q693 203 713 221T775 223Q733 247 713 231T653 223Z" fill="#B5564A" stroke="#874342" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="699" cy="227" rx="20" ry="7" fill="#E9DFA6" stroke="#B5A55A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="739" cy="223" rx="12" ry="5" fill="#E9DFA6" stroke="#B5A55A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="504" y="359" width="418" height="170" rx="14" fill="#FBEFE8" />
+<text x="713" y="393" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">Getting worse: get medical care</text>
+<circle cx="532" cy="426" r="6" fill="#C4683A" />
+<text x="550" y="433" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">More pain, warmth and swelling</text>
+<circle cx="532" cy="462" r="6" fill="#C4683A" />
+<text x="550" y="469" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Color spreading outward, or streaks</text>
+<circle cx="532" cy="498" r="6" fill="#C4683A" />
+<text x="550" y="505" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Pus, or a fever</text>
+</svg>

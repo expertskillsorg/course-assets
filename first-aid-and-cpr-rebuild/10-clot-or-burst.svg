@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 563" width="960" height="563" role="img">
+<title>Two ways a stroke can start</title>
+<rect x="0" y="0" width="960" height="563" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Two ways a stroke can start</text></g>
+<rect x="24" y="73" width="446" height="400" rx="18" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="490" y="73" width="446" height="400" rx="18" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="247" y="109" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">A clot blocks the vessel</text>
+<text x="713" y="109" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">A vessel bursts</text>
+<g transform="translate(214 205) scale(0.68)"><path d="M-92 150C-92 110 -84 96 -96 74C-118 20 -104 -74 -8 -84C78 -92 112 -40 108 12L128 46Q132 56 116 58L114 82Q114 104 92 104L60 104L56 150Z" fill="#F3E3DC" stroke="#CDAFA5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M-84 8C-90 -44 -46 -72 -4 -70C48 -70 88 -42 86 2C84 30 60 34 40 32C26 50 -8 46 -18 40C-44 48 -80 40 -84 8Z" fill="#EBBFC0" stroke="#C98F92" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M-60 -24Q-36 -38 -24 -16T14 -20M0 -62Q6 -40 30 -42T62 -24M-70 14Q-44 2 -30 20T6 16T44 8" fill="none" stroke="#C98F92" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M20 -60C60 -56 84 -34 82 2C80 24 62 30 42 28C30 8 24 -20 20 -60Z" fill="#9C7F8B" opacity=".75"/><circle cx="18" cy="-22" r="9" fill="#D4AF37" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(680 205) scale(0.68)"><path d="M-92 150C-92 110 -84 96 -96 74C-118 20 -104 -74 -8 -84C78 -92 112 -40 108 12L128 46Q132 56 116 58L114 82Q114 104 92 104L60 104L56 150Z" fill="#F3E3DC" stroke="#CDAFA5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M-84 8C-90 -44 -46 -72 -4 -70C48 -70 88 -42 86 2C84 30 60 34 40 32C26 50 -8 46 -18 40C-44 48 -80 40 -84 8Z" fill="#EBBFC0" stroke="#C98F92" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M-60 -24Q-36 -38 -24 -16T14 -20M0 -62Q6 -40 30 -42T62 -24M-70 14Q-44 2 -30 20T6 16T44 8" fill="none" stroke="#C98F92" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M20 -60C60 -56 84 -34 82 2C80 24 62 30 42 28C30 8 24 -20 20 -60Z" fill="#9C7F8B" opacity=".75"/><path d="M18 -40l6 11 12 -3 -5 11 9 8 -12 3 -2 12 -9 -8 -11 5 3 -12 -9 -8 12 -3z" fill="#C4683A" stroke="#141B5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M64 403H424" fill="none" stroke="#904645" stroke-width="52" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 403H424" fill="none" stroke="#C25B4E" stroke-width="46" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 403H424" fill="none" stroke="#E3A79B" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M530 403H890" fill="none" stroke="#904645" stroke-width="52" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M530 403H890" fill="none" stroke="#C25B4E" stroke-width="46" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M530 403H890" fill="none" stroke="#E3A79B" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M234 381q34 -6 46 10q14 16 -2 30q-30 10 -46 0q-12 -20 2 -40z" fill="#D4AF37" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M94 403L191.5 403" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M204 403L188.4 412.4L188.4 393.6Z" fill="#FFFFFF" />
+<path d="M304 403H424" fill="none" stroke="#B9A3A0" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M686 373l14 16 14 -12 14 12 16 -16z" fill="#E3A79B" />
+<circle cx="684" cy="349" r="11" fill="#D98C7F" />
+<circle cx="714" cy="333" r="11" fill="#D98C7F" />
+<circle cx="744" cy="351" r="11" fill="#D98C7F" />
+<circle cx="718" cy="359" r="11" fill="#D98C7F" />
+<path d="M560 403L657.5 403" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M670 403L654.4 412.4L654.4 393.6Z" fill="#FFFFFF" />
+<path d="M780 403H890" fill="none" stroke="#B9A3A0" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" />
+<text x="247" y="465" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Past the clot, blood does not get through</text>
+<text x="713" y="465" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Blood leaks out before it arrives</text>
+<g><rect x="24" y="485" width="912" height="51" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="480" y="517.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">From the outside you cannot tell which it is. Call 911 and give no aspirin</text></g>
+</svg>

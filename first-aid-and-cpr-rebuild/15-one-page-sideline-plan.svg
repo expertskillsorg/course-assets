@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 583" width="960" height="583" role="img">
+<title>Sideline plan: one page, taped inside the kit</title>
+<rect x="0" y="0" width="960" height="583" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Sideline plan: one page, taped inside the kit</text></g>
+<rect x="60" y="73" width="840" height="492" rx="18" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="62" y="143" width="836" height="72" rx="0" fill="#F5F7FC" />
+<text x="84" y="186" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Address, and which gate</text>
+<text x="378" y="173.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Ridgeline Recreation Ground, Mill Road. Use the gate by</text><text x="378" y="197.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">the parking lot</text>
+<text x="84" y="246" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Calls 911</text>
+<text x="378" y="245.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">June Okafor.  Backup: Amina Yusuf</text>
+<rect x="62" y="263" width="836" height="48" rx="0" fill="#F5F7FC" />
+<text x="84" y="294" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Goes to the person</text>
+<text x="378" y="293.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Mateo Rivas.  Backup: Walt Brannigan</text>
+<text x="84" y="342" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Fetches the AED</text>
+<text x="378" y="341.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Tess Lindqvist. Clubhouse wall, left of the door</text>
+<rect x="62" y="359" width="836" height="48" rx="0" fill="#F5F7FC" />
+<text x="84" y="390" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Opens the gate, waves them in</text>
+<text x="378" y="389.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Amina Yusuf</text>
+<text x="84" y="438" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">First aid kit</text>
+<text x="378" y="437.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Under the home bench</text>
+<rect x="62" y="455" width="836" height="48" rx="0" fill="#F5F7FC" />
+<text x="84" y="486" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Medical sheets</text>
+<text x="378" y="485.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Sealed envelope in the kit lid</text>
+<text x="84" y="534" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Last practiced</text>
+<text x="378" y="533.8" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Date: __________   Time to AED: __________</text>
+<path d="M60 135V91Q60 73 78 73H882Q900 73 900 91V135Z" fill="#1E2A8E" />
+<text x="480" y="114" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">In an emergency: call 911</text>
+</svg>

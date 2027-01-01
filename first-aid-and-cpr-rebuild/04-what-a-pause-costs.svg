@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 547" width="960" height="547" role="img">
+<title>Each pause lets the pressure drop</title>
+<rect x="0" y="0" width="960" height="547" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Each pause lets the pressure drop</text></g>
+<rect x="110" y="127" width="800" height="336" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="110" y="127" width="221" height="336" rx="0" fill="#EAF5EF" />
+<rect x="112" y="475" width="217" height="20" rx="6" fill="#3E9B6B" />
+<rect x="331" y="127" width="66" height="336" rx="0" fill="#FAEAE8" />
+<rect x="333" y="475" width="62" height="20" rx="6" fill="#C0392B" />
+<rect x="397" y="127" width="195" height="336" rx="0" fill="#EAF5EF" />
+<rect x="399" y="475" width="191" height="20" rx="6" fill="#3E9B6B" />
+<rect x="592" y="127" width="66" height="336" rx="0" fill="#FAEAE8" />
+<rect x="594" y="475" width="62" height="20" rx="6" fill="#C0392B" />
+<rect x="658" y="127" width="260" height="336" rx="0" fill="#EAF5EF" />
+<rect x="660" y="475" width="256" height="20" rx="6" fill="#3E9B6B" />
+<path d="M110 453L116.5 351.6L123.0 373.6L129.5 301.6L136.0 323.6L142.5 266.6L149.0 288.6L155.5 242.1L162.0 264.1L168.5 225.0L175.0 247.0L181.5 213.0L188.0 235.0L194.5 204.6L201.0 226.6L207.5 198.7L214.0 220.7L220.5 194.6L227.0 216.6L233.5 191.7L240.0 213.7L246.5 189.7L253.0 211.7L259.5 188.3L266.0 210.3L272.5 187.3L279.0 209.3L285.5 186.6L292.0 208.6L298.5 186.1L305.0 208.1L311.5 185.8L318.0 207.8L324.5 185.6L331.0 207.6Q341 441 397 451L403.5 355.5L410.0 377.5L416.5 304.4L423.0 326.4L429.5 268.6L436.0 290.6L442.5 243.5L449.0 265.5L455.5 225.9L462.0 247.9L468.5 213.7L475.0 235.7L481.5 205.1L488.0 227.1L494.5 199.0L501.0 221.0L507.5 194.8L514.0 216.8L520.5 191.9L527.0 213.9L533.5 189.8L540.0 211.8L546.5 188.4L553.0 210.4L559.5 187.4L566.0 209.4L572.5 186.7L579.0 208.7L585.5 186.2L592.0 208.2Q602 441 658 451L664.5 355.5L671.0 377.5L677.5 304.4L684.0 326.4L690.5 268.6L697.0 290.6L703.5 243.5L710.0 265.5L716.5 225.9L723.0 247.9L729.5 213.7L736.0 235.7L742.5 205.1L749.0 227.1L755.5 199.0L762.0 221.0L768.5 194.8L775.0 216.8L781.5 191.9L788.0 213.9L794.5 189.8L801.0 211.8L807.5 188.4L814.0 210.4L820.5 187.4L827.0 209.4L833.5 186.7L840.0 208.7L846.5 186.2L853.0 208.2L859.5 185.8L866.0 207.8L872.5 185.6L879.0 207.6L885.5 185.4L892.0 207.4L898.5 185.3L905.0 207.3L911.5 185.2L918.0 207.2" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M110 463L910 463" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M110 463L110 127" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="rotate(-90 74 308)"><text x="74" y="308" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Blood pressure from your pushes</text></g>
+<text x="220.5" y="525" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#3E9B6B" text-anchor="middle">Pushing</text>
+<text x="494.5" y="525" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#3E9B6B" text-anchor="middle">Pushing</text>
+<text x="788" y="525" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#3E9B6B" text-anchor="middle">Pushing</text>
+<text x="364" y="525" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#C0392B" text-anchor="middle">Pause</text>
+<text x="625" y="525" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#C0392B" text-anchor="middle">Pause</text>
+<g><path d="M417 109L417 273" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M417 109L417 273" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="417" cy="273" r="5" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><g><rect x="380" y="71" width="408.2" height="38" rx="17" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-chip="1"/><text x="584.1" y="97.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">The first pushes have to build it up again</text></g></g>
+</svg>
