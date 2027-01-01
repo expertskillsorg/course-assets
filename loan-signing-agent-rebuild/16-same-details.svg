@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 416" role="img" aria-label="Four places showing a notary name, one of them not matching">
+<title>Four places showing a notary name, one of them not matching</title>
+<rect width="640" height="416" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The same details in every place</text></g>
+<rect x="20" y="56" width="290" height="124" rx="10" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="36" y="84" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#374151" text-anchor="start">Commission certificate</text>
+<text x="36" y="114" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Imogen Tate</text>
+<text x="36" y="140" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Expires June 30, 2030</text>
+<text x="36" y="164" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">State of ST</text>
+<circle cx="288" cy="78" r="11" fill="#3E9B6B"/><path d="M283 78.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="330" y="56" width="290" height="124" rx="10" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="346" y="84" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#374151" text-anchor="start">Email signature</text>
+<text x="346" y="114" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Imogen Tate</text>
+<text x="346" y="140" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Expires June 30, 2030</text>
+<text x="346" y="164" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">State of ST</text>
+<circle cx="598" cy="78" r="11" fill="#3E9B6B"/><path d="M593 78.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="196" width="290" height="124" rx="10" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="36" y="224" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#374151" text-anchor="start">Company profile</text>
+<text x="36" y="254" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Imogen Tate</text>
+<text x="36" y="280" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Expires June 30, 2030</text>
+<text x="36" y="304" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">State of ST</text>
+<circle cx="288" cy="218" r="11" fill="#3E9B6B"/><path d="M283 218.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="330" y="196" width="290" height="124" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<text x="346" y="224" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#374151" text-anchor="start">Old web listing</text>
+<text x="346" y="254" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Immy Tate, Notary</text>
+<text x="346" y="280" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">No expiration date</text>
+<text x="346" y="304" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">State of ST</text>
+<circle cx="598" cy="218" r="11" fill="#C0392B"/><path d="M594 214l8 8M602 214l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<g id="callout"><rect x="20" y="336" width="600" height="60" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/><text x="34" y="361.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">A coordinator checking you in a hurry sees two different people. Fix the old listing</text><text x="34" y="381.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">before you send a packet.</text></g>
+</svg>

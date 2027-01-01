@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 532" role="img" aria-label="Safe disposal steps for paper and for electronic files">
+<title>Safe disposal steps for paper and for electronic files</title>
+<rect width="640" height="532" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Safe disposal</text></g>
+<rect x="20" y="56" width="293" height="330" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="166.5" y="88" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Paper</text>
+<circle cx="46" cy="142" r="9.9" fill="#3E9B6B"/><path d="M41.5 142.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="128" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Shred it so the pieces cannot</text><text x="68" y="149" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">be read, misprints and labels</text><text x="68" y="170" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">too</text>
+<circle cx="46" cy="203" r="9.9" fill="#3E9B6B"/><path d="M41.5 203.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="209" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Do it on the client's schedule</text>
+<circle cx="46" cy="252" r="9.9" fill="#3E9B6B"/><path d="M41.5 252.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="248" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Keep the journal out of the pile.</text><text x="68" y="269" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">It follows your state's rule</text>
+<rect x="327" y="56" width="293" height="330" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="473.5" y="88" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Files</text>
+<circle cx="353" cy="132" r="9.9" fill="#3E9B6B"/><path d="M348.5 132.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="128" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Delete from every place on</text><text x="375" y="149" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">your list</text>
+<circle cx="353" cy="182" r="9.9" fill="#3E9B6B"/><path d="M348.5 182.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="188" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Empty the trash</text>
+<circle cx="353" cy="231" r="9.9" fill="#3E9B6B"/><path d="M348.5 231.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="227" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Clear stored jobs in the printer</text><text x="375" y="248" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">and scanner</text>
+<circle cx="353" cy="291" r="9.9" fill="#3E9B6B"/><path d="M348.5 291.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="287" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Erase a computer or drive</text><text x="375" y="308" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">before you sell it or give it away</text>
+<rect x="20" y="400" width="600" height="112" rx="12" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<text x="40" y="430" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">These do not count</text>
+<circle cx="52" cy="468" r="9.9" fill="#C0392B"/><path d="M48.4 464.4l7.2 7.2M55.6 464.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="474" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Tearing a page in half</text>
+<circle cx="272" cy="468" r="9.9" fill="#C0392B"/><path d="M268.4 464.4l7.2 7.2M275.6 464.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="292" y="474" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">The recycling bin</text>
+<circle cx="452" cy="468" r="9.9" fill="#C0392B"/><path d="M448.4 464.4l7.2 7.2M455.6 464.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="472" y="474" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Another folder</text>
+</svg>

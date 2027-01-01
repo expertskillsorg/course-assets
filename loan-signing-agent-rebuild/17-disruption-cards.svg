@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" role="img" aria-label="Four disruption cards">
+<title>Four disruption cards</title>
+<rect width="640" height="560" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Four kinds of bad day</text></g>
+<rect x="20" y="58" width="294" height="234" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="42" cy="82" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="42" y="87.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="167" y="88" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Signer won't sign</text>
+<path d="M145 134L181 112" fill="none" stroke="#1E2A8E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M183 111l8 -5" fill="none" stroke="#D4AF37" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><path d="M143 144H191" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="38" y="171" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#3E9B6B" text-anchor="start">First move</text>
+<text x="38" y="194" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Pens down.</text>
+<text x="38" y="224" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#C4683A" text-anchor="start">First call</text>
+<text x="38" y="247" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">The hiring party, after you offer the</text><text x="38" y="268" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">signer a call.</text>
+<rect x="326" y="58" width="294" height="234" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="348" cy="82" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="348" y="87.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<text x="473" y="88" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Papers or power</text>
+<path d="M477 102L459 128H472L467 146L488 118H474Z" fill="#D4AF37" stroke="#141B5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="344" y="171" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#3E9B6B" text-anchor="start">First move</text>
+<text x="344" y="194" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Close the finished pile.</text>
+<text x="344" y="224" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#C4683A" text-anchor="start">First call</text>
+<text x="344" y="247" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">The hiring party.</text>
+<rect x="20" y="306" width="294" height="234" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="42" cy="330" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="42" y="335.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="167" y="336" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Road or car</text>
+<path d="M141 380V370L151 368L159 356H177L185 368L193 371V380Z" fill="#1E2A8E" stroke="#141B5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M163 367V360H175L180 367Z" fill="#E8EAF6" /><circle cx="153" cy="381" r="6" fill="#111827" stroke="#FFFFFF" stroke-width="2"/><circle cx="181" cy="381" r="6" fill="#111827" stroke="#FFFFFF" stroke-width="2"/>
+<text x="38" y="419" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#3E9B6B" text-anchor="start">First move</text>
+<text x="38" y="442" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Stop somewhere safe.</text>
+<text x="38" y="472" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#C4683A" text-anchor="start">First call</text>
+<text x="38" y="495" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">The signers and the hiring party.</text><text x="38" y="516" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">911 first if anyone is in danger.</text>
+<rect x="326" y="306" width="294" height="234" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="348" cy="330" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="348" y="335.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<text x="473" y="336" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Canceled or moved</text>
+<g transform="translate(449 346) scale(0.45)"><g id="calendar" transform="translate(0 0) scale(1)"><rect x="5" y="14" width="100" height="98" rx="9" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/><path d="M6 45V23a8 8 0 0 1 8 -8H96a8 8 0 0 1 8 8V45Z" fill="#C4683A" /><path d="M30 6V22M80 6V22" fill="none" stroke="#141B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><text x="55" y="37" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">?</text><text x="55" y="92" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#141B5C" text-anchor="middle">?</text></g></g>
+<text x="344" y="419" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#3E9B6B" text-anchor="start">First move</text>
+<text x="344" y="442" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Get the change in writing.</text>
+<text x="344" y="472" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#C4683A" text-anchor="start">First call</text>
+<text x="344" y="495" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Whoever sent the order.</text>
+</svg>

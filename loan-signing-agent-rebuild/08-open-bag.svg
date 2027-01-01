@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 570" role="img" aria-label="Signing bag laid open with four labeled pockets">
+<title>Signing bag laid open with four labeled pockets</title>
+<rect width="720" height="570" fill="#FFFFFF"/>
+<g id="title"><text x="360" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The signing bag, laid open</text></g>
+<rect x="20" y="56" width="335" height="250" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<text x="34" y="82" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Notary pocket</text>
+<rect x="365" y="56" width="335" height="250" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<text x="379" y="82" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Table pocket</text>
+<rect x="20" y="318" width="335" height="232" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<text x="34" y="344" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Paper pocket</text>
+<rect x="365" y="318" width="335" height="232" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<text x="379" y="344" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Phone pocket</text>
+<g id="seal-stamp" transform="translate(40 100) scale(0.85)"><circle cx="55" cy="22" r="16" fill="#1E2A8E"/><path d="M46 32H64L70 62H40Z" fill="#1E2A8E" /><rect x="18" y="60" width="74" height="20" rx="5" fill="#141B5C"/><rect x="24" y="80" width="62" height="8" rx="2" fill="#D4AF37"/><path d="M14 102H96" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="88" y="222" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Seal</text>
+<rect x="150" y="114" width="70" height="84" rx="4" fill="#141B5C"/>
+<rect x="157" y="120" width="58" height="72" rx="2" fill="#FFFFFF"/>
+<rect x="163" y="130" width="44" height="4" rx="3.5" fill="#D9DDE6"/><rect x="163" y="142" width="41.8" height="4" rx="3.5" fill="#D9DDE6"/><rect x="163" y="154" width="43.1" height="4" rx="3.5" fill="#D9DDE6"/><rect x="163" y="166" width="40.5" height="4" rx="3.5" fill="#D9DDE6"/><rect x="163" y="178" width="25.5" height="4" rx="3.5" fill="#D9DDE6"/>
+<text x="185" y="222" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Journal</text>
+<rect x="256" y="118" width="74" height="78" rx="4" fill="#FFFFFF" stroke="#D4AF37" stroke-width="2.5"/>
+<rect x="264" y="130" width="58" height="7" rx="3.5" fill="#D9DDE6"/><rect x="264" y="145" width="33.6" height="7" rx="3.5" fill="#D9DDE6"/>
+<rect x="264" y="158" width="26" height="20" rx="3" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="296" y="162" width="26" height="4" rx="3.5" fill="#D9DDE6"/><rect x="296" y="171" width="15.1" height="4" rx="3.5" fill="#D9DDE6"/>
+<text x="293" y="222" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">ID guide for your</text>
+<text x="293" y="240" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">state</text>
+<rect x="399" y="112" width="8" height="84" rx="3" fill="#1E2A8E"/>
+<path d="M399 196l4 10l4 -10Z" fill="#D4AF37" />
+<rect x="415" y="112" width="8" height="84" rx="3" fill="#1E2A8E"/>
+<path d="M415 196l4 10l4 -10Z" fill="#D4AF37" />
+<rect x="431" y="112" width="8" height="84" rx="3" fill="#1E2A8E"/>
+<path d="M431 196l4 10l4 -10Z" fill="#D4AF37" />
+<text x="423" y="228" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Pens in the</text>
+<text x="423" y="246" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">instructed color</text>
+<rect x="493" y="110" width="70" height="90" rx="4" fill="#C9AE8C" stroke="#141B5C" stroke-width="2"/>
+<rect x="501" y="122" width="54" height="72" rx="2" fill="#FFFFFF"/>
+<rect x="515" y="104" width="26" height="12" rx="3" fill="#141B5C"/>
+<text x="528" y="228" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Clipboard</text>
+<rect x="601" y="112" width="40" height="16" rx="2" fill="#D4AF37"/>
+<rect x="601" y="134" width="40" height="16" rx="2" fill="#1E2A8E"/>
+<rect x="601" y="156" width="40" height="16" rx="2" fill="#C4683A"/>
+<path d="M661 132v40a7 7 0 0 0 14 0V72a11 11 0 0 0 -22 0v40" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="635" y="228" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Spare tabs and</text>
+<text x="635" y="246" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">clips</text>
+<text x="532" y="290" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">plus a small light</text>
+<g id="folder" transform="translate(42 358) scale(0.95)"><path d="M6 20a8 8 0 0 1 8 -8H50l12 14H126a8 8 0 0 1 8 8V96a8 8 0 0 1 -8 8H14a8 8 0 0 1 -8 -8Z" fill="#B8942A" stroke="#141B5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="24" y="18" width="84" height="60" rx="3" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/><path d="M34 30H92M34 40H80" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M6 46a8 8 0 0 1 8 -8H126a8 8 0 0 1 8 8V96a8 8 0 0 1 -8 8H14a8 8 0 0 1 -8 -8Z" fill="#D4AF37" stroke="#141B5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="40" y="60" width="60" height="22" rx="4" fill="#FFFFFF" stroke="#141B5C" stroke-width="1.5"/><path d="M50 71H90" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="108" y="484" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Package in a</text>
+<text x="108" y="502" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">folder that</text>
+<text x="108" y="520" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">closes</text>
+<rect x="200" y="370" width="126" height="86" rx="6" fill="#EFE3CF" stroke="#B89B72" stroke-width="2.5"/>
+<rect x="214" y="384" width="98" height="58" rx="3" fill="#FFFFFF" stroke="#141B5C" stroke-width="1.5"/>
+<rect x="222" y="394" width="70" height="7" rx="3.5" fill="#D9DDE6"/><rect x="222" y="409" width="40.6" height="7" rx="3.5" fill="#D9DDE6"/>
+<rect x="222" y="418" width="3" height="16" rx="0" fill="#111827"/>
+<rect x="228" y="418" width="2" height="16" rx="0" fill="#111827"/>
+<rect x="234" y="418" width="4" height="16" rx="0" fill="#111827"/>
+<rect x="240" y="418" width="3" height="16" rx="0" fill="#111827"/>
+<rect x="246" y="418" width="2" height="16" rx="0" fill="#111827"/>
+<rect x="252" y="418" width="4" height="16" rx="0" fill="#111827"/>
+<rect x="258" y="418" width="3" height="16" rx="0" fill="#111827"/>
+<rect x="264" y="418" width="2" height="16" rx="0" fill="#111827"/>
+<rect x="270" y="418" width="4" height="16" rx="0" fill="#111827"/>
+<rect x="276" y="418" width="3" height="16" rx="0" fill="#111827"/>
+<rect x="282" y="418" width="2" height="16" rx="0" fill="#111827"/>
+<rect x="288" y="418" width="4" height="16" rx="0" fill="#111827"/>
+<rect x="294" y="418" width="3" height="16" rx="0" fill="#111827"/>
+<rect x="300" y="418" width="2" height="16" rx="0" fill="#111827"/>
+<text x="263" y="484" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Return envelope</text>
+<text x="263" y="502" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">and label</text>
+<g id="phone-signing" transform="translate(411 356) scale(0.85)"><rect x="6" y="4" width="68" height="122" rx="11" fill="#141B5C"/><rect x="12" y="16" width="56" height="94" rx="3" fill="#FFFFFF"/><rect x="18" y="24" width="44" height="5" rx="3.5" fill="#D9DDE6"/><rect x="18" y="35" width="41.8" height="5" rx="3.5" fill="#D9DDE6"/><rect x="18" y="46" width="43.1" height="5" rx="3.5" fill="#D9DDE6"/><rect x="18" y="57" width="25.5" height="5" rx="3.5" fill="#D9DDE6"/><rect x="18" y="74" width="44" height="22" rx="4" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/><path d="M24 88c4 -12 8 -10 8 -4c0 6 4 6 7 0c3 -6 6 -2 6 2c0 3 5 2 10 -1" fill="none" stroke="#1E2A8E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="40" cy="118" r="3.5" fill="#C5CBD8"/></g>
+<text x="445" y="490" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Phone, locked</text>
+<text x="445" y="508" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">and charged</text>
+<path d="M565 378c60 0 60 30 20 34c-40 4 -30 40 30 34" fill="none" stroke="#141B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="551" y="368" width="22" height="20" rx="4" fill="#D4AF37" stroke="#141B5C" stroke-width="2"/>
+<rect x="615" y="436" width="18" height="16" rx="3" fill="#374151"/>
+<text x="595" y="490" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Charger and</text>
+<text x="595" y="508" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">cable</text>
+<g id="e"></g>
+</svg>

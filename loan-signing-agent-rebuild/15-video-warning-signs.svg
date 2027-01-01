@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 606" role="img" aria-label="Four warning signs on a video call with the action for each">
+<title>Four warning signs on a video call with the action for each</title>
+<rect width="640" height="606" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Four warning signs on a call</text></g>
+<rect x="20" y="56" width="293" height="258" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<rect x="36" y="70" width="261" height="158" rx="8" fill="#141B5C"/>
+<rect x="43" y="77" width="247" height="144" rx="3" fill="#FFFFFF"/>
+<defs><clipPath id="c0"><rect x="43" y="77" width="247" height="144"/></clipPath></defs>
+<g clip-path="url(#c0)"><g opacity=".3"><g id="avatar" transform="translate(86 90) scale(1.1)"><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#3E9B6B" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#885537" /><circle cx="41" cy="50" r="4.5" fill="#885537"/><circle cx="79" cy="50" r="4.5" fill="#885537"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#A06A47"/><path d="M40 49C36 27 48 17 62 18C78 18 84 32 80 49C79 42 76 37 71 35C61 39 50 37 45 38C42 41 41 45 40 49Z" fill="#A3A9B3" /></g></g><g opacity=".3"><g id="avatar" transform="translate(102 90) scale(1.1)"><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#3E9B6B" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#885537" /><circle cx="41" cy="50" r="4.5" fill="#885537"/><circle cx="79" cy="50" r="4.5" fill="#885537"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#A06A47"/><path d="M40 49C36 27 48 17 62 18C78 18 84 32 80 49C79 42 76 37 71 35C61 39 50 37 45 38C42 41 41 45 40 49Z" fill="#A3A9B3" /></g></g><g opacity=".3"><g id="avatar" transform="translate(118 92) scale(1.1)"><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#3E9B6B" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#885537" /><circle cx="41" cy="50" r="4.5" fill="#885537"/><circle cx="79" cy="50" r="4.5" fill="#885537"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#A06A47"/><path d="M40 49C36 27 48 17 62 18C78 18 84 32 80 49C79 42 76 37 71 35C61 39 50 37 45 38C42 41 41 45 40 49Z" fill="#A3A9B3" /></g></g><rect x="43" y="104" width="247" height="5" rx="0" fill="#FFFFFF"/><rect x="43" y="128" width="247" height="5" rx="0" fill="#FFFFFF"/><rect x="43" y="152" width="247" height="5" rx="0" fill="#FFFFFF"/><rect x="43" y="176" width="247" height="5" rx="0" fill="#FFFFFF"/><rect x="43" y="200" width="247" height="5" rx="0" fill="#FFFFFF"/></g>
+<circle cx="50" cy="251" r="9.9" fill="#C0392B"/><path d="M46.4 247.4l7.2 7.2M53.6 247.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="257" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Blurred, lagging face</text>
+<text x="70" y="286" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Ask for a clear picture, or stop</text>
+<rect x="327" y="56" width="293" height="258" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<rect x="343" y="70" width="261" height="158" rx="8" fill="#141B5C"/>
+<rect x="350" y="77" width="247" height="144" rx="3" fill="#FFFFFF"/>
+<defs><clipPath id="c1"><rect x="350" y="77" width="247" height="144"/></clipPath></defs>
+<g clip-path="url(#c1)"><g id="avatar" transform="translate(397 90) scale(1.1)"><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#3E9B6B" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#885537" /><circle cx="41" cy="50" r="4.5" fill="#885537"/><circle cx="79" cy="50" r="4.5" fill="#885537"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#A06A47"/><path d="M40 49C36 27 48 17 62 18C78 18 84 32 80 49C79 42 76 37 71 35C61 39 50 37 45 38C42 41 41 45 40 49Z" fill="#A3A9B3" /></g><g id="avatar" transform="translate(535 72) scale(1.35)"><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#8C93A3" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#EFC9B3" /><circle cx="41" cy="50" r="4.5" fill="#EFC9B3"/><circle cx="79" cy="50" r="4.5" fill="#EFC9B3"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#F8DFCF"/><path d="M40 49C36 27 48 17 62 18C78 18 84 32 80 49C79 42 76 37 71 35C61 39 50 37 45 38C42 41 41 45 40 49Z" fill="#5A3A28" /></g></g>
+<rect x="477" y="88" width="66" height="28" rx="9" fill="#FFFFFF" stroke="#C0392B" stroke-width="2.5"/>
+<text x="510" y="108" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#C0392B" text-anchor="middle">&quot;Yes&quot;</text>
+<circle cx="357" cy="251" r="9.9" fill="#C0392B"/><path d="M353.4 247.4l7.2 7.2M360.6 247.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="377" y="257" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Someone coaching</text>
+<text x="377" y="286" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Ask who else is in the room</text>
+<rect x="20" y="328" width="293" height="258" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<rect x="36" y="342" width="261" height="158" rx="8" fill="#141B5C"/>
+<rect x="43" y="349" width="247" height="144" rx="3" fill="#FFFFFF"/>
+<defs><clipPath id="c2"><rect x="43" y="349" width="247" height="144"/></clipPath></defs>
+<text x="56" y="376" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">From: unknown sender</text>
+<text x="56" y="402" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">&quot;Start sessions today!&quot;</text>
+<text x="56" y="425" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;Upload your seal here.&quot;</text>
+<rect x="56" y="440" width="120" height="34" rx="8" fill="#C0392B"/>
+<text x="116" y="462" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Join now</text>
+<circle cx="50" cy="523" r="9.9" fill="#C0392B"/><path d="M46.4 519.4l7.2 7.2M53.6 519.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Unknown platform</text>
+<text x="70" y="558" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Call the client on a known number</text>
+<rect x="327" y="328" width="293" height="258" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<rect x="343" y="342" width="261" height="158" rx="8" fill="#141B5C"/>
+<rect x="350" y="349" width="247" height="144" rx="3" fill="#FFFFFF"/>
+<defs><clipPath id="c3"><rect x="350" y="349" width="247" height="144"/></clipPath></defs>
+<g clip-path="url(#c3)"><g id="avatar" transform="translate(357 362) scale(1.1)"><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#3E9B6B" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#885537" /><circle cx="41" cy="50" r="4.5" fill="#885537"/><circle cx="79" cy="50" r="4.5" fill="#885537"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#A06A47"/><path d="M40 49C36 27 48 17 62 18C78 18 84 32 80 49C79 42 76 37 71 35C61 39 50 37 45 38C42 41 41 45 40 49Z" fill="#A3A9B3" /></g></g>
+<rect x="499" y="376" width="78" height="94" rx="3" fill="#FFFFFF" stroke="#C0392B" stroke-width="2.5"/>
+<text x="538" y="396" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#C0392B" text-anchor="middle">SCRIPT</text>
+<rect x="509" y="410" width="58" height="5" rx="3.5" fill="#D9DDE6"/><rect x="509" y="423" width="55.1" height="5" rx="3.5" fill="#D9DDE6"/><rect x="509" y="436" width="56.8" height="5" rx="3.5" fill="#D9DDE6"/><rect x="509" y="449" width="33.6" height="5" rx="3.5" fill="#D9DDE6"/>
+<circle cx="357" cy="523" r="9.9" fill="#C0392B"/><path d="M353.4 519.4l7.2 7.2M360.6 519.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="377" y="529" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Answers read from a script</text>
+<text x="377" y="558" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Ask an open question</text>
+</svg>

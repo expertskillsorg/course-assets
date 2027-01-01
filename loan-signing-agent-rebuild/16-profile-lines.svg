@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 419" role="img" aria-label="Four untruthful profile lines beside four truthful ones">
+<title>Four untruthful profile lines beside four truthful ones</title>
+<rect width="640" height="419" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Profile lines: wrong and right</text></g>
+<rect x="20" y="56" width="290" height="91" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<circle cx="44" cy="101.5" r="11" fill="#C0392B"/><path d="M40 97.5l8 8M48 97.5l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="107.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;State-certified signing agent&quot;</text>
+<rect x="330" y="56" width="290" height="91" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<circle cx="354" cy="101.5" r="11" fill="#3E9B6B"/><path d="M349 102l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="376" y="86.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;Notary public, State of ST,</text><text x="376" y="107.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">commission expires June 30,</text><text x="376" y="128.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">2030&quot;</text>
+<rect x="20" y="161" width="290" height="70" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<circle cx="44" cy="196" r="11" fill="#C0392B"/><path d="M40 192l8 8M48 192l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="201.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;Approved by Wrenfold Title&quot;</text>
+<rect x="330" y="161" width="290" height="70" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<circle cx="354" cy="196" r="11" fill="#3E9B6B"/><path d="M349 196.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="376" y="191.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;I prepare, conduct, check, and</text><text x="376" y="212.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">return loan packages.&quot;</text>
+<rect x="20" y="245" width="290" height="70" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<circle cx="44" cy="280" r="11" fill="#C0392B"/><path d="M40 276l8 8M48 276l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="275.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;Nationally licensed closing</text><text x="66" y="296.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">expert&quot;</text>
+<rect x="330" y="245" width="290" height="70" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<circle cx="354" cy="280" r="11" fill="#3E9B6B"/><path d="M349 280.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="376" y="275.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;Loan Signing Agent</text><text x="376" y="296.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Certification, Expert Skills&quot;</text>
+<rect x="20" y="329" width="290" height="70" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<circle cx="44" cy="364" r="11" fill="#C0392B"/><path d="M40 360l8 8M48 360l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="359.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;Hundreds of closings</text><text x="66" y="380.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">completed&quot;</text>
+<rect x="330" y="329" width="290" height="70" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<circle cx="354" cy="364" r="11" fill="#3E9B6B"/><path d="M349 364.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="376" y="359.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;Trained on six practice</text><text x="376" y="380.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">packages&quot;</text>
+</svg>

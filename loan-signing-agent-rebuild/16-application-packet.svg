@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 602" role="img" aria-label="Six packet pages laid out in order">
+<title>Six packet pages laid out in order</title>
+<rect width="640" height="602" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The application packet, laid out</text></g>
+<rect x="20" y="56" width="192" height="216" rx="5" fill="#FFFFFF" stroke="#D4AF37" stroke-width="3"/>
+<path d="M22 102V59H210V102Z" fill="#FBF6E3" />
+<circle cx="42" cy="80" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="42" y="85.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="62" y="86" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Service profile</text>
+<rect x="38" y="120" width="156" height="7" rx="3.5" fill="#D9DDE6"/><rect x="38" y="135" width="148.2" height="7" rx="3.5" fill="#D9DDE6"/><rect x="38" y="150" width="152.9" height="7" rx="3.5" fill="#D9DDE6"/><rect x="38" y="165" width="143.5" height="7" rx="3.5" fill="#D9DDE6"/><rect x="38" y="180" width="90.5" height="7" rx="3.5" fill="#D9DDE6"/>
+
+<text x="116" y="259" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">Who, where, when</text>
+<rect x="224" y="56" width="192" height="216" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M226 102V59H414V102Z" fill="#E8EAF6" />
+<circle cx="246" cy="80" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="246" y="85.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<text x="266" y="86" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Commission</text>
+<rect x="242" y="120" width="156" height="7" rx="3.5" fill="#D9DDE6"/><rect x="242" y="135" width="148.2" height="7" rx="3.5" fill="#D9DDE6"/><rect x="242" y="150" width="90.5" height="7" rx="3.5" fill="#D9DDE6"/>
+<g id="seal-good"><g opacity="1"><circle cx="320" cy="202" r="34" fill="none" stroke="#1E2A8E" stroke-width="2.5"/><circle cx="320" cy="202" r="29" fill="none" stroke="#1E2A8E" stroke-width="1.2"/><text x="320" y="201.2" font-family="Arial, sans-serif" font-size="11.9" font-weight="700" fill="#1E2A8E" text-anchor="middle">SAMPLE</text><text x="320" y="213.9" font-family="Arial, sans-serif" font-size="11.9" font-weight="700" fill="#1E2A8E" text-anchor="middle">SEAL</text></g></g>
+<text x="320" y="259" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">Copy of the certificate</text>
+<rect x="428" y="56" width="192" height="216" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M430 102V59H618V102Z" fill="#E8EAF6" />
+<circle cx="450" cy="80" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="450" y="85.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="470" y="86" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Insurance proof</text>
+<rect x="446" y="120" width="156" height="7" rx="3.5" fill="#D9DDE6"/><rect x="446" y="135" width="148.2" height="7" rx="3.5" fill="#D9DDE6"/><rect x="446" y="150" width="152.9" height="7" rx="3.5" fill="#D9DDE6"/><rect x="446" y="165" width="143.5" height="7" rx="3.5" fill="#D9DDE6"/><rect x="446" y="180" width="90.5" height="7" rx="3.5" fill="#D9DDE6"/>
+
+<text x="524" y="259" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">If you carry a policy</text>
+<rect x="20" y="288" width="192" height="216" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M22 334V291H210V334Z" fill="#E8EAF6" />
+<circle cx="42" cy="312" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="42" y="317.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<text x="62" y="318" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Screening</text>
+<rect x="38" y="352" width="156" height="7" rx="3.5" fill="#D9DDE6"/><rect x="38" y="367" width="148.2" height="7" rx="3.5" fill="#D9DDE6"/><rect x="38" y="382" width="152.9" height="7" rx="3.5" fill="#D9DDE6"/><rect x="38" y="397" width="143.5" height="7" rx="3.5" fill="#D9DDE6"/><rect x="38" y="412" width="90.5" height="7" rx="3.5" fill="#D9DDE6"/>
+
+<text x="116" y="491" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">Only if asked</text>
+<rect x="224" y="288" width="192" height="216" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M226 334V291H414V334Z" fill="#E8EAF6" />
+<circle cx="246" cy="312" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="246" y="317.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">5</text>
+<text x="266" y="318" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Training list</text>
+<rect x="242" y="352" width="156" height="7" rx="3.5" fill="#D9DDE6"/><rect x="242" y="367" width="148.2" height="7" rx="3.5" fill="#D9DDE6"/><rect x="242" y="382" width="152.9" height="7" rx="3.5" fill="#D9DDE6"/><rect x="242" y="397" width="143.5" height="7" rx="3.5" fill="#D9DDE6"/><rect x="242" y="412" width="90.5" height="7" rx="3.5" fill="#D9DDE6"/>
+
+<text x="320" y="491" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">Said plainly</text>
+<rect x="428" y="288" width="192" height="216" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M430 334V291H618V334Z" fill="#E8EAF6" />
+<circle cx="450" cy="312" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="450" y="317.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">6</text>
+<text x="470" y="318" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Form W-9</text>
+<rect x="446" y="352" width="156" height="7" rx="3.5" fill="#D9DDE6"/><rect x="446" y="367" width="148.2" height="7" rx="3.5" fill="#D9DDE6"/><rect x="446" y="382" width="152.9" height="7" rx="3.5" fill="#D9DDE6"/><rect x="446" y="397" width="143.5" height="7" rx="3.5" fill="#D9DDE6"/><rect x="446" y="412" width="90.5" height="7" rx="3.5" fill="#D9DDE6"/>
+
+<text x="524" y="491" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">Sent securely, on request</text>
+<g id="lock" transform="translate(506 428) scale(0.4)"><path d="M24 50V34a21 21 0 0 1 42 0V50" fill="none" stroke="#141B5C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><rect x="10" y="48" width="70" height="54" rx="9" fill="#D4AF37" stroke="#141B5C" stroke-width="2.5"/><circle cx="45" cy="70" r="7" fill="#141B5C"/><path d="M45 72V86" fill="none" stroke="#141B5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="callout"><rect x="20" y="522" width="600" height="60" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/><text x="34" y="547.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Send 1 and 2 with your first message. Send the rest when the company asks, and</text><text x="34" y="567.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">only the way it asks.</text></g>
+</svg>

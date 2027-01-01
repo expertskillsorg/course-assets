@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 418" role="img" aria-label="A late-arrival message with five facts">
+<title>A late-arrival message with five facts</title>
+<rect width="640" height="418" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The late-arrival message</text></g>
+<rect x="20" y="56" width="600" height="222" rx="16" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<circle cx="44" cy="82" r="11" fill="#3E9B6B"/><path d="M39 82.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="64" y="88" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#3E9B6B" text-anchor="start">Send this</text>
+<text x="44" y="118" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">File SAMPLE-0031:</text>
+<circle cx="400" cy="112" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="400" y="117.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="422" y="118" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">The file</text>
+<text x="44" y="151" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">road closed by a crash.</text>
+<circle cx="400" cy="145" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="400" y="150.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<text x="422" y="151" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">The cause</text>
+<text x="44" y="184" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">I will arrive at 6:25 pm, not 5:50.</text>
+<circle cx="400" cy="178" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="400" y="183.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="422" y="184" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">One real time</text>
+<text x="44" y="217" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Signers called at 5:32 and agreed.</text>
+<circle cx="400" cy="211" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="400" y="216.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<text x="422" y="217" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">The signers know</text>
+<text x="44" y="250" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Package is with me.</text>
+<circle cx="400" cy="244" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="400" y="249.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">5</text>
+<text x="422" y="250" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">The package is safe</text>
+<rect x="20" y="294" width="600" height="74" rx="16" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<circle cx="44" cy="331" r="11" fill="#C0392B"/><path d="M40 327l8 8M48 327l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="337" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">&quot;Running a bit behind, be there soon!&quot;</text>
+<g id="note"><text x="20" y="393" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">No file, no time. The office has to call and ask.</text></g>
+</svg>

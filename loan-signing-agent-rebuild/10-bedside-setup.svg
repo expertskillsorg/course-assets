@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 648" role="img" aria-label="Hospital bed from above with a tray, one page, the agent's chair, a closed folder, and a visitor outside">
+<title>Hospital bed from above with a tray, one page, the agent's chair, a closed folder, and a visitor outside</title>
+<rect width="640" height="648" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">A private bedside setup, from above</text></g>
+<rect x="20" y="56" width="600" height="390" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M42 78q10 9 0 18t0 18t0 18t0 18t0 18t0 18t0 18t0 18t0 18t0 18t0 18t0 18t0 18t0 18t0 18t0 18t0 18t0 18" fill="none" stroke="#C4683A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="68" cy="100" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="68" y="105.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="88" y="106" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Curtain or door closed</text>
+<rect x="110" y="132" width="190" height="290" rx="16" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="3"/>
+<rect x="140" y="146" width="130" height="54" rx="14" fill="#E8EAF6" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="205" cy="176" r="22" fill="#5A3A28" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="118" y="232" width="174" height="182" rx="10" fill="#CFE3D8" stroke="#3E9B6B" stroke-width="2"/>
+<text x="205" y="388" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Signer, sitting up</text>
+<rect x="130" y="252" width="210" height="92" rx="8" fill="#F3E9DC" stroke="#C9AE8C" stroke-width="3"/>
+<rect x="180" y="260" width="58" height="74" rx="3" fill="#FFFFFF" stroke="#D4AF37" stroke-width="2.5"/>
+<rect x="188" y="270" width="42" height="5" rx="3.5" fill="#D9DDE6"/><rect x="188" y="282" width="39.9" height="5" rx="3.5" fill="#D9DDE6"/><rect x="188" y="294" width="24.4" height="5" rx="3.5" fill="#D9DDE6"/>
+<path d="M189 313h13v-5l13 12l-13 12v-5h-13Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="324" cy="268" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="324" y="273.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<path d="M466 58V220H618" fill="none" stroke="#374151" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="386" y="264" width="64" height="68" rx="12" fill="#E5E7EB" stroke="#C5CBD8" stroke-width="2"/>
+<ellipse cx="418" cy="298" rx="15" ry="28" fill="#D4AF37"/>
+<circle cx="418" cy="298" r="12" fill="#5A3A28" stroke="#FFFFFF" stroke-width="2"/>
+<text x="418" y="356" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">You</text>
+<circle cx="460" cy="268" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="460" y="273.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<rect x="490" y="356" width="100" height="68" rx="6" fill="#1E2A8E"/>
+<rect x="490" y="346" width="44" height="14" rx="4" fill="#1E2A8E"/>
+<text x="540" y="396" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Closed folder</text>
+<circle cx="592" cy="356" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="592" y="361.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<rect x="490" y="126" width="100" height="74" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2.5"/>
+<text x="540" y="158" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Visitor</text>
+<text x="540" y="178" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">outside</text>
+<circle cx="592" cy="128" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="592" y="133.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">5</text>
+<g id="legend"><circle cx="34" cy="475" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="34" y="480.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text><text x="58" y="480.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Nobody in the hallway can see the page.</text><circle cx="34" cy="509" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="34" y="514.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text><text x="58" y="514.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">One page on the tray, close to the signer</text><circle cx="34" cy="543" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="34" y="548.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text><text x="58" y="548.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">You sit where you can hear and see the signer.</text><circle cx="34" cy="577" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="34" y="582.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text><text x="58" y="582.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">The rest of the package stays shut and near you.</text><circle cx="34" cy="611" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="34" y="616.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">5</text><text x="58" y="616.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Visitors step out for your private check.</text></g>
+</svg>

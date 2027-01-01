@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 564" role="img" aria-label="A plain print window with four settings marked">
+<title>A plain print window with four settings marked</title>
+<rect width="640" height="564" fill="#FFFFFF"/>
+<rect x="60" y="56" width="520" height="340" rx="12" fill="#F5F7FC" stroke="#141B5C" stroke-width="2"/>
+<rect x="60" y="56" width="520" height="40" rx="12" fill="#141B5C"/>
+<text x="78" y="82" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Print (your window may use other words)</text>
+<text x="80" y="136" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Pages</text>
+<rect x="220" y="112" width="330" height="38" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="234" y="137" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">All</text>
+<text x="80" y="184" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Copies</text>
+<rect x="220" y="160" width="330" height="38" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="234" y="185" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">1</text>
+<text x="80" y="232" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Scale</text>
+<rect x="220" y="208" width="330" height="38" rx="6" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="234" y="233" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Actual size (100 percent)</text>
+<circle cx="550" cy="227" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="550" y="232.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="80" y="280" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Paper source</text>
+<rect x="220" y="256" width="330" height="38" rx="6" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="234" y="281" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Choose by page size</text>
+<circle cx="550" cy="275" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="550" y="280.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<text x="80" y="328" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Sides</text>
+<rect x="220" y="304" width="330" height="38" rx="6" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="234" y="329" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">One side only</text>
+<circle cx="550" cy="323" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="550" y="328.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<rect x="220" y="356" width="20" height="20" rx="3" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/>
+<text x="250" y="372" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Fit to page</text>
+<rect x="360" y="354" width="79.6" height="24" rx="5" fill="#FAEAE8" stroke="#C0392B" stroke-width="1.5"/><text x="399.8" y="371" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#C0392B" text-anchor="middle">Leave off</text>
+<circle cx="550" cy="366" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="550" y="371.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<g id="win"></g>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The print settings that matter</text></g>
+<g id="legend"><circle cx="54" cy="425" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="54" y="430.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text><text x="78" y="430.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Actual size keeps each page the size it was made</text><circle cx="54" cy="459" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="54" y="464.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text><text x="78" y="464.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Paper by page size sends each page to its own tray</text><circle cx="54" cy="493" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="54" y="498.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text><text x="78" y="498.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">One side only, unless your instructions say otherwise</text><circle cx="54" cy="527" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="54" y="532.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text><text x="78" y="532.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;Fit to page&quot; is the setting that shrinks legal pages</text></g>
+</svg>

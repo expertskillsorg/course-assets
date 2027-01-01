@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 472" role="img" aria-label="Property county and signing county compared with the venue line">
+<title>Property county and signing county compared with the venue line</title>
+<rect width="640" height="472" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Two counties, one venue</text></g>
+<rect x="20" y="74" width="290" height="190" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="165" y="106" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Where the property is</text>
+<g id="house" transform="translate(106 118) scale(0.85)"><rect x="24" y="52" width="82" height="60" rx="2" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/><path d="M10 56L65 12L120 56Z" fill="#C4683A" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="54" y="76" width="22" height="36" rx="2" fill="#1E2A8E"/><rect x="32" y="66" width="15" height="15" rx="2" fill="#E8EAF6" stroke="#141B5C" stroke-width="1.8"/><rect x="84" y="66" width="15" height="15" rx="2" fill="#E8EAF6" stroke="#141B5C" stroke-width="1.8"/><circle cx="71" cy="95" r="2" fill="#D4AF37"/></g>
+<text x="165" y="248" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">Alder County</text>
+<rect x="330" y="74" width="290" height="190" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="475" y="106" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Where the signers sit</text>
+<g id="avatar" transform="translate(418 118) scale(0.45)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#1E2A8E" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#885537" /><circle cx="41" cy="50" r="4.5" fill="#885537"/><circle cx="79" cy="50" r="4.5" fill="#885537"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#A06A47"/><path d="M41 50C42 62 46 74 60 74C74 74 78 62 79 50C75 58 70 60 60 60C50 60 45 58 41 50Z" fill="#1F1A1D" /><path d="M40 49C36 27 48 17 62 18C78 18 84 32 80 49C79 42 76 37 71 35C61 39 50 37 45 38C42 41 41 45 40 49Z" fill="#1F1A1D" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<g id="avatar" transform="translate(480 118) scale(0.45)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M34 92C30 34 40 16 60 16C80 16 90 34 86 92C78 96 72 94 70 88H50C48 94 42 96 34 92Z" fill="#1F1A1D" /><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#C4683A" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#BA8153" /><ellipse cx="60" cy="48" rx="19" ry="23" fill="#CF9A6C"/><path d="M41 52C40 32 47 24 60 24C73 24 80 32 79 52C76 42 70 36 62 33C56 39 46 42 41 52Z" fill="#1F1A1D" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<rect x="375" y="180" width="200" height="16" rx="5" fill="#F3E9DC" stroke="#C9AE8C" stroke-width="2.5"/>
+<path d="M396 196v26M554 196v26" fill="none" stroke="#C9AE8C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<g id="avatar" transform="translate(366 130) scale(0.38)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M36 70C32 30 42 16 60 16C78 16 88 30 84 70C78 75 72 74 70 70H50C48 74 42 75 36 70Z" fill="#8A4A2B" /><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#3E9B6B" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#DBA67E" /><ellipse cx="60" cy="48" rx="19" ry="23" fill="#EABF9B"/><path d="M41 52C40 32 47 24 60 24C73 24 80 32 79 52C76 42 70 36 62 33C56 39 46 42 41 52Z" fill="#8A4A2B" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<text x="475" y="248" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">Corwin County</text>
+<path d="M475 268V320" fill="none" stroke="#3E9B6B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M475 330l-8 -13h16Z" fill="#3E9B6B" />
+<path d="M165 268V304" fill="none" stroke="#C0392B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<circle cx="165" cy="312" r="11" fill="#C0392B"/><path d="M161 308l8 8M169 308l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="332" width="600" height="54" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<circle cx="46" cy="359" r="11" fill="#3E9B6B"/><path d="M41 359.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="365" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Venue</text>
+<text x="140" y="365" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">State of ST, Corwin County</text>
+<text x="604" y="365" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="end">Where they appeared</text>
+<rect x="20" y="398" width="600" height="54" rx="8" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<circle cx="46" cy="425" r="11" fill="#C0392B"/><path d="M42 421l8 8M50 421l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="431" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Venue</text>
+<text x="140" y="431" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#C0392B" text-anchor="start">State of ST, Alder County</text>
+<text x="604" y="431" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="end">Where the house is</text>
+</svg>

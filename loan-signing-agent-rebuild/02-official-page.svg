@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 616" role="img" aria-label="Sample official page with four numbered spots">
+<title>Sample official page with four numbered spots</title>
+<rect width="640" height="616" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Reading an official page</text></g>
+<rect x="20" y="56" width="600" height="392" rx="12" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<rect x="20" y="56" width="600" height="46" rx="12" fill="#E8EAF6" stroke="#141B5C" stroke-width="2.5"/>
+<circle cx="42" cy="79" r="6" fill="#C0392B"/>
+<circle cx="60" cy="79" r="6" fill="#D4AF37"/>
+<circle cx="78" cy="79" r="6" fill="#3E9B6B"/>
+<rect x="98" y="65" width="500" height="28" rx="14" fill="#FFFFFF" stroke="#D4AF37" stroke-width="3"/>
+<text x="114" y="84.5" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">https://www.sample-state-example.gov/notary</text>
+<circle cx="620" cy="79" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="620" y="84.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="44" y="140" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Notary Public Rules</text>
+<rect x="532" y="122" width="78.8" height="24" rx="5" fill="#FFFFFF" stroke="#C4683A" stroke-width="1.5"/><text x="571.4" y="139" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#C4683A" text-anchor="middle">SAMPLE</text>
+<rect x="36" y="156" width="568" height="34" rx="5" fill="#FBF6E3"/>
+<text x="44" y="178.5" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Section 00-000. Identification of signers</text>
+<circle cx="604" cy="173" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="604" y="178.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<rect x="44" y="206" width="548" height="7" rx="3.5" fill="#D9DDE6"/><rect x="44" y="221" width="520.6" height="7" rx="3.5" fill="#D9DDE6"/><rect x="44" y="236" width="317.8" height="7" rx="3.5" fill="#D9DDE6"/>
+<rect x="36" y="260" width="568" height="34" rx="5" fill="#FBF6E3"/>
+<text x="44" y="282.5" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">This section applies when a signer appears in person.</text>
+<circle cx="604" cy="277" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="604" y="282.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<rect x="44" y="310" width="548" height="7" rx="3.5" fill="#D9DDE6"/><rect x="44" y="325" width="520.6" height="7" rx="3.5" fill="#D9DDE6"/><rect x="44" y="340" width="537" height="7" rx="3.5" fill="#D9DDE6"/><rect x="44" y="355" width="317.8" height="7" rx="3.5" fill="#D9DDE6"/>
+<rect x="36" y="384" width="568" height="34" rx="5" fill="#FBF6E3"/>
+<text x="44" y="406.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Last updated 00/00/2027</text>
+<circle cx="604" cy="401" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="604" y="406.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<g id="legend"><circle cx="34" cy="479" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="34" y="484.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text><text x="58" y="484.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">The address ends in .gov, so a government office runs it</text><circle cx="34" cy="513" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="34" y="518.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text><text x="58" y="518.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">The section number, so you can find the rule again</text><circle cx="34" cy="547" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="34" y="552.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text><text x="58" y="552.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">The words that say when the rule applies</text><circle cx="34" cy="581" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="34" y="586.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text><text x="58" y="586.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">The date of the page. Write down the day you read it too</text></g>
+</svg>

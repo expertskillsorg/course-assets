@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 490" role="img" aria-label="Four panels of a private check from pens down to a decision">
+<title>Four panels of a private check from pens down to a decision</title>
+<rect width="640" height="490" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The private check</text></g>
+<g id="pan"><rect x="20" y="56" width="293" height="200" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2"/></g>
+<circle cx="44" cy="80" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="44" y="85.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<path d="M126 136L188 100" fill="none" stroke="#1E2A8E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M188 100l14 -8" fill="none" stroke="#D4AF37" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M122 154h90" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="166" y="184" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Stop the pens</text>
+<g id="p"><text x="166.5" y="205" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Nobody signs while you check.</text></g>
+<g id="pan"><rect x="327" y="56" width="293" height="200" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2"/></g>
+<circle cx="351" cy="80" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="351" y="85.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<rect x="447" y="74" width="52" height="82" rx="3" fill="#1E2A8E"/>
+<circle cx="488" cy="116" r="4" fill="#D4AF37"/>
+<path d="M429 156h88" fill="none" stroke="#141B5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="473" y="184" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Make a private space</text>
+<g id="p"><text x="473.5" y="205" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">&quot;I need a few minutes alone with the</text><text x="473.5" y="225" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">signer.&quot;</text></g>
+<g id="pan"><rect x="20" y="270" width="293" height="200" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2"/></g>
+<circle cx="44" cy="294" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="44" y="299.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<g id="avatar" transform="translate(82 290) scale(0.66)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M36 70C32 30 42 16 60 16C78 16 88 30 84 70C78 75 72 74 70 70H50C48 74 42 75 36 70Z" fill="#8A4A2B" /><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#3E9B6B" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#DBA67E" /><ellipse cx="60" cy="48" rx="19" ry="23" fill="#EABF9B"/><path d="M41 52C40 32 47 24 60 24C73 24 80 32 79 52C76 42 70 36 62 33C56 39 46 42 41 52Z" fill="#8A4A2B" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<g id="avatar" transform="translate(172 290) scale(0.66)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M36 70C32 30 42 16 60 16C78 16 88 30 84 70C78 75 72 74 70 70H50C48 74 42 75 36 70Z" fill="#1F1A1D" /><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#D4AF37" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#885537" /><ellipse cx="60" cy="48" rx="19" ry="23" fill="#A06A47"/><path d="M41 52C40 32 47 24 60 24C73 24 80 32 79 52C76 42 70 36 62 33C56 39 46 42 41 52Z" fill="#1F1A1D" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<text x="166" y="398" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Ask and wait</text>
+<g id="p"><text x="166.5" y="419" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">&quot;What are we signing today?&quot;</text></g>
+<g id="pan"><rect x="327" y="270" width="293" height="200" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2"/></g>
+<circle cx="351" cy="294" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="351" y="299.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<circle cx="421" cy="328" r="20" fill="#3E9B6B"/>
+<circle cx="473" cy="328" r="20" fill="#D4AF37"/>
+<circle cx="525" cy="328" r="20" fill="#C0392B"/>
+<path d="M412 328l6 7l12 -13" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M467 320v16M479 320v16" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="516" y="319" width="18" height="18" rx="2" fill="#FFFFFF"/>
+<text x="473" y="398" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Decide</text>
+<g id="p"><text x="473.5" y="419" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Continue, pause, or stop. Then log it.</text></g>
+</svg>

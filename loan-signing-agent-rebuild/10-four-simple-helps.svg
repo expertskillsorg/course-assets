@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 482" role="img" aria-label="Large print, a lamp, written notes, and an interpreter drawn as four helps">
+<title>Large print, a lamp, written notes, and an interpreter drawn as four helps</title>
+<rect width="640" height="482" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Four simple helps</text></g>
+<g id="pan"><rect x="20" y="56" width="293" height="196" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2"/></g>
+<rect x="114" y="82" width="40" height="54" rx="3" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<rect x="120" y="92" width="28" height="4" rx="3.5" fill="#D9DDE6"/><rect x="120" y="104" width="26.6" height="4" rx="3.5" fill="#D9DDE6"/><rect x="120" y="116" width="16.2" height="4" rx="3.5" fill="#D9DDE6"/>
+<path d="M160 110h14" fill="none" stroke="#D4AF37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M172 103l10 7l-10 7Z" fill="#D4AF37" />
+<rect x="188" y="74" width="64" height="86" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<rect x="196" y="88" width="48" height="10" rx="3.5" fill="#D9DDE6"/><rect x="196" y="106" width="45.6" height="10" rx="3.5" fill="#D9DDE6"/><rect x="196" y="124" width="47" height="10" rx="3.5" fill="#D9DDE6"/><rect x="196" y="142" width="27.8" height="10" rx="3.5" fill="#D9DDE6"/>
+<text x="166" y="194" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Large print</text>
+<g id="p"><text x="166.5" y="215" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">Ask the office for a larger copy to read</text></g>
+<g id="pan"><rect x="327" y="56" width="293" height="196" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2"/></g>
+<path d="M439 160h40M459 160V116L487 88" fill="none" stroke="#141B5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M477 74L509 98L489 114L475 92Z" fill="#1E2A8E" />
+<path d="M505 104L545 160H497L493 112Z" fill="#FBF6E3" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="473" y="194" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">A brighter lamp</text>
+<g id="p"><text x="473.5" y="215" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">Aim it at the page, not at the signer</text></g>
+<g id="pan"><rect x="20" y="266" width="293" height="196" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2"/></g>
+<rect x="130" y="290" width="72" height="82" rx="5" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<path d="M130 304h72" fill="none" stroke="#D4AF37" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="142" y="318" width="46" height="5" rx="3.5" fill="#D9DDE6"/><rect x="142" y="331" width="43.7" height="5" rx="3.5" fill="#D9DDE6"/><rect x="142" y="344" width="45.1" height="5" rx="3.5" fill="#D9DDE6"/><rect x="142" y="357" width="26.7" height="5" rx="3.5" fill="#D9DDE6"/>
+<path d="M188 362L222 320" fill="none" stroke="#1E2A8E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M183 369l3 -10l7 6Z" fill="#D4AF37" />
+<text x="166" y="404" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Written notes</text>
+<g id="p"><text x="166.5" y="425" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">You write, the signer writes back</text></g>
+<g id="pan"><rect x="327" y="266" width="293" height="196" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2"/></g>
+<rect x="397" y="290" width="82" height="46" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<path d="M417 335l-4 16l20 -16Z" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="411" y="306" width="54" height="7" rx="3.5" fill="#D9DDE6"/><rect x="411" y="321" width="31.3" height="7" rx="3.5" fill="#D9DDE6"/>
+<rect x="471" y="322" width="82" height="46" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<path d="M531 367l6 14l-22 -14Z" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="485" y="340" width="54" height="7" rx="3.5" fill="#D9DDE6"/><rect x="485" y="355" width="31.3" height="7" rx="3.5" fill="#D9DDE6"/>
+<text x="473" y="404" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">An interpreter</text>
+<g id="p"><text x="473.5" y="425" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">Only where your state allows one</text></g>
+</svg>

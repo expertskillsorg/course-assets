@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 542" role="img" aria-label="Connecticut, Maryland, and Texas with the question each raises">
+<title>Connecticut, Maryland, and Texas with the question each raises</title>
+<rect width="640" height="542" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Three example states, three questions</text></g>
+<rect x="20" y="56" width="600" height="130" rx="14" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.2"/>
+<text x="38" y="89" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Connecticut</text>
+<rect x="484.5" y="70" width="111" height="26" rx="13" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="1.5"/><text x="540" y="88.4" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#1E2A8E" text-anchor="middle">Attorney rule</text>
+<text x="38" y="121.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Only a Connecticut attorney may conduct a closing, with exclusions.</text>
+<rect x="32" y="135" width="576" height="39" rx="8" fill="#FBF6E3"/>
+<text x="60" y="160.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Is this loan type excluded? If not, what may I do under the attorney?</text>
+<text x="40" y="160.5" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#8A6D12" text-anchor="start">?</text>
+<rect x="20" y="198" width="600" height="130" rx="14" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.2"/>
+<text x="38" y="231" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Maryland</text>
+<rect x="486.7" y="212" width="106.5" height="26" rx="13" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="1.5"/><text x="540" y="230.4" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#1E2A8E" text-anchor="middle">License rule</text>
+<text x="38" y="263.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Presenting documents or conducting a closing needs a title producer license.</text>
+<rect x="32" y="277" width="576" height="39" rx="8" fill="#FBF6E3"/>
+<text x="60" y="302.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Would I only witness signatures, or present the documents too?</text>
+<text x="40" y="302.5" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#8A6D12" text-anchor="start">?</text>
+<rect x="20" y="340" width="600" height="130" rx="14" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.2"/>
+<text x="38" y="373" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Texas</text>
+<rect x="494.3" y="354" width="91.4" height="26" rx="13" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="1.5"/><text x="540" y="372.4" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#1E2A8E" text-anchor="middle">Place rule</text>
+<text x="38" y="405.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A home equity loan closes at the office of a lender, attorney, or title company.</text>
+<rect x="32" y="419" width="576" height="39" rx="8" fill="#FBF6E3"/>
+<text x="60" y="444.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Is the address on this order one of those offices?</text>
+<text x="40" y="444.5" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#8A6D12" text-anchor="start">?</text>
+<g id="badge-check-your-state"><rect x="232" y="486" width="186.5" height="36" rx="18" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/><g transform="translate(256 504)"><circle cx="-1" cy="-2" r="7" fill="none" stroke="#141B5C" stroke-width="2.4"/><path d="M4 3l6 6" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g><text x="276" y="509.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Check your state</text></g>
+</svg>

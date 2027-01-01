@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 544.9" role="img" aria-label="Name, point, sign, check, turn as a loop">
+<title>Name, point, sign, check, turn as a loop</title>
+<rect width="640" height="544.9" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The page routine, five parts</text></g>
+<path d="M388.2493663719888 139.12570705392213A184 184 0 0 1 454.10792742430954 184.01958961030442" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M463.0087172887989 193.49460622180456L448.2771479710787 189.4969987576825L459.93870687754037 178.54218046292635Z" fill="#1E2A8E" />
+<path d="M503.601323837961 322.10594419895403A184 184 0 0 1 481.25611888117135 398.614130494981" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M474.9953379222868 410.00722585071594L474.2449832776422 394.76134221259053L488.2672544847005 402.46691877737146Z" fill="#1E2A8E" />
+<path d="M365.22249213934737 488.3561779269411A184 184 0 0 1 285.55383493814804 490.7469549191124" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M272.7836696449499 488.313258474525L287.0514942886633 482.88839166175967L284.05617558763277 498.6055181764651Z" fill="#1E2A8E" />
+<path d="M164.34771336013068 408.12423586341936A184 184 0 0 1 137.45498032851498 333.09363100807536" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M135.82336509424877 320.1964285312857L145.39172031423172 332.0895600946808L129.51824034279824 334.09770192146993Z" fill="#1E2A8E" />
+<path d="M178.57910429057225 192.28793495676342A184 184 0 0 1 241.62713842785598 143.5256939675268" fill="none" stroke="#D4AF37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M253.3889100497155 137.98848092166878L245.034654148384 150.76370727328649L238.21962270732797 136.2876806617671Z" fill="#D4AF37" />
+<circle cx="320" cy="126" r="62" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="3"/>
+<text x="320" y="104" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="middle">1</text>
+<text x="320" y="129" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Name</text>
+<text x="320" y="150" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">one line</text>
+<circle cx="495" cy="253.1" r="62" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="3"/>
+<text x="495" y="231.1" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="middle">2</text>
+<text x="495" y="256.1" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Point</text>
+<text x="495" y="277.1" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">closed pen</text>
+<circle cx="428.2" cy="458.9" r="62" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="3"/>
+<text x="428.2" y="436.9" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="middle">3</text>
+<text x="428.2" y="461.9" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Sign</text>
+<text x="428.2" y="482.9" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">you watch</text>
+<circle cx="211.8" cy="458.9" r="62" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="3"/>
+<text x="211.8" y="436.9" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="middle">4</text>
+<text x="211.8" y="461.9" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Check</text>
+<text x="211.8" y="482.9" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">before it moves</text>
+<circle cx="145" cy="253.1" r="62" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="3"/>
+<text x="145" y="231.1" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="middle">5</text>
+<text x="145" y="256.1" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Turn</text>
+<text x="145" y="277.1" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle">finished pile</text>
+<text x="320" y="304" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">One page</text>
+<text x="320" y="328" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">at a time</text>
+</svg>

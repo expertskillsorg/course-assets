@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 542" role="img" aria-label="Ring of five data protection steps with an agent example for each">
+<title>Ring of five data protection steps with an agent example for each</title>
+<rect width="640" height="542" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Five steps, again and again</text></g>
+<path d="M420 108Q510 120 517.2916816777297 202.0314188744585" fill="none" stroke="#1E2A8E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M518 210L508.8804016007691 197.75937399326543L524.8175638518521 196.34273734872474Z" fill="#1E2A8E" />
+<path d="M518 318Q516 372 483.22895896276873 409.94541593784675" fill="none" stroke="#1E2A8E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M478 416L480.44247425234596 400.9323419362322L492.55164237665247 411.39025986176966Z" fill="#1E2A8E" />
+<path d="M346 470Q320 470 302 470" fill="none" stroke="#1E2A8E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M294 470L307 462L307 478Z" fill="#1E2A8E" />
+<path d="M162 416Q124 372 122.29609328407905 325.99451867013414" fill="none" stroke="#1E2A8E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M122 318L130.47567025676258 330.6949995548889L114.4866329164943 331.28718612304704Z" fill="#1E2A8E" />
+<path d="M122 210Q130 120 212.07017679453892 109.05730976072815" fill="none" stroke="#1E2A8E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M220 108L208.1713470518539 117.64795156664431L206.0567275303976 101.78830515572216Z" fill="#1E2A8E" />
+<rect x="222" y="56" width="196" height="104" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<circle cx="244" cy="80" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="244" y="85.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="266" y="86" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Take stock</text>
+<text x="238" y="114" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">List every place a file</text>
+<text x="238" y="134" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">can be</text>
+<rect x="420" y="212" width="196" height="104" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<circle cx="442" cy="236" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="442" y="241.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<text x="464" y="242" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Scale down</text>
+<text x="436" y="270" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Keep only what you</text>
+<text x="436" y="290" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">need</text>
+<rect x="348" y="418" width="196" height="104" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<circle cx="370" cy="442" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="370" y="447.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="392" y="448" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Lock it</text>
+<text x="364" y="476" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Locked drawer,</text>
+<text x="364" y="496" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">password, encryption</text>
+<rect x="96" y="418" width="196" height="104" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<circle cx="118" cy="442" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="118" y="447.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<text x="140" y="448" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Pitch it</text>
+<text x="112" y="476" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Shred and erase on</text>
+<text x="112" y="496" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">schedule</text>
+<rect x="24" y="212" width="196" height="104" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<circle cx="46" cy="236" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="46" y="241.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">5</text>
+<text x="68" y="242" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Plan ahead</text>
+<text x="40" y="270" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Know who to call after a</text>
+<text x="40" y="290" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">loss</text>
+<g id="lock" transform="translate(275 238) scale(1)"><path d="M24 50V34a21 21 0 0 1 42 0V50" fill="none" stroke="#141B5C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><rect x="10" y="48" width="70" height="54" rx="9" fill="#D4AF37" stroke="#141B5C" stroke-width="2.5"/><circle cx="45" cy="70" r="7" fill="#141B5C"/><path d="M45 72V86" fill="none" stroke="#141B5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

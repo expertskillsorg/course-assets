@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 582" role="img" aria-label="Signer and notary tasks on one shared device">
+<title>Signer and notary tasks on one shared device</title>
+<rect width="640" height="582" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Who does what on one device</text></g>
+<rect x="20" y="56" width="293" height="346" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<g id="avatar" transform="translate(34 68) scale(0.56)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M34 92C30 34 40 16 60 16C80 16 90 34 86 92C78 96 72 94 70 88H50C48 94 42 96 34 92Z" fill="#1F1A1D" /><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#C4683A" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#BA8153" /><ellipse cx="60" cy="48" rx="19" ry="23" fill="#CF9A6C"/><path d="M41 52C40 32 47 24 60 24C73 24 80 32 79 52C76 42 70 36 62 33C56 39 46 42 41 52Z" fill="#1F1A1D" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<text x="116" y="108" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">The signer</text>
+<circle cx="46" cy="164" r="9.9" fill="#3E9B6B"/><path d="M41.5 164.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="170" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Reads each page</text>
+<circle cx="46" cy="224" r="9.9" fill="#3E9B6B"/><path d="M41.5 224.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="230" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Signs in the signer's own fields</text>
+<circle cx="46" cy="284" r="9.9" fill="#3E9B6B"/><path d="M41.5 284.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="290" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Adjusts the page size</text>
+<circle cx="46" cy="344" r="9.9" fill="#3E9B6B"/><path d="M41.5 344.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="340" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Answers questions and takes</text><text x="68" y="361" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">any oath aloud</text>
+<rect x="327" y="56" width="293" height="346" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<g id="avatar" transform="translate(341 68) scale(0.56)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M36 70C32 30 42 16 60 16C78 16 88 30 84 70C78 75 72 74 70 70H50C48 74 42 75 36 70Z" fill="#8A4A2B" /><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#3E9B6B" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#DBA67E" /><ellipse cx="60" cy="48" rx="19" ry="23" fill="#EABF9B"/><path d="M41 52C40 32 47 24 60 24C73 24 80 32 79 52C76 42 70 36 62 33C56 39 46 42 41 52Z" fill="#8A4A2B" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<text x="423" y="108" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">The notary</text>
+<circle cx="353" cy="164" r="9.9" fill="#3E9B6B"/><path d="M348.5 164.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="160" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Checks ID and asks the</text><text x="375" y="181" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">questions</text>
+<circle cx="353" cy="224" r="9.9" fill="#3E9B6B"/><path d="M348.5 224.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="220" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Signs in under the notary's own</text><text x="375" y="241" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">account</text>
+<circle cx="353" cy="284" r="9.9" fill="#3E9B6B"/><path d="M348.5 284.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="290" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Completes the certificate</text>
+<circle cx="353" cy="344" r="9.9" fill="#3E9B6B"/><path d="M348.5 344.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="350" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Applies the electronic seal</text>
+<rect x="20" y="416" width="600" height="146" rx="12" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<text x="40" y="446" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Nobody does these</text>
+<circle cx="52" cy="470" r="9.9" fill="#C0392B"/><path d="M48.4 466.4l7.2 7.2M55.6 466.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="74" y="476" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Share a password</text>
+<circle cx="52" cy="502" r="9.9" fill="#C0392B"/><path d="M48.4 498.4l7.2 7.2M55.6 498.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="74" y="508" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Sign or tap for the other person</text>
+<circle cx="52" cy="534" r="9.9" fill="#C0392B"/><path d="M48.4 530.4l7.2 7.2M55.6 530.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="74" y="540" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Leave the notary's account open while away</text>
+</svg>

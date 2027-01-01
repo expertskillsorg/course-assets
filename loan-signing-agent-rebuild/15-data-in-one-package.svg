@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 414" role="img" aria-label="Loan package pages sorted by how sensitive their information is">
+<title>Loan package pages sorted by how sensitive their information is</title>
+<rect width="640" height="414" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Private data in one loan package</text></g>
+<rect x="20" y="56" width="600" height="152" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<rect x="20" y="56" width="110" height="152" rx="10" fill="#C0392B"/>
+<text x="75" y="138" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Highest</text>
+<text x="146" y="93" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Form W-9, Form 4506-C</text>
+<text x="372" y="93" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Social Security numbers</text>
+<text x="146" y="137" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Loan application</text>
+<text x="372" y="137" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Income, debts, birth date</text>
+<text x="146" y="181" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Proceeds pages, ID copies</text>
+<text x="372" y="181" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Bank details, ID numbers</text>
+<rect x="20" y="222" width="600" height="64" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<rect x="20" y="222" width="110" height="64" rx="10" fill="#D4AF37"/>
+<text x="75" y="260" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Middle</text>
+<text x="146" y="259" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Note, Closing Disclosure</text>
+<text x="372" y="259" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Names, loan number, amounts</text>
+<rect x="20" y="300" width="600" height="64" rx="10" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<rect x="20" y="300" width="110" height="64" rx="10" fill="#1E2A8E"/>
+<text x="75" y="338" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Lower</text>
+<text x="146" y="337" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Order, summary sheet</text>
+<text x="372" y="337" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Address, phone, time</text>
+<g id="note"><text x="320" y="389" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">All three levels stay private.</text></g>
+</svg>

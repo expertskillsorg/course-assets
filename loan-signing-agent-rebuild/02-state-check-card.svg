@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 590" role="img" aria-label="Card listing the seven State Check questions">
+<title>Card listing the seven State Check questions</title>
+<rect width="640" height="590" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The State Check: seven questions</text></g>
+<rect x="20" y="56" width="600" height="60" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<circle cx="52" cy="86" r="18" fill="#D4AF37"/>
+<text x="52" y="92.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="84" y="81" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Who</text>
+<text x="84" y="103" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Who may conduct or attend a closing here?</text>
+<rect x="584" y="76" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/>
+<rect x="20" y="126" width="600" height="60" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<circle cx="52" cy="156" r="18" fill="#D4AF37"/>
+<text x="52" y="162.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<text x="84" y="151" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">License</text>
+<text x="84" y="173" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Is a title or closing license needed?</text>
+<rect x="584" y="146" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/>
+<rect x="20" y="196" width="600" height="60" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<circle cx="52" cy="226" r="18" fill="#D4AF37"/>
+<text x="52" y="232.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="84" y="221" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Place</text>
+<text x="84" y="243" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Is there a place rule for this loan type?</text>
+<rect x="584" y="216" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/>
+<rect x="20" y="266" width="600" height="60" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<circle cx="52" cy="296" r="18" fill="#1E2A8E"/>
+<text x="52" y="302.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="84" y="291" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">ID</text>
+<text x="84" y="313" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Which ID may I accept?</text>
+<rect x="584" y="286" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/>
+<rect x="20" y="336" width="600" height="60" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<circle cx="52" cy="366" r="18" fill="#1E2A8E"/>
+<text x="52" y="372.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="84" y="361" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Journal</text>
+<text x="84" y="383" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Must I keep one, and what goes in it?</text>
+<rect x="584" y="356" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/>
+<rect x="20" y="406" width="600" height="60" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<circle cx="52" cy="436" r="18" fill="#1E2A8E"/>
+<text x="52" y="442.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="84" y="431" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Seal and certificate</text>
+<text x="84" y="453" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">What must they say and show?</text>
+<rect x="584" y="426" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/>
+<rect x="20" y="476" width="600" height="60" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<circle cx="52" cy="506" r="18" fill="#1E2A8E"/>
+<text x="52" y="512.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+<text x="84" y="501" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Charges and travel</text>
+<text x="84" y="523" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Are they limited? Must they be agreed first?</text>
+<rect x="584" y="496" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/>
+<g id="note"><text x="320" y="567" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">Gold: may I take this closing? Navy: how must I do it?</text></g>
+</svg>

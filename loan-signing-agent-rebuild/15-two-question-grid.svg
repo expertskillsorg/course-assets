@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 416" role="img" aria-label="Grid that names a closing from the place and the kind of signature">
+<title>Grid that names a closing from the place and the kind of signature</title>
+<rect width="640" height="416" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Two questions name the closing</text></g>
+<text x="372" y="70" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Is the signature ink or electronic?</text>
+<rect x="134" y="82" width="152" height="36" rx="8" fill="#1E2A8E"/>
+<text x="210" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Ink</text>
+<rect x="296" y="82" width="152" height="36" rx="8" fill="#1E2A8E"/>
+<text x="372" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Some of each</text>
+<rect x="458" y="82" width="152" height="36" rx="8" fill="#1E2A8E"/>
+<text x="534" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Electronic</text>
+<rect x="20" y="130" width="104" height="100" rx="8" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<text x="72" y="186" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">In the room</text>
+<rect x="134" y="130" width="152" height="100" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="210" y="186" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Traditional</text>
+<rect x="296" y="130" width="152" height="100" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="372" y="186" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Hybrid</text>
+<rect x="458" y="130" width="152" height="100" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="534" y="175" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">In-person</text>
+<text x="534" y="197" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">electronic</text>
+<rect x="20" y="242" width="104" height="100" rx="8" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<text x="72" y="287" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">By live</text><text x="72" y="308" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">video</text>
+<rect x="134" y="242" width="152" height="100" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="210" y="287" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Paper and</text>
+<text x="210" y="309" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">video</text>
+<rect x="296" y="242" width="152" height="100" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="372" y="287" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Ask for a written</text>
+<text x="372" y="309" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">explanation</text>
+<rect x="458" y="242" width="152" height="100" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="534" y="298" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Remote online</text>
+<g id="note"><text x="20" y="371" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Left side: is the signer in the room with you for the notarial act? Gold boxes are unusual.</text><text x="20" y="391" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Ask before you accept.</text></g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 682" role="img" aria-label="Eight steps in a winding path from the phone offer to the closed out record">
+<title>Eight steps in a winding path from the phone offer to the closed out record</title>
+<rect width="640" height="682" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">First Call to Final Signature Sequence</text></g>
+<rect x="20" y="58" width="272" height="124" rx="14" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<g id="phone-signing" transform="translate(48 100) scale(0.55)"><rect x="6" y="4" width="68" height="122" rx="11" fill="#141B5C"/><rect x="12" y="16" width="56" height="94" rx="3" fill="#FFFFFF"/><rect x="18" y="24" width="44" height="5" rx="3.5" fill="#D9DDE6"/><rect x="18" y="35" width="41.8" height="5" rx="3.5" fill="#D9DDE6"/><rect x="18" y="46" width="43.1" height="5" rx="3.5" fill="#D9DDE6"/><rect x="18" y="57" width="25.5" height="5" rx="3.5" fill="#D9DDE6"/><rect x="18" y="74" width="44" height="22" rx="4" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/><path d="M24 88c4 -12 8 -10 8 -4c0 6 4 6 7 0c3 -6 6 -2 6 2c0 3 5 2 10 -1" fill="none" stroke="#1E2A8E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="40" cy="118" r="3.5" fill="#C5CBD8"/></g>
+<circle cx="48" cy="84" r="15" fill="#1E2A8E"/>
+<text x="48" y="90" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="72" y="91" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Offer</text>
+<text x="118" y="118" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">You can see</text>
+<text x="118" y="143.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">an accepted order</text>
+<path d="M294 120H339" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M348 120l-11 -7v14Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="348" y="58" width="272" height="124" rx="14" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<g id="calendar" transform="translate(366 106) scale(0.58)"><rect x="5" y="14" width="100" height="98" rx="9" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/><path d="M6 45V23a8 8 0 0 1 8 -8H96a8 8 0 0 1 8 8V45Z" fill="#C4683A" /><path d="M30 6V22M80 6V22" fill="none" stroke="#141B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><text x="55" y="37" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">MAR</text><text x="55" y="92" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#141B5C" text-anchor="middle">5</text></g>
+<circle cx="376" cy="84" r="15" fill="#1E2A8E"/>
+<text x="376" y="90" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="400" y="91" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Confirm</text>
+<text x="446" y="118" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">You can see</text>
+<text x="446" y="143.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">a confirmed time</text>
+<path d="M484 184V209" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M484 218l-7 -11h14Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="348" y="218" width="272" height="124" rx="14" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<g id="printer" transform="translate(358 266) scale(0.46)"><rect x="52" y="4" width="66" height="40" rx="3" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/><path d="M62 16H108M62 25H100" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="16" y="34" width="138" height="50" rx="9" fill="#141B5C"/><rect x="34" y="42" width="58" height="12" rx="3" fill="#E8EAF6"/><circle cx="128" cy="48" r="5" fill="#3E9B6B"/><circle cx="142" cy="48" r="5" fill="#D4AF37"/><rect x="44" y="66" width="82" height="8" rx="3" fill="#111827"/><rect x="20" y="88" width="130" height="24" rx="5" fill="#C5CBD8" stroke="#141B5C" stroke-width="2"/><rect x="72" y="96" width="26" height="6" rx="3" fill="#141B5C"/><rect x="8" y="116" width="154" height="28" rx="5" fill="#C5CBD8" stroke="#141B5C" stroke-width="2"/><rect x="72" y="126" width="26" height="6" rx="3" fill="#141B5C"/></g>
+<circle cx="376" cy="244" r="15" fill="#1E2A8E"/>
+<text x="376" y="250" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="400" y="251" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Print</text>
+<text x="446" y="278" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">You can see</text>
+<text x="446" y="303.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">a counted stack</text>
+<path d="M346 280H301" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M292 280l11 -7v14Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="218" width="272" height="124" rx="14" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<g id="signing-bag" transform="translate(32 268) scale(0.5)"><path d="M52 30V18a8 8 0 0 1 8 -8H90a8 8 0 0 1 8 8V30" fill="none" stroke="#141B5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><rect x="34" y="20" width="46" height="50" rx="2" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/><rect x="8" y="30" width="134" height="82" rx="11" fill="#1E2A8E" stroke="#141B5C" stroke-width="2"/><path d="M8 52a10 10 0 0 0 10 10H132a10 10 0 0 0 10 -10" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="64" y="54" width="22" height="18" rx="4" fill="#D4AF37" stroke="#141B5C" stroke-width="2"/><path d="M24 98H56" fill="none" stroke="#E8EAF6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<circle cx="48" cy="244" r="15" fill="#1E2A8E"/>
+<text x="48" y="250" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="72" y="251" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Prepare</text>
+<text x="118" y="278" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">You can see</text>
+<text x="118" y="303.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">a tabbed stack and a</text><text x="118" y="323.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">packed bag</text>
+<path d="M156 344V369" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M156 378l-7 -11h14Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="378" width="272" height="124" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<rect x="46" y="426" width="46" height="62" rx="3" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/><rect x="53" y="435" width="32" height="4" rx="3.5" fill="#D9DDE6"/><rect x="53" y="444" width="30.4" height="4" rx="3.5" fill="#D9DDE6"/><rect x="53" y="453" width="18.6" height="4" rx="3.5" fill="#D9DDE6"/><path d="M52 476c6 -14 9 -10 10 -4c1 6 6 5 9 0c4 -6 7 0 14 -2" fill="none" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="48" cy="404" r="15" fill="#1E2A8E"/>
+<text x="48" y="410" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="72" y="411" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Sign</text>
+<text x="118" y="438" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">You can see</text>
+<text x="118" y="463.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">every marked line</text><text x="118" y="483.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">signed</text>
+<path d="M294 440H339" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M348 440l-11 -7v14Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="348" y="378" width="272" height="124" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<rect x="374" y="426" width="46" height="62" rx="3" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/><rect x="381" y="435" width="32" height="4" rx="3.5" fill="#D9DDE6"/><rect x="381" y="444" width="30.4" height="4" rx="3.5" fill="#D9DDE6"/><rect x="381" y="453" width="18.6" height="4" rx="3.5" fill="#D9DDE6"/><path d="M380 476c6 -14 9 -10 10 -4c1 6 6 5 9 0c4 -6 7 0 14 -2" fill="none" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="416" cy="480" r="13.2" fill="#3E9B6B"/><path d="M410 480.6l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="376" cy="404" r="15" fill="#1E2A8E"/>
+<text x="376" y="410" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="400" y="411" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Check</text>
+<text x="446" y="438" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">You can see</text>
+<text x="446" y="463.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">three passes done at</text><text x="446" y="483.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">the table</text>
+<path d="M484 504V529" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M484 538l-7 -11h14Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="348" y="538" width="272" height="124" rx="14" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<rect x="366" y="594" width="62" height="46" rx="4" fill="#EFE3CF" stroke="#B89B72" stroke-width="2.5"/><path d="M368 606H426" fill="none" stroke="#B89B72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="378" y="613" width="38" height="19" rx="2" fill="#FFFFFF" stroke="#141B5C" stroke-width="1.5"/>
+<circle cx="376" cy="564" r="15" fill="#1E2A8E"/>
+<text x="376" y="570" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+<text x="400" y="571" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Return</text>
+<text x="446" y="598" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">You can see</text>
+<text x="446" y="623.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">a tracking number</text>
+<path d="M346 600H301" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M292 600l11 -7v14Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="538" width="272" height="124" rx="14" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<g id="folder" transform="translate(34 592) scale(0.5)"><path d="M6 20a8 8 0 0 1 8 -8H50l12 14H126a8 8 0 0 1 8 8V96a8 8 0 0 1 -8 8H14a8 8 0 0 1 -8 -8Z" fill="#B8942A" stroke="#141B5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="24" y="18" width="84" height="60" rx="3" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/><path d="M34 30H92M34 40H80" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M6 46a8 8 0 0 1 8 -8H126a8 8 0 0 1 8 8V96a8 8 0 0 1 -8 8H14a8 8 0 0 1 -8 -8Z" fill="#D4AF37" stroke="#141B5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="40" y="60" width="60" height="22" rx="4" fill="#FFFFFF" stroke="#141B5C" stroke-width="1.5"/><path d="M50 71H90" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<circle cx="48" cy="564" r="15" fill="#1E2A8E"/>
+<text x="48" y="570" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
+<text x="72" y="571" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Close out</text>
+<text x="118" y="598" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">You can see</text>
+<text x="118" y="623.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">a finished record</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 620" role="img" aria-label="Twelve blank months above a table of credentials with blank dates">
+<title>Twelve blank months above a table of credentials with blank dates</title>
+<rect width="640" height="620" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Renewal year, ready to fill in</text></g>
+<rect x="20" y="56" width="144" height="92" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M21 84V64a7 7 0 0 1 7 -7H156a7 7 0 0 1 7 7V84Z" fill="#E8EAF6" />
+<text x="92" y="76" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Jan</text>
+<path d="M34 108H150M34 132H150" fill="none" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="172" y="56" width="144" height="92" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M173 84V64a7 7 0 0 1 7 -7H308a7 7 0 0 1 7 7V84Z" fill="#E8EAF6" />
+<text x="244" y="76" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Feb</text>
+<path d="M186 108H302M186 132H302" fill="none" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="324" y="56" width="144" height="92" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M325 84V64a7 7 0 0 1 7 -7H460a7 7 0 0 1 7 7V84Z" fill="#E8EAF6" />
+<text x="396" y="76" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Mar</text>
+<path d="M338 108H454M338 132H454" fill="none" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="476" y="56" width="144" height="92" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M477 84V64a7 7 0 0 1 7 -7H612a7 7 0 0 1 7 7V84Z" fill="#E8EAF6" />
+<text x="548" y="76" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Apr</text>
+<path d="M490 108H606M490 132H606" fill="none" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="160" width="144" height="92" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M21 188V168a7 7 0 0 1 7 -7H156a7 7 0 0 1 7 7V188Z" fill="#E8EAF6" />
+<text x="92" y="180" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">May</text>
+<path d="M34 212H150M34 236H150" fill="none" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="172" y="160" width="144" height="92" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M173 188V168a7 7 0 0 1 7 -7H308a7 7 0 0 1 7 7V188Z" fill="#E8EAF6" />
+<text x="244" y="180" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Jun</text>
+<path d="M186 212H302M186 236H302" fill="none" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="324" y="160" width="144" height="92" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M325 188V168a7 7 0 0 1 7 -7H460a7 7 0 0 1 7 7V188Z" fill="#E8EAF6" />
+<text x="396" y="180" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Jul</text>
+<path d="M338 212H454M338 236H454" fill="none" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="476" y="160" width="144" height="92" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M477 188V168a7 7 0 0 1 7 -7H612a7 7 0 0 1 7 7V188Z" fill="#E8EAF6" />
+<text x="548" y="180" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Aug</text>
+<path d="M490 212H606M490 236H606" fill="none" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="264" width="144" height="92" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M21 292V272a7 7 0 0 1 7 -7H156a7 7 0 0 1 7 7V292Z" fill="#E8EAF6" />
+<text x="92" y="284" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Sep</text>
+<path d="M34 316H150M34 340H150" fill="none" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="172" y="264" width="144" height="92" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M173 292V272a7 7 0 0 1 7 -7H308a7 7 0 0 1 7 7V292Z" fill="#E8EAF6" />
+<text x="244" y="284" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Oct</text>
+<path d="M186 316H302M186 340H302" fill="none" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="324" y="264" width="144" height="92" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M325 292V272a7 7 0 0 1 7 -7H460a7 7 0 0 1 7 7V292Z" fill="#E8EAF6" />
+<text x="396" y="284" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Nov</text>
+<path d="M338 316H454M338 340H454" fill="none" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="476" y="264" width="144" height="92" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M477 292V272a7 7 0 0 1 7 -7H612a7 7 0 0 1 7 7V292Z" fill="#E8EAF6" />
+<text x="548" y="284" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Dec</text>
+<path d="M490 316H606M490 340H606" fill="none" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g id="table"><rect x="20" y="374" width="600" height="226" rx="10" fill="#FFFFFF"/><path d="M20 416V384a10 10 0 0 1 10 -10H610a10 10 0 0 1 10 10V416Z" fill="#1E2A8E" /><text x="34" y="400.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Credential</text><text x="291.1" y="400.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Expires</text><text x="462.6" y="400.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Start renewal</text><text x="34" y="444.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Commission</text><text x="291.1" y="444.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start"></text><text x="462.6" y="444.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start"></text><rect x="21" y="462" width="598" height="46" rx="0" fill="#F5F7FC"/><path d="M21 462H619" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><text x="34" y="490.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Insurance policy</text><text x="291.1" y="490.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start"></text><text x="462.6" y="490.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start"></text><path d="M21 508H619" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><text x="34" y="536.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Screening report</text><text x="291.1" y="536.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start"></text><text x="462.6" y="536.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start"></text><rect x="21" y="554" width="598" height="46" rx="0" fill="#F5F7FC"/><path d="M21 554H619" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><text x="34" y="582.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Client training or exam</text><text x="291.1" y="582.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start"></text><text x="462.6" y="582.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start"></text><path d="M277.1 416V600" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M448.6 416V600" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="20" y="374" width="600" height="226" rx="10" fill="none" stroke="#C5CBD8" stroke-width="1.5"/></g>
+</svg>

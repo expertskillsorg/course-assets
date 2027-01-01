@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 548" role="img" aria-label="Card with the four moves">
+<title>Card with the four moves</title>
+<rect width="640" height="548" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The four moves, on one card</text></g>
+<rect x="70" y="56" width="500" height="472" rx="28" fill="#141B5C"/>
+<text x="320" y="92" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Name, Purpose, Point, Refer</text>
+<rect x="84" y="110" width="472" height="404" rx="16" fill="#F5F7FC"/>
+<rect x="96" y="122" width="448" height="87" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<circle cx="132" cy="165" r="22" fill="#1E2A8E"/>
+<text x="132" y="172" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="170" y="154" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Name</text>
+<text x="170" y="183.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;This is the Closing Disclosure.&quot;</text>
+<rect x="96" y="219" width="448" height="87" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<circle cx="132" cy="262" r="22" fill="#1E2A8E"/>
+<text x="132" y="269" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="170" y="251" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Purpose</text>
+<text x="170" y="280.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;It lists the loan terms and closing costs.&quot;</text>
+<rect x="96" y="316" width="448" height="87" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<circle cx="132" cy="359" r="22" fill="#1E2A8E"/>
+<text x="132" y="366" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="170" y="348" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Point</text>
+<text x="170" y="377.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;The interest rate is printed here.&quot;</text>
+<rect x="96" y="413" width="448" height="87" rx="12" fill="#FFFFFF" stroke="#D4AF37" stroke-width="3"/>
+<circle cx="132" cy="456" r="22" fill="#D4AF37"/>
+<text x="132" y="463" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<text x="170" y="445" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Refer</text>
+<text x="170" y="474.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;Your loan officer can answer questions about it.&quot;</text>
+</svg>

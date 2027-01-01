@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 462" role="img" aria-label="Matching initials, a short set, and extra initials">
+<title>Matching initials, a short set, and extra initials</title>
+<rect width="640" height="462" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Typed name to initials</text></g>
+<rect x="20" y="54" width="600" height="76" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="38" y="86" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Marcus J. Thornbury</text>
+<text x="38" y="110" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Three names typed, three initials</text>
+<g id="initials"><text x="526" y="97" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end"></text><rect x="538" y="75" width="62" height="34" rx="4" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/><text x="569" y="99" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#1E2A8E" text-anchor="middle">MJT</text><circle cx="599" cy="76" r="9.35" fill="#3E9B6B"/><path d="M594.75 76.425l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="20" y="142" width="600" height="76" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="38" y="174" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Elena R. Thornbury</text>
+<text x="38" y="198" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Three names typed, three initials</text>
+<g id="initials"><text x="526" y="185" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end"></text><rect x="538" y="163" width="62" height="34" rx="4" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/><text x="569" y="187" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#1E2A8E" text-anchor="middle">ERT</text><circle cx="599" cy="164" r="9.35" fill="#3E9B6B"/><path d="M594.75 164.425l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="20" y="230" width="600" height="76" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2"/>
+<text x="38" y="262" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Elena R. Thornbury</text>
+<text x="38" y="286" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Middle initial dropped</text>
+<g id="initials"><text x="526" y="273" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end"></text><rect x="538" y="251" width="62" height="34" rx="4" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/><text x="569" y="275" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#C0392B" text-anchor="middle">ET</text><circle cx="599" cy="252" r="9.35" fill="#C0392B"/><path d="M595.6 248.6l6.8 6.8M602.4 248.6l-6.8 6.8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="20" y="318" width="600" height="124" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2"/>
+<text x="38" y="348" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">No line printed here</text>
+<rect x="38" y="364" width="370" height="7" rx="3.5" fill="#D9DDE6"/><rect x="38" y="379" width="351.5" height="7" rx="3.5" fill="#D9DDE6"/><rect x="38" y="394" width="214.6" height="7" rx="3.5" fill="#D9DDE6"/>
+<text x="38" y="429" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Extra initials can be read as a change</text>
+<text x="500" y="384" font-family="Georgia, serif" font-size="20" font-style="italic" fill="#C0392B" text-anchor="start">ERT</text>
+<circle cx="586" cy="376" r="11" fill="#C0392B"/><path d="M582 372l8 8M590 372l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

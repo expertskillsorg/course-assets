@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 536" role="img" aria-label="Four panels showing how a clean page replaces a spoiled one">
+<title>Four panels showing how a clean page replaces a spoiled one</title>
+<rect width="640" height="536" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Clean page replacement in four steps</text></g>
+<rect x="20" y="56" width="290" height="222" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<circle cx="42" cy="78" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="42" y="83.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="171" y="84" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Written answer</text>
+<text x="165" y="262" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">File, page, and what to do</text>
+<rect x="90" y="106" width="150" height="118" rx="8" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<text x="165" y="130" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Instruction</text>
+<rect x="105" y="142" width="120" height="7" rx="3.5" fill="#D9DDE6"/><rect x="105" y="157" width="69.6" height="7" rx="3.5" fill="#D9DDE6"/>
+<text x="165" y="190" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#1E2A8E" text-anchor="middle">Page 3 of 3</text>
+<text x="165" y="212" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">SAMPLE-0004</text>
+<rect x="330" y="56" width="290" height="222" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<circle cx="352" cy="78" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="352" y="83.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<text x="481" y="84" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Print the same page</text>
+<text x="475" y="262" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Same version, size, and number</text>
+<g id="printer" transform="translate(407 102) scale(0.8)"><rect x="52" y="4" width="66" height="40" rx="3" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/><path d="M62 16H108M62 25H100" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="16" y="34" width="138" height="50" rx="9" fill="#141B5C"/><rect x="34" y="42" width="58" height="12" rx="3" fill="#E8EAF6"/><circle cx="128" cy="48" r="5" fill="#3E9B6B"/><circle cx="142" cy="48" r="5" fill="#D4AF37"/><rect x="44" y="66" width="82" height="8" rx="3" fill="#111827"/><rect x="20" y="88" width="130" height="24" rx="5" fill="#C5CBD8" stroke="#141B5C" stroke-width="2"/><rect x="72" y="96" width="26" height="6" rx="3" fill="#141B5C"/><rect x="8" y="116" width="154" height="28" rx="5" fill="#C5CBD8" stroke="#141B5C" stroke-width="2"/><rect x="72" y="126" width="26" height="6" rx="3" fill="#141B5C"/></g>
+<rect x="20" y="294" width="290" height="222" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<circle cx="42" cy="316" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="42" y="321.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="171" y="322" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Everyone marks it</text>
+<text x="165" y="500" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Each person who marked the old one</text>
+<rect x="47" y="340" width="236" height="126" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M65 378H265" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><text x="71" y="371" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#1E2A8E" text-anchor="start">Sam Q. Sample</text><text x="65" y="396" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Sam Q. Sample</text>
+<path d="M65 438H265" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><text x="71" y="431" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#1E2A8E" text-anchor="start">Ana B. Example</text><text x="65" y="456" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Ana B. Example</text>
+<rect x="330" y="294" width="290" height="222" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<circle cx="352" cy="316" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="352" y="321.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<text x="481" y="322" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Put it in its place</text>
+<text x="475" y="500" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Spoiled page goes where told</text>
+<rect x="357" y="350" width="62" height="84" rx="3" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/><rect x="366" y="364" width="44" height="5" rx="3.5" fill="#D9DDE6"/><rect x="366" y="376" width="41.8" height="5" rx="3.5" fill="#D9DDE6"/><rect x="366" y="388" width="25.5" height="5" rx="3.5" fill="#D9DDE6"/><text x="388" y="424" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">1</text>
+<rect x="425" y="350" width="62" height="84" rx="3" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/><rect x="434" y="364" width="44" height="5" rx="3.5" fill="#D9DDE6"/><rect x="434" y="376" width="41.8" height="5" rx="3.5" fill="#D9DDE6"/><rect x="434" y="388" width="25.5" height="5" rx="3.5" fill="#D9DDE6"/><text x="456" y="424" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">2</text>
+<rect x="493" y="350" width="62" height="84" rx="3" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/><rect x="502" y="364" width="44" height="5" rx="3.5" fill="#D9DDE6"/><rect x="502" y="376" width="41.8" height="5" rx="3.5" fill="#D9DDE6"/><rect x="502" y="388" width="25.5" height="5" rx="3.5" fill="#D9DDE6"/><text x="524" y="424" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">3</text>
+<circle cx="587" cy="392" r="26" fill="#FAEAE8" stroke="#C0392B" stroke-width="2"/>
+<text x="587" y="397" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#C0392B" text-anchor="middle">old 3</text>
+</svg>

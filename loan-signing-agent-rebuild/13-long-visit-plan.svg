@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 648" role="img" aria-label="A sample plan for the long visit">
+<title>A sample plan for the long visit</title>
+<rect width="640" height="648" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">A sample plan for the long visit</text></g>
+<rect x="20" y="56" width="78" height="42" rx="8" fill="#1E2A8E"/>
+<text x="59" y="83" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">12:50</text>
+<rect x="106" y="56" width="514" height="42" rx="8" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="122" y="83" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Arrive, settle, set the table</text>
+<text x="606" y="83" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="end">10 min</text>
+<rect x="20" y="106" width="78" height="42" rx="8" fill="#1E2A8E"/>
+<text x="59" y="133" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1:00</text>
+<rect x="106" y="106" width="514" height="42" rx="8" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="122" y="133" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">ID, journal details, opening</text>
+<text x="606" y="133" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="end">15 min</text>
+<rect x="20" y="156" width="78" height="42" rx="8" fill="#1E2A8E"/>
+<text x="59" y="183" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1:15</text>
+<rect x="106" y="156" width="514" height="42" rx="8" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="122" y="183" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Clip 1: cost forms, application</text>
+<text x="606" y="183" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="end">20 min</text>
+<rect x="20" y="206" width="78" height="42" rx="8" fill="#1E2A8E"/>
+<text x="59" y="233" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1:35</text>
+<rect x="106" y="206" width="514" height="42" rx="8" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="122" y="233" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Clip 2: first Note, first Deed of Trust</text>
+<text x="606" y="233" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="end">25 min</text>
+<rect x="20" y="256" width="78" height="42" rx="8" fill="#1E2A8E"/>
+<text x="59" y="283" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2:00</text>
+<rect x="106" y="256" width="514" height="42" rx="8" fill="#FBF6E3" stroke="#D4AF37" stroke-width="1.5"/>
+<text x="122" y="283" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Break: stand, stretch, water</text>
+<text x="606" y="283" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="end">10 min</text>
+<rect x="20" y="306" width="78" height="42" rx="8" fill="#1E2A8E"/>
+<text x="59" y="333" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2:10</text>
+<rect x="106" y="306" width="514" height="42" rx="8" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="122" y="333" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Clip 3: second Note, second Deed of Trust</text>
+<text x="606" y="333" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="end">20 min</text>
+<rect x="20" y="356" width="78" height="42" rx="8" fill="#1E2A8E"/>
+<text x="59" y="383" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2:30</text>
+<rect x="106" y="356" width="514" height="42" rx="8" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="122" y="383" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Clip 4: Loan Agreement</text>
+<text x="606" y="383" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="end">15 min</text>
+<rect x="20" y="406" width="78" height="42" rx="8" fill="#1E2A8E"/>
+<text x="59" y="433" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2:45</text>
+<rect x="106" y="406" width="514" height="42" rx="8" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="122" y="433" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Clip 5: certifications, notice, forms</text>
+<text x="606" y="433" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="end">25 min</text>
+<rect x="20" y="456" width="78" height="42" rx="8" fill="#1E2A8E"/>
+<text x="59" y="483" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3:10</text>
+<rect x="106" y="456" width="514" height="42" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5"/>
+<text x="122" y="483" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Three-Pass Check, everyone seated</text>
+<text x="606" y="483" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="end">15 min</text>
+<rect x="20" y="506" width="78" height="42" rx="8" fill="#1E2A8E"/>
+<text x="59" y="533" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3:25</text>
+<rect x="106" y="506" width="514" height="42" rx="8" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="122" y="533" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Copies, pack up, goodbye</text>
+<text x="606" y="533" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="end">10 min</text>
+<rect x="20" y="556" width="78" height="42" rx="8" fill="#141B5C"/>
+<text x="59" y="583" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3:35</text>
+<text x="122" y="583" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Out the door, 165 minutes after the knock</text>
+<g id="note"><text x="20" y="623" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Sample times only. A longer pause moves every line below it.</text></g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 676" role="img" aria-label="Signs of pressure, confusion, and plain nervousness in three groups">
+<title>Signs of pressure, confusion, and plain nervousness in three groups</title>
+<rect width="640" height="676" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Three things that can look alike</text></g>
+<g id="pan"><rect x="20" y="56" width="600" height="192" rx="14" fill="#FBEFE8" stroke="#C4683A" stroke-width="2"/></g>
+<text x="38" y="86" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Pressure</text>
+<circle cx="43" cy="111" r="4" fill="#C4683A"/>
+<g id="p"><text x="56" y="114" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Someone else answers for the</text><text x="56" y="135" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">signer</text></g>
+<circle cx="333" cy="111" r="4" fill="#C4683A"/>
+<g id="p"><text x="346" y="114" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A glance at another person before</text><text x="346" y="135" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">each signature</text></g>
+<circle cx="43" cy="159" r="4" fill="#C4683A"/>
+<g id="p"><text x="56" y="162" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A raised voice, or a hand on the</text><text x="56" y="183" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">page</text></g>
+<circle cx="333" cy="159" r="4" fill="#C4683A"/>
+<g id="p"><text x="346" y="162" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A promise or threat about the home</text></g>
+<text x="38" y="232" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">What you do: Pause, then check in private</text>
+<g id="pan"><rect x="20" y="260" width="600" height="192" rx="14" fill="#FAEAE8" stroke="#C0392B" stroke-width="2"/></g>
+<text x="38" y="290" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Confusion</text>
+<circle cx="43" cy="315" r="4" fill="#C0392B"/>
+<g id="p"><text x="56" y="318" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Cannot say why you came</text></g>
+<circle cx="333" cy="315" r="4" fill="#C0392B"/>
+<g id="p"><text x="346" y="318" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Does not know the day or the place</text></g>
+<circle cx="43" cy="363" r="4" fill="#C0392B"/>
+<g id="p"><text x="56" y="366" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Forgets a page just signed</text></g>
+<circle cx="333" cy="363" r="4" fill="#C0392B"/>
+<g id="p"><text x="346" y="366" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Keeps drifting asleep</text></g>
+<text x="38" y="436" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">What you do: Pause and check. Not aware: stop</text>
+<g id="pan"><rect x="20" y="464" width="600" height="192" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/></g>
+<text x="38" y="494" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Plain nerves</text>
+<circle cx="43" cy="519" r="4" fill="#3E9B6B"/>
+<g id="p"><text x="56" y="522" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Shaky hand or quick laugh</text></g>
+<circle cx="333" cy="519" r="4" fill="#3E9B6B"/>
+<g id="p"><text x="346" y="522" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Reads a line twice</text></g>
+<circle cx="43" cy="567" r="4" fill="#3E9B6B"/>
+<g id="p"><text x="56" y="570" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Asks many questions</text></g>
+<circle cx="333" cy="567" r="4" fill="#3E9B6B"/>
+<g id="p"><text x="346" y="570" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Answers for himself or herself</text></g>
+<text x="38" y="640" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">What you do: Slow down and carry on</text>
+</svg>

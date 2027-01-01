@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 516" role="img" aria-label="Four-question case method">
+<title>Four-question case method</title>
+<rect width="640" height="516" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The case file method</text></g>
+<rect x="20" y="56" width="600" height="92" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<circle cx="48" cy="102" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="48" y="107.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="76" y="86" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">What is the fact?</text>
+<text x="76" y="110" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Only what a camera could record.</text>
+<text x="76" y="134" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#C4683A" text-anchor="start">Example: No ID was shown.</text>
+<path d="M320 150V164" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 170l-8 -9h16Z" fill="#1E2A8E" />
+<rect x="20" y="172" width="600" height="92" rx="12" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2"/>
+<circle cx="48" cy="218" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="48" y="223.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<text x="76" y="202" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Which rule applies?</text>
+<text x="76" y="226" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Name the routine or rule.</text>
+<text x="76" y="250" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#C4683A" text-anchor="start">Example: The identity check, before any page.</text>
+<path d="M320 266V280" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 286l-8 -9h16Z" fill="#1E2A8E" />
+<rect x="20" y="288" width="600" height="92" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<circle cx="48" cy="334" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="48" y="339.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="76" y="318" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Who decides?</text>
+<text x="76" y="342" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Signer, lender, office, or you.</text>
+<text x="76" y="366" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#C4683A" text-anchor="start">Example: You decide on the notarization.</text>
+<path d="M320 382V396" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 402l-8 -9h16Z" fill="#1E2A8E" />
+<rect x="20" y="404" width="600" height="92" rx="12" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2"/>
+<circle cx="48" cy="450" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="48" y="455.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<text x="76" y="434" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">What do you write down?</text>
+<text x="76" y="458" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Time, person, instruction, result.</text>
+<text x="76" y="482" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#C4683A" text-anchor="start">Example: 6:04 pm, no ID shown, hiring party called.</text>
+</svg>

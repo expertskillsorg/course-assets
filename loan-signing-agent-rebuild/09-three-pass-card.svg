@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" role="img" aria-label="Three-Pass Check card">
+<title>Three-Pass Check card</title>
+<rect width="640" height="560" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The Three-Pass Check</text></g>
+<rect x="20" y="54" width="600" height="122" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<rect x="20" y="54" width="118" height="122" rx="14" fill="#D4AF37"/>
+<text x="79" y="122" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Pass 1</text>
+<text x="158" y="88" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Pages and signatures</text>
+<rect x="160" y="104" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/><text x="190" y="118" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Every page, in number order</text>
+<rect x="160" y="134" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/><text x="190" y="148" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Every signature line, right name, right person</text>
+<rect x="20" y="190" width="600" height="152" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<rect x="20" y="190" width="118" height="152" rx="14" fill="#3E9B6B"/>
+<text x="79" y="273" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Pass 2</text>
+<text x="158" y="224" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Initials and dates</text>
+<rect x="160" y="240" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/><text x="190" y="254" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Every printed initial line</text>
+<rect x="160" y="270" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/><text x="190" y="284" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Every date line, the real signing day</text>
+<rect x="160" y="300" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/><text x="190" y="314" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Every name version signed, no stray marks</text>
+<rect x="20" y="356" width="600" height="152" rx="14" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.5"/>
+<rect x="20" y="356" width="118" height="152" rx="14" fill="#C4683A"/>
+<text x="79" y="439" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Pass 3</text>
+<text x="158" y="390" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Certificates and copies</text>
+<rect x="160" y="406" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/><text x="190" y="420" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Venue, date, names, and act wording</text>
+<rect x="160" y="436" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/><text x="190" y="450" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Your signature, seal, and commission date</text>
+<rect x="160" y="466" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#141B5C" stroke-width="2"/><text x="190" y="480" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Cancel notices and copies with the signers</text>
+<text x="320" y="536" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">From the first page to the last, each time. Signers still seated.</text>
+</svg>

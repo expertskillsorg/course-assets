@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 610" role="img" aria-label="Six case cards with closed flaps">
+<title>Six case cards with closed flaps</title>
+<rect width="640" height="610" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Six files on the table</text></g>
+<rect x="20" y="56" width="294" height="170" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="42" cy="80" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="42" y="85.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="64" y="86" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">&quot;The bank knows me&quot;</text>
+<text x="38" y="118" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A man will not show an ID.</text>
+<path d="M21 158H313V214a11 11 0 0 1 -11 11H32a11 11 0 0 1 -11 -11Z" fill="#FBF6E3" />
+<path d="M20 158H314" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<g transform="translate(38 168) scale(0.42)"><g id="lock" transform="translate(0 0) scale(1)"><path d="M24 50V34a21 21 0 0 1 42 0V50" fill="none" stroke="#141B5C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><rect x="10" y="48" width="70" height="54" rx="9" fill="#D4AF37" stroke="#141B5C" stroke-width="2.5"/><circle cx="45" cy="70" r="7" fill="#141B5C"/><path d="M45 72V86" fill="none" stroke="#141B5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<text x="86" y="198" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Write your rule first</text>
+<rect x="326" y="56" width="294" height="170" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="348" cy="80" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="348" y="85.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<text x="370" y="86" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Higher costs</text>
+<text x="344" y="118" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A borrower sees the costs and</text><text x="344" y="139" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">freezes.</text>
+<path d="M327 158H619V214a11 11 0 0 1 -11 11H338a11 11 0 0 1 -11 -11Z" fill="#FBF6E3" />
+<path d="M326 158H620" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<g transform="translate(344 168) scale(0.42)"><g id="lock" transform="translate(0 0) scale(1)"><path d="M24 50V34a21 21 0 0 1 42 0V50" fill="none" stroke="#141B5C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><rect x="10" y="48" width="70" height="54" rx="9" fill="#D4AF37" stroke="#141B5C" stroke-width="2.5"/><circle cx="45" cy="70" r="7" fill="#141B5C"/><path d="M45 72V86" fill="none" stroke="#141B5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<text x="392" y="198" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Write your rule first</text>
+<rect x="20" y="238" width="294" height="170" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="42" cy="262" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="42" y="267.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="64" y="268" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Hospital room</text>
+<text x="38" y="300" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A son brings a power of attorney</text><text x="38" y="321" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">nobody approved.</text>
+<path d="M21 340H313V396a11 11 0 0 1 -11 11H32a11 11 0 0 1 -11 -11Z" fill="#FBF6E3" />
+<path d="M20 340H314" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<g transform="translate(38 350) scale(0.42)"><g id="lock" transform="translate(0 0) scale(1)"><path d="M24 50V34a21 21 0 0 1 42 0V50" fill="none" stroke="#141B5C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><rect x="10" y="48" width="70" height="54" rx="9" fill="#D4AF37" stroke="#141B5C" stroke-width="2.5"/><circle cx="45" cy="70" r="7" fill="#141B5C"/><path d="M45 72V86" fill="none" stroke="#141B5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<text x="86" y="380" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Write your rule first</text>
+<rect x="326" y="238" width="294" height="170" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="348" cy="262" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="348" y="267.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<text x="370" y="268" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Yesterday's date</text>
+<text x="344" y="300" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A caller wants it on your certificate.</text>
+<path d="M327 340H619V396a11 11 0 0 1 -11 11H338a11 11 0 0 1 -11 -11Z" fill="#FBF6E3" />
+<path d="M326 340H620" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<g transform="translate(344 350) scale(0.42)"><g id="lock" transform="translate(0 0) scale(1)"><path d="M24 50V34a21 21 0 0 1 42 0V50" fill="none" stroke="#141B5C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><rect x="10" y="48" width="70" height="54" rx="9" fill="#D4AF37" stroke="#141B5C" stroke-width="2.5"/><circle cx="45" cy="70" r="7" fill="#141B5C"/><path d="M45 72V86" fill="none" stroke="#141B5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<text x="392" y="380" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Write your rule first</text>
+<rect x="20" y="420" width="294" height="170" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="42" cy="444" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="42" y="449.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">5</text>
+<text x="64" y="450" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Text only</text>
+<text x="38" y="482" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A seller of vacant land will only text.</text>
+<path d="M21 522H313V578a11 11 0 0 1 -11 11H32a11 11 0 0 1 -11 -11Z" fill="#FBF6E3" />
+<path d="M20 522H314" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<g transform="translate(38 532) scale(0.42)"><g id="lock" transform="translate(0 0) scale(1)"><path d="M24 50V34a21 21 0 0 1 42 0V50" fill="none" stroke="#141B5C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><rect x="10" y="48" width="70" height="54" rx="9" fill="#D4AF37" stroke="#141B5C" stroke-width="2.5"/><circle cx="45" cy="70" r="7" fill="#141B5C"/><path d="M45 72V86" fill="none" stroke="#141B5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<text x="86" y="562" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Write your rule first</text>
+<rect x="326" y="420" width="294" height="170" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="348" cy="444" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="348" y="449.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">6</text>
+<text x="370" y="450" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Empty porch</text>
+<text x="344" y="482" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A delivered package is missing.</text>
+<path d="M327 522H619V578a11 11 0 0 1 -11 11H338a11 11 0 0 1 -11 -11Z" fill="#FBF6E3" />
+<path d="M326 522H620" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<g transform="translate(344 532) scale(0.42)"><g id="lock" transform="translate(0 0) scale(1)"><path d="M24 50V34a21 21 0 0 1 42 0V50" fill="none" stroke="#141B5C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><rect x="10" y="48" width="70" height="54" rx="9" fill="#D4AF37" stroke="#141B5C" stroke-width="2.5"/><circle cx="45" cy="70" r="7" fill="#141B5C"/><path d="M45 72V86" fill="none" stroke="#141B5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<text x="392" y="562" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Write your rule first</text>
+</svg>

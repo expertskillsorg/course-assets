@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 592" role="img" aria-label="Signature blocks for an individual, a trustee, a company officer, and an executor">
+<title>Signature blocks for an individual, a trustee, a company officer, and an executor</title>
+<rect width="640" height="592" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Four owners, four signature blocks</text></g>
+<g id="pan"><rect x="20" y="56" width="600" height="92" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/></g>
+<circle cx="44" cy="90" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="44" y="95.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="66" y="96" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Individual</text>
+<text x="66" y="118" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Signs for herself</text>
+
+<g id="signature-line"><rect x="210" y="64" width="400" height="72" rx="6" fill="#FBF6E3"/><path d="M219 81h13v-5l13 12l-13 12v-5h-13Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M252 104H602" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><text x="252" y="122" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Ida Marchetti</text></g>
+<g id="pan"><rect x="20" y="160" width="600" height="110" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/></g>
+<circle cx="44" cy="203" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="44" y="208.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<text x="66" y="209" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Trustee</text>
+<text x="66" y="231" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Signs for a trust</text>
+
+<g id="signature-line"><rect x="210" y="168" width="400" height="90" rx="6" fill="#FBF6E3"/><path d="M219 185h13v-5l13 12l-13 12v-5h-13Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M252 208H602" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><text x="252" y="226" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Ida Marchetti, as Trustee of the Ida Marchetti Trust</text><text x="252" y="244" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">under trust instrument dated May 4, 2019</text></g>
+<g id="pan"><rect x="20" y="282" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/></g>
+<circle cx="44" cy="329" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="44" y="334.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="66" y="335" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Company officer</text>
+<text x="66" y="357" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Signs for a company</text>
+<text x="220" y="308" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Sample Holdings LLC, by:</text>
+<g id="signature-line"><rect x="210" y="316" width="400" height="72" rx="6" fill="#FBF6E3"/><path d="M219 333h13v-5l13 12l-13 12v-5h-13Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M252 356H602" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><text x="252" y="374" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Ana B. Example, Manager</text></g>
+<g id="pan"><rect x="20" y="412" width="600" height="110" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/></g>
+<circle cx="44" cy="455" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="44" y="460.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<text x="66" y="461" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Executor</text>
+<text x="66" y="483" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Signs for an estate</text>
+
+<g id="signature-line"><rect x="210" y="420" width="400" height="90" rx="6" fill="#FBF6E3"/><path d="M219 437h13v-5l13 12l-13 12v-5h-13Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M252 460H602" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><text x="252" y="478" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Theresa M. Vaughn, as Executor of the Estate of</text><text x="252" y="496" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Leonard P. Vaughn</text></g>
+<g id="badge-follow-your-order"><rect x="20" y="536" width="281.6" height="36" rx="18" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="2"/><g transform="translate(44 554)"><rect x="-8" y="-9" width="16" height="20" rx="3" fill="none" stroke="#D4AF37" stroke-width="2.2"/><rect x="-4" y="-12" width="8" height="5" rx="2" fill="#D4AF37"/><path d="M-4 2l3 3l5 -6" fill="none" stroke="#D4AF37" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g><text x="64" y="559.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Follow your order instructions</text></g>
+</svg>

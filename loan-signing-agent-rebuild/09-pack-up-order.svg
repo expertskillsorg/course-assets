@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" role="img" aria-label="Eight pack-up steps from seal to door">
+<title>Eight pack-up steps from seal to door</title>
+<rect width="640" height="390" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Pack up in the same order</text></g>
+<rect x="20" y="56" width="141" height="150" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<circle cx="38" cy="74" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="38" y="79.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<g id="seal-stamp" transform="translate(56 82) scale(0.66)"><circle cx="55" cy="22" r="16" fill="#1E2A8E"/><path d="M46 32H64L70 62H40Z" fill="#1E2A8E" /><rect x="18" y="60" width="74" height="20" rx="5" fill="#141B5C"/><rect x="24" y="80" width="62" height="8" rx="2" fill="#D4AF37"/><path d="M14 102H96" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="90.5" y="188" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Seal</text>
+<rect x="173" y="56" width="141" height="150" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<circle cx="191" cy="74" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="191" y="79.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<rect x="217" y="90" width="56" height="68" rx="5" fill="#141B5C"/><rect x="227" y="102" width="36" height="18" rx="2" fill="#FFFFFF"/><path d="M223 90v68" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="243.5" y="188" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Journal</text>
+<rect x="326" y="56" width="141" height="150" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<circle cx="344" cy="74" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="344" y="79.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<rect x="358" y="96" width="80" height="58" rx="5" fill="#EFE3CF" stroke="#B89B72" stroke-width="2.5"/><path d="M358 110h80" fill="none" stroke="#B89B72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="396.5" y="188" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Signed package</text>
+<rect x="479" y="56" width="141" height="150" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<circle cx="497" cy="74" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="497" y="79.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<rect x="527" y="90" width="48" height="66" rx="3" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/><rect x="535" y="102" width="32" height="4" rx="3.5" fill="#D9DDE6"/><rect x="535" y="113" width="30.4" height="4" rx="3.5" fill="#D9DDE6"/><rect x="535" y="124" width="31.4" height="4" rx="3.5" fill="#D9DDE6"/><rect x="535" y="135" width="18.6" height="4" rx="3.5" fill="#D9DDE6"/>
+<text x="549.5" y="188" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Summary sheet</text>
+<rect x="20" y="220" width="141" height="150" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<circle cx="38" cy="238" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="38" y="243.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">5</text>
+<path d="M62 278H112" fill="none" stroke="#1E2A8E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M114 278h8" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M62 292H112" fill="none" stroke="#1E2A8E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M114 292h8" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M62 306H112" fill="none" stroke="#1E2A8E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M114 306h8" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="90.5" y="352" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Pens, counted</text>
+<rect x="173" y="220" width="141" height="150" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<circle cx="191" cy="238" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="191" y="243.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">6</text>
+<g id="phone-signing" transform="translate(221 244) scale(0.6)"><rect x="6" y="4" width="68" height="122" rx="11" fill="#141B5C"/><rect x="12" y="16" width="56" height="94" rx="3" fill="#FFFFFF"/><rect x="18" y="24" width="44" height="5" rx="3.5" fill="#D9DDE6"/><rect x="18" y="35" width="41.8" height="5" rx="3.5" fill="#D9DDE6"/><rect x="18" y="46" width="43.1" height="5" rx="3.5" fill="#D9DDE6"/><rect x="18" y="57" width="25.5" height="5" rx="3.5" fill="#D9DDE6"/><rect x="18" y="74" width="44" height="22" rx="4" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/><path d="M24 88c4 -12 8 -10 8 -4c0 6 4 6 7 0c3 -6 6 -2 6 2c0 3 5 2 10 -1" fill="none" stroke="#1E2A8E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="40" cy="118" r="3.5" fill="#C5CBD8"/></g>
+<text x="243.5" y="352" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Phone</text>
+<rect x="326" y="220" width="141" height="150" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<circle cx="344" cy="238" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="344" y="243.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">7</text>
+<rect x="350" y="260" width="96" height="54" rx="10" fill="#F3E9DC" stroke="#C9AE8C" stroke-width="3"/><circle cx="398" cy="287" r="12.100000000000001" fill="#3E9B6B"/><path d="M392.5 287.55l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="396.5" y="352" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Look at the table</text>
+<rect x="479" y="220" width="141" height="150" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<circle cx="497" cy="238" r="13" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="497" y="243.5" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">8</text>
+<rect x="529" y="250" width="44" height="74" rx="3" fill="#C4683A" stroke="#141B5C" stroke-width="2"/><circle cx="564" cy="290" r="3.5" fill="#D4AF37"/>
+<text x="549.5" y="352" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Door</text>
+</svg>

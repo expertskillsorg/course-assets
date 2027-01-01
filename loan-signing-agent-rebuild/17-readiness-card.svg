@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 516" role="img" aria-label="Readiness card with seven ticks">
+<title>Readiness card with seven ticks</title>
+<rect width="640" height="516" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Ready for the first order?</text></g>
+<rect x="20" y="56" width="600" height="52" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2"/>
+<text x="40" y="88" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Practice</text>
+<rect x="160" y="73" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/><text x="190" y="88" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Two clean refinance runs</text>
+<rect x="20" y="118" width="600" height="82" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2"/>
+<text x="40" y="165" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Rules</text>
+<rect x="160" y="135" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/><text x="190" y="150" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">State Check done and dated</text>
+<rect x="160" y="165" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/><text x="190" y="180" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Commission, seal, and journal in order</text>
+<rect x="20" y="210" width="600" height="112" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2"/>
+<text x="40" y="272" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Tools</text>
+<rect x="160" y="227" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/><text x="190" y="242" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Printer tested, letter and legal</text>
+<rect x="160" y="257" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/><text x="190" y="272" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Scanner tested, file opened</text>
+<rect x="160" y="287" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/><text x="190" y="302" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Both bags packed, late message saved</text>
+<rect x="20" y="332" width="600" height="52" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2"/>
+<text x="40" y="364" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Papers</text>
+<rect x="160" y="349" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/><text x="190" y="364" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Everything the hiring party asked for</text>
+<rect x="20" y="398" width="600" height="98" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="40" y="426" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">A good first order</text>
+<text x="40" y="452" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A package you have run twice. Close to home. In daylight.</text>
+<text x="40" y="476" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Documents promised the day before.</text>
+</svg>

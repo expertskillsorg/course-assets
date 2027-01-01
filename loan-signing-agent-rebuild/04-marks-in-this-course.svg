@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 632" role="img" aria-label="Key to the sign, initial, date, and certificate marks">
+<title>Key to the sign, initial, date, and certificate marks</title>
+<rect width="640" height="632" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The marks on every sample page</text></g>
+<g id="row"><rect x="20" y="56" width="600" height="86" rx="10" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/></g>
+<g id="signature-line"><rect x="30" y="64" width="250" height="72" rx="6" fill="#FBF6E3"/><path d="M39 81h13v-5l13 12l-13 12v-5h-13Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><path d="M72 104H272" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /><text x="72" y="122" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Sam Q. Sample</text></g>
+<text x="304" y="80" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Sign</text>
+<text x="304" y="107.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A gold arrow on a pale gold line. The</text><text x="304" y="128.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">person named below it signs.</text>
+<g id="row"><rect x="20" y="150" width="600" height="86" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/></g>
+<g id="initials"><text x="114" y="198" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">Initials</text><rect x="126" y="176" width="62" height="34" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/><rect x="200" y="176" width="62" height="34" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/></g>
+<text x="304" y="174" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Initial</text>
+<text x="304" y="201.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A navy box, usually at the foot of a page.</text><text x="304" y="222.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">One box for each person.</text>
+<g id="row"><rect x="20" y="244" width="600" height="86" rx="10" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/></g>
+<g id="date-box"><text x="80" y="269" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Date</text><rect x="80" y="278" width="150" height="36" rx="5" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/></g>
+<text x="304" y="268" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Date</text>
+<text x="304" y="295.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A green box. The signer writes the date</text><text x="304" y="316.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">by hand.</text>
+<g id="row"><rect x="20" y="338" width="600" height="86" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/></g>
+<g id="seal-spot"><circle cx="155" cy="381" r="33" fill="#FFFFFF" stroke="#141B5C" stroke-width="2" stroke-dasharray="4 3"/><text x="155" y="386" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#374151" text-anchor="middle">Seal</text></g>
+<text x="304" y="362" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Seal</text>
+<text x="304" y="389.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A dashed circle. Your seal goes here</text><text x="304" y="410.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">after the act.</text>
+<g id="row"><rect x="20" y="432" width="600" height="86" rx="10" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/></g>
+<rect x="124" y="463" width="62.1" height="24" rx="5" fill="#C4683A" stroke="#C4683A" stroke-width="1.5"/><text x="155.1" y="480" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Notary</text>
+<text x="304" y="456" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Certificate</text>
+<text x="304" y="483.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A terracotta tag. This page has notary</text><text x="304" y="504.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">work on it.</text>
+<g id="row"><rect x="20" y="526" width="600" height="86" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/></g>
+<g id="no-certificate"><rect x="94" y="557" width="105.4" height="24" rx="5" fill="#EEF0F4" stroke="#C5CBD8" stroke-width="1.5"/><text x="146.7" y="574" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#374151" text-anchor="middle">No certificate</text></g>
+<text x="304" y="560.5" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">None</text>
+<text x="304" y="587.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A gray tag. This page is signed only.</text>
+</svg>

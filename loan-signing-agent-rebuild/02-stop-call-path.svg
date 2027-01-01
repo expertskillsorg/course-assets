@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 482" role="img" aria-label="Path from a stop sign through Call, Follow, Record">
+<title>Path from a stop sign through Call, Follow, Record</title>
+<rect width="640" height="482" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Stop, Call, Follow, Record</text></g>
+<path d="M84 108V420" fill="none" stroke="#C5CBD8" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65.7752 60H102.2248L128 85.7752V122.2248L102.2248 148H65.7752L40 122.2248V85.7752Z" fill="#C0392B" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="84" y="110" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">STOP</text>
+<rect x="150" y="58" width="470" height="92" rx="14" fill="#FFFFFF" stroke="#C0392B" stroke-width="2.5"/>
+<text x="170" y="90" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Stop</text>
+<text x="170" y="117.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Hands off the page. Nothing is signed, marked, or changed.</text>
+<circle cx="84" cy="208" r="32" fill="#D4AF37" stroke="#FFFFFF" stroke-width="4"/>
+<text x="84" y="216" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<rect x="150" y="162" width="470" height="92" rx="14" fill="#FFFFFF" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="170" y="194" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Call</text>
+<text x="170" y="221.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">The party that hired you, on the number in the order.</text>
+<circle cx="84" cy="312" r="32" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="4"/>
+<text x="84" y="320" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<rect x="150" y="266" width="470" height="92" rx="14" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="170" y="298" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Follow</text>
+<text x="170" y="325.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Their written instructions, inside your state's notary law.</text>
+<circle cx="84" cy="416" r="32" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="4"/>
+<text x="84" y="424" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<rect x="150" y="370" width="470" height="92" rx="14" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="170" y="402" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Record</text>
+<text x="170" y="429.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Time, person, and instruction in your assignment log.</text>
+</svg>

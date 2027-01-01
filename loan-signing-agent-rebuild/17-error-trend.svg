@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 442" role="img" aria-label="Line chart of sample practice scores">
+<title>Line chart of sample practice scores</title>
+<rect width="640" height="442" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Misses in each session (sample scores)</text></g>
+<path d="M70 340H600" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="56" y="346" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">0</text>
+<path d="M70 277.5H600" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="56" y="283.5" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">2</text>
+<path d="M70 215H600" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="56" y="221" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">4</text>
+<path d="M70 152.5H600" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="56" y="158.5" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">6</text>
+<path d="M70 90H600" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="56" y="96" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">8</text>
+<path d="M116 121.25L206 215L296 183.75L386 246.25L476 215L566 308.75" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="116" cy="121.3" r="8" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/>
+<text x="116" y="105.3" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">7</text>
+<text x="116" y="366" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">1</text>
+<text x="116" y="387" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">Refinance</text>
+<circle cx="206" cy="215" r="8" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/>
+<text x="206" y="199" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<text x="206" y="366" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">2</text>
+<text x="206" y="387" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">Seller</text>
+<circle cx="296" cy="183.8" r="8" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/>
+<text x="296" y="167.8" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">5</text>
+<text x="296" y="366" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">3</text>
+<text x="296" y="387" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">Purchase</text>
+<circle cx="386" cy="246.3" r="8" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/>
+<text x="386" y="230.3" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="386" y="366" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">4</text>
+<text x="386" y="387" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">Equity line</text>
+<circle cx="476" cy="215" r="8" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/>
+<text x="476" y="199" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<text x="476" y="366" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">5</text>
+<text x="476" y="387" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">Reverse</text>
+<circle cx="566" cy="308.8" r="8" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="566" y="292.8" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="566" y="366" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">6</text>
+<text x="566" y="387" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">Error hunt</text>
+<g id="note"><text x="320" y="417" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">Gold points: a small rise when the package is new or long.</text></g>
+</svg>

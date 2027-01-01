@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="A three day plan stretched to five days by one missing page">
+<title>A three day plan stretched to five days by one missing page</title>
+<rect width="640" height="400" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">One missing page moves every day after it</text></g>
+<text x="80" y="70" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#374151" text-anchor="middle">Day 1</text>
+<text x="200" y="70" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#374151" text-anchor="middle">Day 2</text>
+<text x="320" y="70" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#374151" text-anchor="middle">Day 3</text>
+<text x="440" y="70" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#374151" text-anchor="middle">Day 4</text>
+<text x="560" y="70" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#374151" text-anchor="middle">Day 5</text>
+<text x="20" y="100" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">The plan</text>
+<rect x="23" y="112" width="114" height="92" rx="10" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="80" y="163.4" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Buyer signs</text>
+<rect x="143" y="112" width="114" height="92" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="200" y="163.4" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Loan funds</text>
+<rect x="263" y="112" width="114" height="92" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="320" y="153.9" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Keys and</text><text x="320" y="172.9" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">movers</text>
+<text x="20" y="242" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">With one page missing</text>
+<rect x="23" y="254" width="114" height="92" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<text x="80" y="303.9" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Page is</text><text x="80" y="322.9" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">missed</text>
+<circle cx="80" cy="270" r="8.8" fill="#C0392B"/><path d="M76.8 266.8l6.4 6.4M83.2 266.8l-6.4 6.4" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="143" y="254" width="114" height="92" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<text x="200" y="303.9" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Office finds</text><text x="200" y="322.9" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">the gap</text>
+<circle cx="200" cy="270" r="8.8" fill="#C0392B"/><path d="M196.8 266.8l6.4 6.4M203.2 266.8l-6.4 6.4" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="263" y="254" width="114" height="92" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<text x="320" y="313.4" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Second visit</text>
+<circle cx="320" cy="270" r="8.8" fill="#C0392B"/><path d="M316.8 266.8l6.4 6.4M323.2 266.8l-6.4 6.4" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="383" y="254" width="114" height="92" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="440" y="305.4" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Loan funds</text>
+<rect x="503" y="254" width="114" height="92" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="560" y="295.9" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Keys and</text><text x="560" y="314.9" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">movers</text>
+<g id="note"><text x="20" y="377" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Example days. In a real file the closing office sets every date.</text></g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 590" role="img" aria-label="Five labeled business folders with the journal kept apart">
+<title>Five labeled business folders with the journal kept apart</title>
+<rect width="640" height="590" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Five folders for the business</text></g>
+<rect x="20" y="82" width="600" height="46" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<path d="M20 86V64a8 8 0 0 1 8 -8H225.93547999999998a8 8 0 0 1 8 8V86Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="37" y="76" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="start">Commission and state</text>
+<text x="38" y="111" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Commission, bond papers if required, State Check notes</text>
+<rect x="20" y="170" width="600" height="46" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<path d="M20 174V152a8 8 0 0 1 8 -8H144.06229000000002a8 8 0 0 1 8 8V174Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="37" y="164" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="start">Agreements</text>
+<text x="38" y="199" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">One signed copy for each company</text>
+<rect x="20" y="258" width="600" height="46" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<path d="M20 262V240a8 8 0 0 1 8 -8H98.5691a8 8 0 0 1 8 8V262Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="37" y="252" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="start">Proofs</text>
+<text x="38" y="287" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Insurance, screening, training, each with its date</text>
+<rect x="20" y="346" width="600" height="46" rx="6" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<path d="M20 350V328a8 8 0 0 1 8 -8H84.41728a8 8 0 0 1 8 8V350Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="37" y="340" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Jobs</text>
+<text x="38" y="375" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">One folder for each file number</text>
+<rect x="20" y="434" width="600" height="46" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<path d="M20 438V416a8 8 0 0 1 8 -8H100.58819a8 8 0 0 1 8 8V438Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="37" y="428" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="start">Money</text>
+<text x="38" y="463" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Invoices, receipts, mileage log, bank statements</text>
+<g id="box"><rect x="20" y="498" width="600" height="72" rx="12" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.5"/><text x="34" y="527" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Kept apart: your notary journal</text><text x="34" y="551" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">It follows your state's rule for storage and is never filed inside a job folder.</text></g>
+</svg>

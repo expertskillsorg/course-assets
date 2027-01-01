@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 416" role="img" aria-label="Four panels for attorney, license, place, and charge rules">
+<title>Four panels for attorney, license, place, and charge rules</title>
+<rect width="640" height="416" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Four kinds of state limit</text></g>
+<rect x="20" y="56" width="292" height="166" rx="16" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<path d="M166 76V126M150 126H182M140 84H192M140 84l-9 22h18ZM192 84l-9 22h18Z" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="166" y="166" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Attorney rule</text>
+<text x="166" y="199.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Who may conduct the closing?</text>
+<rect x="328" y="56" width="292" height="166" rx="16" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<rect x="436" y="78" width="76" height="50" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="3"/><circle cx="456" cy="98" r="9" fill="#D4AF37"/><path d="M472 94H502M472 106H502M446 118H502" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="474" y="166" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">License rule</text>
+<text x="474" y="199.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Does this task need a license?</text>
+<rect x="20" y="236" width="292" height="166" rx="16" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<g id="house" transform="translate(127 252) scale(0.6)"><rect x="24" y="52" width="82" height="60" rx="2" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/><path d="M10 56L65 12L120 56Z" fill="#C4683A" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="54" y="76" width="22" height="36" rx="2" fill="#1E2A8E"/><rect x="32" y="66" width="15" height="15" rx="2" fill="#E8EAF6" stroke="#141B5C" stroke-width="1.8"/><rect x="84" y="66" width="15" height="15" rx="2" fill="#E8EAF6" stroke="#141B5C" stroke-width="1.8"/><circle cx="71" cy="95" r="2" fill="#D4AF37"/></g>
+<text x="166" y="346" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Place rule</text>
+<text x="166" y="379.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Where may it be signed?</text>
+<rect x="328" y="236" width="292" height="166" rx="16" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<rect x="444" y="256" width="60" height="70" rx="5" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="3"/><path d="M456 272H492M456 286H492" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><rect x="454" y="298" width="40" height="18" rx="3" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="474" y="346" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Charge rule</text>
+<text x="474" y="369.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">What may be charged, and agreed</text><text x="474" y="389.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">how?</text>
+</svg>

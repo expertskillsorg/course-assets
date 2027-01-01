@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 578" role="img" aria-label="Four checks drawn as gates before the seal">
+<title>Four checks drawn as gates before the seal</title>
+<rect width="640" height="578" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Four gates before the seal</text></g>
+<path d="M62 142V166" fill="none" stroke="#3E9B6B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="104" y="70" width="370" height="76" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="28" y="76" width="10" height="68" rx="2" fill="#141B5C"/>
+<rect x="86" y="76" width="10" height="68" rx="2" fill="#141B5C"/>
+<path d="M28 76Q62 56 96 76" fill="none" stroke="#141B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 88L54 98V144L38 140Z" fill="#D4AF37" stroke="#141B5C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="70" cy="116" r="9.9" fill="#3E9B6B"/><path d="M65.5 116.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="95" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">1. Appearance</text>
+<text x="120" y="116" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Is the signer in front of me, in the way my state</text>
+<text x="120" y="136" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">allows?</text>
+<path d="M474 108H502" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="504" y="82" width="116" height="52" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2"/>
+<text x="562" y="103" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#C0392B" text-anchor="middle">If no: stop</text>
+<text x="562" y="122" font-family="Arial, sans-serif" font-size="13.5" fill="#111827" text-anchor="middle">No notarization</text>
+<path d="M62 240V264" fill="none" stroke="#3E9B6B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="104" y="168" width="370" height="76" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="28" y="174" width="10" height="68" rx="2" fill="#141B5C"/>
+<rect x="86" y="174" width="10" height="68" rx="2" fill="#141B5C"/>
+<path d="M28 174Q62 154 96 174" fill="none" stroke="#141B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 186L54 196V242L38 238Z" fill="#D4AF37" stroke="#141B5C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="70" cy="214" r="9.9" fill="#3E9B6B"/><path d="M65.5 214.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="193" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">2. Identity</text>
+<text x="120" y="214" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Have I identified the signer the way my state</text>
+<text x="120" y="234" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">requires?</text>
+<path d="M474 206H502" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="504" y="180" width="116" height="52" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2"/>
+<text x="562" y="201" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#C0392B" text-anchor="middle">If no: stop</text>
+<text x="562" y="220" font-family="Arial, sans-serif" font-size="13.5" fill="#111827" text-anchor="middle">No notarization</text>
+<path d="M62 338V362" fill="none" stroke="#3E9B6B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="104" y="266" width="370" height="76" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="28" y="272" width="10" height="68" rx="2" fill="#141B5C"/>
+<rect x="86" y="272" width="10" height="68" rx="2" fill="#141B5C"/>
+<path d="M28 272Q62 252 96 272" fill="none" stroke="#141B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 284L54 294V340L38 336Z" fill="#D4AF37" stroke="#141B5C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="70" cy="312" r="9.9" fill="#3E9B6B"/><path d="M65.5 312.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="291" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">3. Willingness</text>
+<text x="120" y="312" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Is the signer doing this freely?</text>
+<path d="M474 304H502" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="504" y="278" width="116" height="52" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2"/>
+<text x="562" y="299" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#C0392B" text-anchor="middle">If no: stop</text>
+<text x="562" y="318" font-family="Arial, sans-serif" font-size="13.5" fill="#111827" text-anchor="middle">No notarization</text>
+<path d="M62 436V460" fill="none" stroke="#3E9B6B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="104" y="364" width="370" height="76" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="28" y="370" width="10" height="68" rx="2" fill="#141B5C"/>
+<rect x="86" y="370" width="10" height="68" rx="2" fill="#141B5C"/>
+<path d="M28 370Q62 350 96 370" fill="none" stroke="#141B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 382L54 392V438L38 434Z" fill="#D4AF37" stroke="#141B5C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="70" cy="410" r="9.9" fill="#3E9B6B"/><path d="M65.5 410.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="389" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">4. Awareness</text>
+<text x="120" y="410" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Is the signer alert and aware of signing?</text>
+<path d="M474 402H502" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="504" y="376" width="116" height="52" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="2"/>
+<text x="562" y="397" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#C0392B" text-anchor="middle">If no: stop</text>
+<text x="562" y="416" font-family="Arial, sans-serif" font-size="13.5" fill="#111827" text-anchor="middle">No notarization</text>
+<rect x="20" y="462" width="600" height="96" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<g id="seal-stamp" transform="translate(30 468) scale(0.76)"><circle cx="55" cy="22" r="16" fill="#1E2A8E"/><path d="M46 32H64L70 62H40Z" fill="#1E2A8E" /><rect x="18" y="60" width="74" height="20" rx="5" fill="#141B5C"/><rect x="24" y="80" width="62" height="8" rx="2" fill="#D4AF37"/><path d="M14 102H96" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="128" y="504" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">All four open: complete the act</text>
+<text x="128" y="528" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Certificate, signature, and seal come last.</text>
+</svg>

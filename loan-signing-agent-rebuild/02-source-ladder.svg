@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Four kinds of source from weakest to strongest">
+<title>Four kinds of source from weakest to strongest</title>
+<rect width="640" height="480" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">How much can you lean on it?</text></g>
+<rect x="20" y="56" width="360" height="92" rx="12" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<text x="38" y="85" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Starting point</text>
+<text x="38" y="109" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Blogs, lists, videos, other agents</text>
+<text x="38" y="132" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Use them to find the question</text>
+<rect x="20" y="160" width="430" height="92" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="38" y="189" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Helpful</text>
+<text x="38" y="213" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">The title company's own rule, with its reason</text>
+<text x="38" y="236" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Ask which law it follows</text>
+<rect x="20" y="264" width="510" height="92" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="38" y="293" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Official</text>
+<text x="38" y="317" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">State office page, or its written reply</text>
+<text x="38" y="340" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Save it with the date</text>
+<rect x="20" y="368" width="600" height="92" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="38" y="397" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">The rule itself</text>
+<text x="38" y="421" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Statute, rule, or court opinion</text>
+<text x="38" y="444" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Note the section or number</text>
+</svg>

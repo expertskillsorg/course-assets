@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 534" role="img" aria-label="Papers that stay with two borrowers and papers that leave with the agent">
+<title>Papers that stay with two borrowers and papers that leave with the agent</title>
+<rect width="640" height="534" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Who keeps what, two borrowers</text></g>
+<rect x="20" y="56" width="293" height="406" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="166.5" y="88" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Stays with the signers</text>
+<rect x="34" y="106" width="265" height="76" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="46" y="120" width="30" height="40" rx="2" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/><rect x="53" y="125" width="30" height="40" rx="2" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="96" y="136" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Signer 1: 2 notices</text>
+<text x="96" y="157" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="start">cancel notice, to keep</text>
+<rect x="34" y="192" width="265" height="76" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="46" y="206" width="30" height="40" rx="2" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/><rect x="53" y="211" width="30" height="40" rx="2" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="96" y="222" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Signer 2: 2 notices</text>
+<text x="96" y="243" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="start">cancel notice, to keep</text>
+<rect x="34" y="278" width="265" height="76" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="46" y="292" width="30" height="40" rx="2" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/><rect x="53" y="297" width="30" height="40" rx="2" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="96" y="308" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Copy set</text>
+<text x="96" y="329" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="start">if the order calls for one</text>
+<rect x="34" y="364" width="265" height="76" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="46" y="378" width="30" height="40" rx="2" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="96" y="394" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Contact page</text>
+<text x="96" y="415" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="start">names and phone numbers</text>
+<rect x="327" y="56" width="293" height="406" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="473.5" y="88" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Goes with you</text>
+<rect x="341" y="106" width="265" height="76" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="353" y="120" width="30" height="40" rx="2" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/><rect x="360" y="125" width="30" height="40" rx="2" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<text x="403" y="136" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Signed package</text>
+<text x="403" y="157" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="start">every page, in order</text>
+<rect x="341" y="192" width="265" height="76" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="353" y="206" width="30" height="40" rx="2" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/><rect x="360" y="211" width="30" height="40" rx="2" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<text x="403" y="222" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">2 signed return notices</text>
+<text x="403" y="243" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="start">one from each signer</text>
+<rect x="341" y="278" width="265" height="76" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="353" y="292" width="30" height="40" rx="2" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/><rect x="360" y="297" width="30" height="40" rx="2" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<text x="403" y="308" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Your instructions</text>
+<text x="403" y="329" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="start">all agent pages</text>
+<rect x="341" y="364" width="265" height="76" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="353" y="378" width="30" height="40" rx="2" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<text x="403" y="394" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Summary sheet</text>
+<text x="403" y="415" font-family="Arial, sans-serif" font-size="14" fill="#111827" text-anchor="start">off the stack, in your bag</text>
+<g id="note"><text x="20" y="489" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Example: a loan with cancel notices, where both borrowers are entitled. 4 notices stay</text><text x="20" y="509" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">and 2 go.</text></g>
+</svg>
