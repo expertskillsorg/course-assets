@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 416" role="img" aria-label="Physical presence">
+<title>Physical presence</title>
+<rect width="640" height="416" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Counting 330 full days in 12 months</text></g>
+<rect x="20" y="60" width="144" height="82" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="92" y="85" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Jun 2026</text>
+<text x="92" y="108" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">30 full days</text>
+<text x="92" y="129" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">all counted</text>
+<rect x="172" y="60" width="144" height="82" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="244" y="85" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Jul</text>
+<text x="244" y="108" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">31 full days</text>
+<text x="244" y="129" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">all counted</text>
+<rect x="324" y="60" width="144" height="82" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="396" y="85" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Aug</text>
+<text x="396" y="108" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">31 full days</text>
+<text x="396" y="129" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">all counted</text>
+<rect x="476" y="60" width="144" height="82" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="548" y="85" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Sep</text>
+<text x="548" y="108" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">30 full days</text>
+<text x="548" y="129" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">all counted</text>
+<rect x="20" y="152" width="144" height="82" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="92" y="177" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Oct</text>
+<text x="92" y="200" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">31 full days</text>
+<text x="92" y="221" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">all counted</text>
+<rect x="172" y="152" width="144" height="82" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="244" y="177" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Nov</text>
+<text x="244" y="200" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">30 full days</text>
+<text x="244" y="221" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">all counted</text>
+<rect x="324" y="152" width="144" height="82" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="2"/>
+<text x="396" y="177" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Dec</text>
+<text x="396" y="200" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">10 full days</text>
+<text x="396" y="221" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">21 not counted</text>
+<rect x="476" y="152" width="144" height="82" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="548" y="177" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Jan 2027</text>
+<text x="548" y="200" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">31 full days</text>
+<text x="548" y="221" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">all counted</text>
+<rect x="20" y="244" width="144" height="82" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="92" y="269" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Feb</text>
+<text x="92" y="292" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">28 full days</text>
+<text x="92" y="313" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">all counted</text>
+<rect x="172" y="244" width="144" height="82" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="244" y="269" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Mar</text>
+<text x="244" y="292" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">31 full days</text>
+<text x="244" y="313" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">all counted</text>
+<rect x="324" y="244" width="144" height="82" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="2"/>
+<text x="396" y="269" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Apr</text>
+<text x="396" y="292" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">16 full days</text>
+<text x="396" y="313" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">14 not counted</text>
+<rect x="476" y="244" width="144" height="82" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="548" y="269" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">May</text>
+<text x="548" y="292" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">31 full days</text>
+<text x="548" y="313" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">all counted</text>
+<g id="outcome-pass"><rect x="20" y="344" width="600" height="52" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/><circle cx="45" cy="370" r="11" fill="#3E9B6B"/><path d="M40 370.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><text x="66" y="375.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Full days abroad: 330 of 365. The test is met, with no days to spare</text></g>
+</svg>

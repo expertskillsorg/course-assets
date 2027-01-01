@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Layers of a Roth IRA in withdrawal order">
+<title>Layers of a Roth IRA in withdrawal order</title>
+<rect width="640" height="420" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">A Roth IRA empties from the top down</text></g>
+<text x="165" y="80" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Roth IRA worth $41,000</text>
+<rect x="40" y="98" width="250" height="72" rx="0" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="165" y="140" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">12,000 taken out</text>
+<rect x="40" y="170" width="250" height="108" rx="0" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<text x="165" y="230" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="middle">18,000 of contributions left</text>
+<rect x="40" y="278" width="250" height="66" rx="0" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="165" y="317" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">11,000 of earnings</text>
+<text x="310" y="129.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">First out: money he already paid tax on.</text><text x="310" y="150.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">No tax and no 10% tax.</text>
+<text x="310" y="219.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Next out: still his own contributions. Same</text><text x="310" y="240.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">result.</text>
+<text x="310" y="306.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Last out: growth. Taxable if he is too</text><text x="310" y="327.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">young or the account is too new.</text>
+<g id="note"><text x="20" y="375" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Casimir Bright, age 50. Converted money, if there is any, sits between contributions and</text><text x="20" y="395" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">earnings.</text></g>
+</svg>

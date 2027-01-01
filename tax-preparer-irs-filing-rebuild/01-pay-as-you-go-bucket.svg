@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 454" role="img" aria-label="Two buckets of tax paid during the year, compared with the tax">
+<title>Two buckets of tax paid during the year, compared with the tax</title>
+<rect width="640" height="454" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Pay as you go, then settle up</text></g>
+<path d="M85 127H255V324a10 10 0 0 1 -10 10H95a10 10 0 0 1 -10 -10Z" fill="#E8EAF6" />
+<rect x="85" y="127" width="170" height="23" rx="0" fill="#EAF5EF"/>
+<path d="M85 104V324a10 10 0 0 0 10 10H245a10 10 0 0 0 10 -10V104" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M71 150H269" fill="none" stroke="#D4AF37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="170" y="278" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Paid during</text>
+<text x="170" y="299" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">the year</text>
+<text x="170" y="322" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">$2,700</text>
+<text x="170" y="88" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Taxpayer A</text>
+<g id="outcome-pass"><rect x="50" y="352" width="240" height="52" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/><circle cx="75" cy="378" r="11" fill="#3E9B6B"/><path d="M70 378.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><text x="96" y="383.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Refund: $300</text></g>
+<path d="M385 188.33333333333334H555V324a10 10 0 0 1 -10 10H395a10 10 0 0 1 -10 -10Z" fill="#E8EAF6" />
+<rect x="385" y="150" width="170" height="38.3" rx="0" fill="#FBEFE8"/>
+<path d="M385 104V324a10 10 0 0 0 10 10H545a10 10 0 0 0 10 -10V104" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M371 150H569" fill="none" stroke="#D4AF37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="470" y="278" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Paid during</text>
+<text x="470" y="299" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">the year</text>
+<text x="470" y="322" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">$1,900</text>
+<text x="470" y="88" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Taxpayer B</text>
+<g id="outcome-no"><rect x="350" y="352" width="240" height="52" rx="12" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.5"/><circle cx="375" cy="378" r="11" fill="#C4683A"/><path d="M370 378h10" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><text x="396" y="383.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Balance due: $500</text></g>
+<text x="320" y="132" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Tax for</text>
+<text x="320" y="152" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">the year</text>
+<text x="320" y="176" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">$2,400</text>
+<g id="note"><text x="20" y="433" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Sample amounts. Both taxpayers owe the same tax for the year.</text></g>
+</svg>

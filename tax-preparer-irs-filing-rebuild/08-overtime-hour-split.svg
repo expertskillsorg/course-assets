@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 266" role="img" aria-label="One overtime hour at $30">
+<title>One overtime hour at $30</title>
+<rect width="640" height="266" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">One overtime hour at $30</text></g>
+<rect x="20" y="64" width="390" height="96" rx="8" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="410" y="64" width="195" height="96" rx="8" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3.5"/>
+<text x="215" y="104" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Regular pay</text>
+<text x="215" y="134" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1E2A8E" text-anchor="middle">$20</text>
+<text x="507" y="104" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Premium</text>
+<text x="507" y="134" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1E2A8E" text-anchor="middle">$10</text>
+<text x="215" y="188" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Earned for the hour itself</text>
+<text x="215" y="210" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#C4683A" text-anchor="middle">Not deducted</text>
+<text x="507" y="188" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">The extra half</text>
+<text x="507" y="210" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#3E9B6B" text-anchor="middle">Can be deducted</text>
+
+<g id="note"><text x="20" y="243" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Regular rate $20, overtime rate $30. Both parts stay in wages.</text></g>
+</svg>

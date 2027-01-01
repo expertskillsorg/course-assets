@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 446" role="img" aria-label="One Tax Table row read step by step">
+<title>One Tax Table row read step by step</title>
+<rect width="640" height="446" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Reading one row of the Tax Table</text></g>
+<rect x="20" y="56" width="600" height="62" rx="8" fill="#1E2A8E"/>
+<text x="85" y="92.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">At least</text>
+<text x="215" y="92.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">But less than</text>
+<text x="340" y="92.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Single</text>
+<text x="455" y="92.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Joint</text>
+<text x="565" y="83.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Head of</text><text x="565" y="102.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">household</text>
+<rect x="20" y="118" width="600" height="60" rx="0" fill="#FBF6E3"/>
+<rect x="280" y="118" width="120" height="60" rx="0" fill="#FFFFFF" stroke="#D4AF37" stroke-width="3.5"/>
+<text x="85" y="154" font-family="'Courier New', monospace" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">60,000</text>
+<text x="215" y="154" font-family="'Courier New', monospace" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">60,050</text>
+<text x="340" y="154" font-family="'Courier New', monospace" font-size="21" font-weight="700" fill="#1E2A8E" text-anchor="middle">7,918</text>
+<text x="455" y="154" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">other column</text>
+<text x="565" y="154" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="middle">other column</text>
+<path d="M150 118V178" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M280 118V178" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M400 118V178" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M510 118V178" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="56" width="600" height="122" rx="8" fill="none" stroke="#C5CBD8" stroke-width="1.5"/>
+<g id="checklist"><rect x="20" y="196" width="600" height="184" rx="16" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/><text x="38" y="230" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Three moves</text><circle cx="50" cy="268" r="11" fill="#3E9B6B"/><path d="M45 268.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><text x="72" y="274.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Row: 60,000 is at least 60,000 and less than 60,050</text><circle cx="50" cy="308" r="11" fill="#3E9B6B"/><path d="M45 308.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><text x="72" y="314.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Column: single</text><circle cx="50" cy="348" r="11" fill="#3E9B6B"/><path d="M45 348.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><text x="72" y="354.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Where they meet: 7,918. Enter it on Form 1040, line 16</text></g>
+<g id="note"><text x="20" y="405" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Tax year 2026 Tax Table. The printed table also has a column for married filing</text><text x="20" y="425" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">separately.</text></g>
+</svg>

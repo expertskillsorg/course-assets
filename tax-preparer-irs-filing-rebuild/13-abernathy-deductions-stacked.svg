@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 599" role="img" aria-label="The three Abernathy deductions stacked to 48,100">
+<title>The three Abernathy deductions stacked to 48,100</title>
+<rect width="640" height="599" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Three deductions, one stack</text></g>
+<g id="badge-tax-year"><rect x="236.3" y="54" width="167.4" height="36" rx="18" fill="#1E2A8E"/><rect x="251.3" y="64" width="20" height="18" rx="3" fill="none" stroke="#D4AF37" stroke-width="2"/><path d="M251.28448 70H271.28448000000003M256.28448000000003 61v5M266.28448000000003 61v5" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="280.3" y="77.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Tax year 2026</text></g>
+<rect x="60" y="108" width="230" height="81.6" rx="0" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="175" y="154.8" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="middle">12,000</text>
+<text x="310" y="146.8" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Senior deduction</text>
+<text x="310" y="165.8" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Form 1040, line 13a</text>
+<rect x="60" y="199.6" width="230" height="28" rx="0" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.5"/>
+<text x="175" y="219.6" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="middle">600</text>
+<text x="310" y="211.6" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Cash gifts to charity</text>
+<text x="310" y="230.6" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Form 1040, line 12f</text>
+<rect x="60" y="237.6" width="230" height="241.4" rx="0" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="175" y="364.3" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="middle">35,500</text>
+<text x="310" y="356.3" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Standard deduction</text>
+<text x="310" y="375.3" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Line 12e: 32,200 + 1,650 + 1,650</text>
+<rect x="60" y="497" width="520" height="50" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="76" y="528" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Line 14, all deductions</text>
+<text x="564" y="529" font-family="'Courier New', monospace" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="end">48,100</text>
+<g id="note"><text x="20" y="574" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">The charity block is drawn taller than scale.</text></g>
+</svg>

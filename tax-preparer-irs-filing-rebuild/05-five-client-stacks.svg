@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 618" role="img" aria-label="Paper stacks for five kinds of client">
+<title>Paper stacks for five kinds of client</title>
+<rect width="640" height="618" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Five clients, five paper stacks</text></g>
+<rect x="20" y="58" width="600" height="92" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2"/>
+<rect x="20" y="58" width="8" height="92" rx="0" fill="#1E2A8E"/>
+<text x="44" y="109.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Wage earner</text>
+<rect x="179" y="69" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="174" y="73" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="241" y="102.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">W-2 from every</text><text x="241" y="121.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">job</text>
+<rect x="325" y="69" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="320" y="73" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="387" y="112.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">1099-INT</text>
+<rect x="471" y="69" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="466" y="73" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="533" y="102.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">1098-E student</text><text x="533" y="121.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">loan</text>
+<rect x="20" y="162" width="600" height="92" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2"/>
+<rect x="20" y="162" width="8" height="92" rx="0" fill="#3E9B6B"/>
+<text x="44" y="213.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Parent</text>
+<rect x="179" y="173" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="174" y="177" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="241" y="206.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Number card per</text><text x="241" y="225.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">child</text>
+<rect x="325" y="173" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="320" y="177" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="387" y="206.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">School or care</text><text x="387" y="225.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">record</text>
+<rect x="471" y="173" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="466" y="177" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="533" y="206.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Care provider's</text><text x="533" y="225.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">number</text>
+<rect x="20" y="266" width="600" height="92" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2"/>
+<rect x="20" y="266" width="8" height="92" rx="0" fill="#D4AF37"/>
+<text x="44" y="317.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Homeowner</text>
+<rect x="179" y="277" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="174" y="281" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="241" y="320.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">1098 mortgage</text>
+<rect x="325" y="277" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="320" y="281" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="387" y="320.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Property tax bill</text>
+<rect x="471" y="277" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="466" y="281" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="533" y="320.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Closing papers</text>
+<rect x="20" y="370" width="600" height="92" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2"/>
+<rect x="20" y="370" width="8" height="92" rx="0" fill="#C4683A"/>
+<text x="44" y="421.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Retiree</text>
+<rect x="179" y="381" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="174" y="385" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="241" y="424.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">SSA-1099</text>
+<rect x="325" y="381" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="320" y="385" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="387" y="424.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">1099-R</text>
+<rect x="471" y="381" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="466" y="385" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="533" y="414.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">1099-DIV or</text><text x="533" y="433.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">1099-B</text>
+<rect x="20" y="474" width="600" height="92" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2"/>
+<rect x="20" y="474" width="8" height="92" rx="0" fill="#141B5C"/>
+<text x="44" y="525.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Self-employed</text>
+<rect x="179" y="485" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="174" y="489" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="241" y="518.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">1099-NEC,</text><text x="241" y="537.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">1099-K</text>
+<rect x="325" y="485" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="320" y="489" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="387" y="518.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Income and cost</text><text x="387" y="537.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">records</text>
+<rect x="471" y="485" width="134" height="70" rx="4" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="466" y="489" width="134" height="68" rx="4" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5"/>
+<text x="533" y="528.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Mileage log</text>
+<g id="note"><text x="20" y="593" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Everyone also brings the core list. Many clients fit two rows.</text></g>
+</svg>

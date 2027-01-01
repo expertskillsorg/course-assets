@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 508" role="img" aria-label="One-page policy sheet">
+<title>One-page policy sheet</title>
+<rect width="640" height="508" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Dana's one-page policy sheet</text></g>
+<rect x="20" y="56" width="600" height="432" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<text x="38" y="88.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Papers</text>
+<text x="216" y="88.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Everything in by March 19, 2027, to file by April 15</text>
+<path d="M36 110H604" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="38" y="147.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Late papers</text>
+<text x="216" y="137.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">We prepare an extension. Tax owed is still due</text><text x="216" y="158.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">April 15</text>
+<path d="M36 174H604" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="38" y="201.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Missed</text><text x="38" y="221.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">appointments</text>
+<text x="216" y="201.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Call the day before. After two misses, the folder</text><text x="216" y="222.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">waits for an opening</text>
+<path d="M36 238H604" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="38" y="275.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Our mistakes</text>
+<text x="216" y="265.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">We correct our own error with no added</text><text x="216" y="286.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">preparation fee</text>
+<path d="M36 302H604" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="38" y="334.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">New facts</text>
+<text x="216" y="334.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A changed return gets a new written quote first</text>
+<path d="M36 356H604" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="38" y="393.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Your records</text>
+<text x="216" y="383.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Returned promptly when you ask, even if a fee is</text><text x="216" y="404.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">unpaid</text>
+<path d="M36 420H604" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="38" y="447.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Questions or</text><text x="38" y="467.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">complaints</text>
+<text x="216" y="447.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Tell Dana in writing. You get an answer in five</text><text x="216" y="468.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">working days</text>
+</svg>

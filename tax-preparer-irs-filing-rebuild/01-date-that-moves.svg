@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 444" role="img" aria-label="January 2028 calendar showing the due date moving from the 15th to the 18th">
+<title>January 2028 calendar showing the due date moving from the 15th to the 18th</title>
+<rect width="640" height="444" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">How a weekend and a holiday move a due date</text></g>
+<text x="320" y="76" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">January 2028</text>
+<text x="74" y="104" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#374151" text-anchor="middle">Sun</text>
+<text x="156" y="104" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#374151" text-anchor="middle">Mon</text>
+<text x="238" y="104" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#374151" text-anchor="middle">Tue</text>
+<text x="320" y="104" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#374151" text-anchor="middle">Wed</text>
+<text x="402" y="104" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#374151" text-anchor="middle">Thu</text>
+<text x="484" y="104" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#374151" text-anchor="middle">Fri</text>
+<text x="566" y="104" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#374151" text-anchor="middle">Sat</text>
+<rect x="35" y="116" width="78" height="62" rx="6" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="74" y="142" font-family="Arial, sans-serif" font-size="18" fill="#141B5C" text-anchor="middle">9</text>
+
+<rect x="117" y="116" width="78" height="62" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="156" y="142" font-family="Arial, sans-serif" font-size="18" fill="#141B5C" text-anchor="middle">10</text>
+
+<rect x="199" y="116" width="78" height="62" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="238" y="142" font-family="Arial, sans-serif" font-size="18" fill="#141B5C" text-anchor="middle">11</text>
+
+<rect x="281" y="116" width="78" height="62" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="320" y="142" font-family="Arial, sans-serif" font-size="18" fill="#141B5C" text-anchor="middle">12</text>
+
+<rect x="363" y="116" width="78" height="62" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="402" y="142" font-family="Arial, sans-serif" font-size="18" fill="#141B5C" text-anchor="middle">13</text>
+
+<rect x="445" y="116" width="78" height="62" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="484" y="142" font-family="Arial, sans-serif" font-size="18" fill="#141B5C" text-anchor="middle">14</text>
+
+<rect x="527" y="116" width="78" height="62" rx="6" fill="#F5F7FC" stroke="#D4AF37" stroke-width="3"/>
+<text x="566" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">15</text>
+<text x="566" y="164" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">15th</text>
+<rect x="35" y="182" width="78" height="62" rx="6" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="74" y="208" font-family="Arial, sans-serif" font-size="18" fill="#141B5C" text-anchor="middle">16</text>
+<text x="74" y="230" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Weekend</text>
+<rect x="117" y="182" width="78" height="62" rx="6" fill="#FBEFE8" stroke="#C4683A" stroke-width="3"/>
+<text x="156" y="208" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">17</text>
+<text x="156" y="230" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Holiday</text>
+<rect x="199" y="182" width="78" height="62" rx="6" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="3"/>
+<text x="238" y="208" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">18</text>
+<text x="238" y="230" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Due</text>
+<rect x="281" y="182" width="78" height="62" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="320" y="208" font-family="Arial, sans-serif" font-size="18" fill="#141B5C" text-anchor="middle">19</text>
+
+<rect x="363" y="182" width="78" height="62" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="402" y="208" font-family="Arial, sans-serif" font-size="18" fill="#141B5C" text-anchor="middle">20</text>
+
+<rect x="445" y="182" width="78" height="62" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="484" y="208" font-family="Arial, sans-serif" font-size="18" fill="#141B5C" text-anchor="middle">21</text>
+
+<rect x="527" y="182" width="78" height="62" rx="6" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="566" y="208" font-family="Arial, sans-serif" font-size="18" fill="#141B5C" text-anchor="middle">22</text>
+
+<circle cx="40" cy="278" r="9" fill="#D4AF37"/>
+<text x="60" y="284" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Saturday, January 15</text>
+<text x="60" y="305" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">The printed date. Not a business day, so keep going.</text>
+<circle cx="40" cy="334" r="9" fill="#C4683A"/>
+<text x="60" y="340" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Monday, January 17</text>
+<text x="60" y="361" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A federal holiday. Keep going.</text>
+<circle cx="40" cy="390" r="9" fill="#3E9B6B"/>
+<text x="60" y="396" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Tuesday, January 18</text>
+<text x="60" y="417" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">The next business day. This is the due date.</text>
+</svg>

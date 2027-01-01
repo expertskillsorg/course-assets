@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 754" role="img" aria-label="Common documents and where they land">
+<title>Common documents and where they land</title>
+<rect width="800" height="754" fill="#FFFFFF"/>
+<g id="title"><text x="400" y="36" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">Each document, its schedule, and its place on Form 1040</text></g>
+<rect x="20" y="54" width="200" height="36" rx="8" fill="#1E2A8E"/>
+<text x="120" y="78" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">Document</text>
+<rect x="262" y="54" width="226" height="36" rx="8" fill="#1E2A8E"/>
+<text x="375" y="78" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">Goes through</text>
+<rect x="530" y="54" width="250" height="36" rx="8" fill="#1E2A8E"/>
+<text x="655" y="78" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">Form 1040 area</text>
+<rect x="20" y="100" width="200" height="54" rx="6" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<path d="M204 100V116H220" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="133" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">W-2</text>
+<rect x="262" y="100" width="226" height="54" rx="26" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="375" y="132.8" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="middle">No schedule</text>
+<rect x="530" y="100" width="250" height="54" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="530" y="100" width="7" height="54" rx="0" fill="#1E2A8E"/>
+<text x="659" y="133" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="middle">Line 1a, wages</text>
+<path d="M224 127H249" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M258 127l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M492 127H517" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526 127l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="162" width="200" height="54" rx="6" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<path d="M204 162V178H220" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="195" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">1099-INT</text>
+<rect x="262" y="162" width="226" height="54" rx="26" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="375" y="194.8" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Schedule B, if required</text>
+<rect x="530" y="162" width="250" height="54" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="530" y="162" width="7" height="54" rx="0" fill="#1E2A8E"/>
+<text x="659" y="195" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="middle">Line 2b, interest</text>
+<path d="M224 189H249" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M258 189l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M492 189H517" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526 189l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="224" width="200" height="54" rx="6" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<path d="M204 224V240H220" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="257" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">1099-DIV</text>
+<rect x="262" y="224" width="226" height="54" rx="26" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="375" y="256.8" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Schedule B, if required</text>
+<rect x="530" y="224" width="250" height="54" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="530" y="224" width="7" height="54" rx="0" fill="#1E2A8E"/>
+<text x="659" y="257" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="middle">Line 3b, dividends</text>
+<path d="M224 251H249" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M258 251l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M492 251H517" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526 251l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="286" width="200" height="54" rx="6" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<path d="M204 286V302H220" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="319" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">1099-B</text>
+<rect x="262" y="286" width="226" height="54" rx="26" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="375" y="318.8" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Schedule D</text>
+<rect x="530" y="286" width="250" height="54" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="530" y="286" width="7" height="54" rx="0" fill="#1E2A8E"/>
+<text x="659" y="319" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="middle">Line 7a, capital gain</text>
+<path d="M224 313H249" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M258 313l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M492 313H517" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526 313l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="348" width="200" height="54" rx="6" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<path d="M204 348V364H220" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="381" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">1099-R</text>
+<rect x="262" y="348" width="226" height="54" rx="26" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="375" y="380.8" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="middle">No schedule</text>
+<rect x="530" y="348" width="250" height="54" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="530" y="348" width="7" height="54" rx="0" fill="#1E2A8E"/>
+<text x="659" y="381" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="middle">Lines 4a to 5b</text>
+<path d="M224 375H249" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M258 375l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M492 375H517" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526 375l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="410" width="200" height="54" rx="6" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<path d="M204 410V426H220" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="443" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">SSA-1099</text>
+<rect x="262" y="410" width="226" height="54" rx="26" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="375" y="442.8" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="middle">No schedule</text>
+<rect x="530" y="410" width="250" height="54" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="530" y="410" width="7" height="54" rx="0" fill="#1E2A8E"/>
+<text x="659" y="443" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="middle">Lines 6a and 6b</text>
+<path d="M224 437H249" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M258 437l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M492 437H517" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526 437l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="472" width="200" height="54" rx="6" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<path d="M204 472V488H220" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="505" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">1099-G</text>
+<rect x="262" y="472" width="226" height="54" rx="26" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="375" y="504.8" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Schedule 1</text>
+<rect x="530" y="472" width="250" height="54" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="530" y="472" width="7" height="54" rx="0" fill="#1E2A8E"/>
+<text x="659" y="505" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="middle">Line 8, more income</text>
+<path d="M224 499H249" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M258 499l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M492 499H517" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526 499l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="534" width="200" height="54" rx="6" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<path d="M204 534V550H220" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="567" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">1099-NEC</text>
+<rect x="262" y="534" width="226" height="54" rx="26" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="375" y="556.8" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Schedules C and SE,</text><text x="375" y="576.8" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="middle">then 1 and 2</text>
+<rect x="530" y="534" width="250" height="54" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="530" y="534" width="7" height="54" rx="0" fill="#1E2A8E"/>
+<text x="659" y="567" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="middle">Lines 8 and 23</text>
+<path d="M224 561H249" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M258 561l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M492 561H517" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526 561l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="596" width="200" height="54" rx="6" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<path d="M204 596V612H220" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="629" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">1098</text>
+<rect x="262" y="596" width="226" height="54" rx="26" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="375" y="628.8" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Schedule A</text>
+<rect x="530" y="596" width="250" height="54" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="530" y="596" width="7" height="54" rx="0" fill="#1E2A8E"/>
+<text x="659" y="629" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="middle">Line 12e, deductions</text>
+<path d="M224 623H249" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M258 623l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M492 623H517" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526 623l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="658" width="200" height="54" rx="6" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<path d="M204 658V674H220" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="691" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">1098-E</text>
+<rect x="262" y="658" width="226" height="54" rx="26" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="375" y="690.8" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Schedule 1</text>
+<rect x="530" y="658" width="250" height="54" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<rect x="530" y="658" width="7" height="54" rx="0" fill="#1E2A8E"/>
+<text x="659" y="691" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="middle">Line 10, adjustments</text>
+<path d="M224 685H249" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M258 685l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M492 685H517" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M526 685l-11 -6v12Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="20" y="736" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">Tax year 2026 line numbers. Check them again each season.</text>
+</svg>

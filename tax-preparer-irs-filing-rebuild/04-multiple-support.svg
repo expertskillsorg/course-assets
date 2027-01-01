@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" role="img" aria-label="Shared support and who may claim the parent">
+<title>Shared support and who may claim the parent</title>
+<rect width="640" height="450" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">When nobody pays more than half: Hedda's support</text></g>
+<rect x="20" y="60" width="240" height="58" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="140" y="85" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Anneke</text>
+<text x="140" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">40%</text>
+<rect x="260" y="60" width="210" height="58" rx="0" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/>
+<text x="365" y="85" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Joost</text>
+<text x="365" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">35%</text>
+<rect x="470" y="60" width="60" height="58" rx="0" fill="#C5CBD8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="500" y="85" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Pieter</text>
+<text x="500" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">10%</text>
+<rect x="530" y="60" width="90" height="58" rx="0" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/>
+<text x="575" y="85" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Hedda</text>
+<text x="575" y="106" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">15%</text>
+<text x="320" y="144" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">$8,000 + $7,000 + $2,000 + $3,000 = $20,000 of support</text>
+<g id="checklist"><rect x="20" y="162" width="600" height="224" rx="16" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/><text x="38" y="196" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Who may claim her under a multiple support agreement?</text><circle cx="50" cy="234" r="11" fill="#3E9B6B"/><path d="M45 234.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><text x="72" y="240.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Anneke, 40%: yes, if Joost signs a statement</text><circle cx="50" cy="274" r="11" fill="#3E9B6B"/><path d="M45 274.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><text x="72" y="280.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Joost, 35%: yes, if Anneke signs a statement</text><circle cx="50" cy="314" r="11" fill="#C0392B"/><path d="M46 310l8 8M54 310l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><text x="72" y="320.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Pieter, 10%: no. He must pay more than 10%, not exactly 10%</text><circle cx="50" cy="354" r="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/><text x="72" y="360.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Hedda, 15%: her own money. It counts in the total only</text></g>
+<g id="note"><text x="20" y="411" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Only one child claims Hedda for the year. That person attaches Form 2120 and keeps</text><text x="20" y="431" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">the signed statement.</text></g>
+</svg>

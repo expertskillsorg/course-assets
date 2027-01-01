@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 506" role="img" aria-label="Sixteen everyday items, sorted">
+<title>Sixteen everyday items, sorted</title>
+<rect width="640" height="506" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Sixteen everyday items, sorted</text></g>
+<rect x="20" y="58" width="290" height="42" rx="10" fill="#3E9B6B"/>
+<text x="165" y="85" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Usually not taxable</text>
+<rect x="20" y="110" width="290" height="40" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5"/>
+<text x="34" y="135.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Child support received</text>
+<rect x="20" y="158" width="290" height="40" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5"/>
+<text x="34" y="183.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Birthday money from an aunt</text>
+<rect x="20" y="206" width="290" height="40" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5"/>
+<text x="34" y="231.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">An inheritance of cash</text>
+<rect x="20" y="254" width="290" height="40" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5"/>
+<text x="34" y="279.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Scholarship spent on tuition</text>
+<rect x="20" y="302" width="290" height="40" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5"/>
+<text x="34" y="327.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Workers' compensation</text>
+<rect x="20" y="350" width="290" height="40" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5"/>
+<text x="34" y="375.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Need-based public aid</text>
+<rect x="20" y="398" width="290" height="40" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5"/>
+<text x="34" y="423.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Life insurance paid at a death</text>
+<rect x="20" y="446" width="290" height="40" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5"/>
+<text x="34" y="471.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Health plan paid by an employer</text>
+<rect x="330" y="58" width="290" height="42" rx="10" fill="#C4683A"/>
+<text x="475" y="85" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Usually taxable</text>
+<rect x="330" y="110" width="290" height="40" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="1.5"/>
+<text x="344" y="135.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Cash for babysitting</text>
+<rect x="330" y="158" width="290" height="40" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="1.5"/>
+<text x="344" y="183.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Tips, in cash or on a card</text>
+<rect x="330" y="206" width="290" height="40" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="1.5"/>
+<text x="344" y="231.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A service swapped for a service</text>
+<rect x="330" y="254" width="290" height="40" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="1.5"/>
+<text x="344" y="279.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Rent from a spare room</text>
+<rect x="330" y="302" width="290" height="40" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="1.5"/>
+<text x="344" y="327.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A contest prize</text>
+<rect x="330" y="350" width="290" height="40" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="1.5"/>
+<text x="344" y="375.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Lost cash found and kept</text>
+<rect x="330" y="398" width="290" height="40" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="1.5"/>
+<text x="344" y="423.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Scholarship spent on rent</text>
+<rect x="330" y="446" width="290" height="40" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="1.5"/>
+<text x="344" y="471.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Gift card from an employer</text>
+</svg>

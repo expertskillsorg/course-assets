@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 392" role="img" aria-label="A name mismatch before and after the fix">
+<title>A name mismatch before and after the fix</title>
+<rect width="640" height="392" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">One last name, before and after</text></g>
+<rect x="20" y="58" width="600" height="96" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="40" y="92" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Social Security card</text>
+<rect x="518" y="72" width="84" height="24" rx="4" fill="#FFFFFF" stroke="#C4683A" stroke-width="1.5"/>
+<text x="560" y="89" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#C4683A" text-anchor="middle">SAMPLE</text>
+<text x="40" y="128" font-family="'Courier New', monospace" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="start">Clementine Ayers   000-00-1507</text>
+<g id="branch"><path d="M320 154V181H160V199" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M160 208L153.4 197L166.6 197Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="branch"><path d="M320 154V181H480V199" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M480 208L473.4 197L486.6 197Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="branch"><path d="M300 263H331" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M340 263L329 256.4L329 269.6Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="20" y="208" width="280" height="110" rx="12" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+
+<text x="35" y="237" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Before: rejected</text>
+<text x="35" y="261" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Return: Clementine Hobbs</text>
+<text x="35" y="281" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">First four letters sent: HOBB</text>
+<text x="35" y="301" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">On record for the number: AYER</text>
+<rect x="340" y="208" width="280" height="110" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+
+<text x="355" y="237" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">After: accepted</text>
+<text x="355" y="261" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Return: Clementine Ayers</text>
+<text x="355" y="281" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">First four letters sent: AYER</text>
+<text x="355" y="301" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">On record for the number: AYER</text>
+<g id="note"><text x="20" y="347" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">She married in October and has not told the Social Security Administration yet. After it</text><text x="20" y="367" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">updates her record, the next return can use Hobbs.</text></g>
+</svg>

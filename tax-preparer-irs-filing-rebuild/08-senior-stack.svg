@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 482" role="img" aria-label="Three layers for a 70-year-old">
+<title>Three layers for a 70-year-old</title>
+<rect width="640" height="482" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Three layers for a 70-year-old</text></g>
+<g id="badge-tax-year"><rect x="236.3" y="54" width="167.4" height="36" rx="18" fill="#1E2A8E"/><rect x="251.3" y="64" width="20" height="18" rx="3" fill="none" stroke="#D4AF37" stroke-width="2"/><path d="M251.28448 70H271.28448000000003M256.28448000000003 61v5M266.28448000000003 61v5" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="280.3" y="77.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Tax year 2026</text></g>
+<rect x="70" y="210" width="220" height="190" rx="0" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="180" y="311" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="middle">16,100</text>
+<text x="314" y="302" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Regular standard deduction</text>
+<text x="314" y="322" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Form 1040, line 12e</text>
+<rect x="70" y="185.8" width="220" height="24.2" rx="0" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="180" y="203.9" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="middle">2,050</text>
+<text x="314" y="194.9" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Added amount, age 65 or older</text>
+<text x="314" y="214.9" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Form 1040, line 12e</text>
+<rect x="70" y="122.1" width="220" height="63.7" rx="0" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="180" y="160" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="middle">5,400</text>
+<text x="314" y="151" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Senior deduction</text>
+<text x="314" y="171" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Form 1040, line 13a</text>
+<text x="180" y="428" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">23,550 together</text>
+
+<g id="note"><text x="20" y="459" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Hester Colquitt, single, modified AGI $85,000. The age amount is inside line 12e.</text></g>
+</svg>

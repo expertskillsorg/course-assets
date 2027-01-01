@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 514" role="img" aria-label="Marital status on December 31 for three couples">
+<title>Marital status on December 31 for three couples</title>
+<rect width="640" height="514" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">One photo, taken on December 31, 2026</text></g>
+<text x="20" y="78" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">January</text>
+<text x="430" y="78" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#C4683A" text-anchor="middle">December 31</text>
+<rect x="20" y="102" width="600" height="112" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="36" y="130" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Celeste and Grady</text>
+<text x="36" y="200" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Lived apart from April. Decree final January 6, 2027</text>
+<rect x="36" y="146" width="430.1" height="24" rx="3" fill="#1E2A8E"/>
+<rect x="517" y="144.5" width="78" height="27" rx="13.5" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1.5"/><text x="556" y="163.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Married</text>
+<rect x="20" y="226" width="600" height="112" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="36" y="254" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Priya and Tomas</text>
+<text x="36" y="324" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Wedding on December 31, 2026</text>
+<rect x="36" y="270" width="389.1" height="24" rx="3" fill="#C5CBD8"/>
+<rect x="425.1" y="270" width="41" height="24" rx="3" fill="#1E2A8E"/>
+<rect x="517" y="268.5" width="78" height="27" rx="13.5" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1.5"/><text x="556" y="287.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Married</text>
+<rect x="20" y="350" width="600" height="112" rx="12" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="36" y="378" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Judit and Bram</text>
+<text x="36" y="448" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Decree final December 30, 2026</text>
+<rect x="36" y="394" width="387.4" height="24" rx="3" fill="#1E2A8E"/>
+<rect x="423.4" y="394" width="42.7" height="24" rx="3" fill="#C5CBD8"/>
+<rect x="506.1" y="392.5" width="99.9" height="27" rx="13.5" fill="#3E9B6B" stroke="#3E9B6B" stroke-width="1.5"/><text x="556" y="411.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Unmarried</text>
+<path d="M430 96V466" fill="none" stroke="#C4683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<rect x="36" y="480" width="22" height="16" rx="3" fill="#1E2A8E"/>
+<text x="66" y="494" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Legally married</text>
+<rect x="206" y="480" width="22" height="16" rx="3" fill="#C5CBD8"/>
+<text x="236" y="494" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Not married</text>
+</svg>

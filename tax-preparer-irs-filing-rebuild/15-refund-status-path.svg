@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 554" role="img" aria-label="Four refund stages from accepted to sent">
+<title>Four refund stages from accepted to sent</title>
+<rect width="640" height="554" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">From accepted to sent</text></g>
+<rect x="20" y="58" width="600" height="90" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<circle cx="49" cy="103" r="16" fill="#1E2A8E"/><text x="49" y="109" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="81" y="87" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Accepted</text>
+<text x="81" y="111" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">The return passed the first checks. The refund tool usually shows it within 24</text>
+<text x="81" y="131" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">hours.</text>
+<g id="branch"><path d="M320 148V173" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 182L313.4 171L326.6 171Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="20" y="182" width="600" height="90" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<circle cx="49" cy="227" r="16" fill="#D4AF37"/><text x="49" y="233" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">2</text>
+<text x="81" y="211" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Being processed</text>
+<text x="81" y="235" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">The IRS checks the return. A review, a correction, or a credit hold can add</text>
+<text x="81" y="255" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">time here.</text>
+<g id="branch"><path d="M320 272V297" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 306L313.4 295L326.6 295Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="20" y="306" width="600" height="70" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<circle cx="49" cy="341" r="16" fill="#1E2A8E"/><text x="49" y="347" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="81" y="335" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Approved</text>
+<text x="81" y="359" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">The refund tool now shows a date for this client.</text>
+<g id="branch"><path d="M320 376V401" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 410L313.4 399L326.6 399Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="20" y="410" width="600" height="70" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<circle cx="49" cy="445" r="16" fill="#3E9B6B"/><text x="49" y="451" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="81" y="439" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Sent</text>
+<text x="81" y="463" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">The IRS sends the money. The bank then needs time to post it.</text>
+<g id="note"><text x="20" y="509" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Refunds with the Earned Income Credit or the additional child tax credit wait at step 2</text><text x="20" y="529" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">until at least mid-February, for the whole refund.</text></g>
+</svg>

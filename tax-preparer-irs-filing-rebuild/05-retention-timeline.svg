@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-label="Bars showing how long each kind of record is kept">
+<title>Bars showing how long each kind of record is kept</title>
+<rect width="640" height="440" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">How long to keep a tax record</text></g>
+<path d="M226 82V352" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="226" y="74" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">0</text>
+<path d="M264 82V352" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="264" y="74" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">1</text>
+<path d="M302 82V352" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="302" y="74" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">2</text>
+<path d="M340 82V352" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="340" y="74" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">3</text>
+<path d="M378 82V352" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="378" y="74" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">4</text>
+<path d="M416 82V352" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="416" y="74" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">5</text>
+<path d="M454 82V352" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="454" y="74" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">6</text>
+<path d="M492 82V352" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="492" y="74" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">7</text>
+<text x="20" y="74" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Years</text>
+<rect x="344" y="96" width="66.1" height="26" rx="0" fill="#FFFFFF"/>
+<text x="20" y="114.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Most return records</text>
+<rect x="226" y="93" width="114" height="32" rx="4" fill="#1E2A8E"/>
+<text x="348" y="115" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">3 years</text>
+<rect x="382" y="150" width="129.9" height="26" rx="0" fill="#FFFFFF"/>
+<text x="20" y="168.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Employment tax</text>
+<rect x="226" y="147" width="152" height="32" rx="4" fill="#3E9B6B"/>
+<text x="386" y="169" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">4 years or more</text>
+<rect x="458" y="204" width="66.1" height="26" rx="0" fill="#FFFFFF"/>
+<text x="20" y="212.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Large unreported</text><text x="20" y="232.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">income</text>
+<rect x="226" y="201" width="228" height="32" rx="4" fill="#D4AF37"/>
+<text x="462" y="223" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">6 years</text>
+<rect x="496" y="258" width="66.1" height="26" rx="0" fill="#FFFFFF"/>
+<text x="20" y="266.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Worthless stock, bad</text><text x="20" y="286.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">debt</text>
+<rect x="226" y="255" width="266" height="32" rx="4" fill="#C4683A"/>
+<text x="500" y="277" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">7 years</text>
+<rect x="501" y="312" width="103.3" height="26" rx="0" fill="#FFFFFF"/>
+<text x="20" y="330.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">No return, or fraud</text>
+<path d="M226 309H481l16 16l-16 16H226Z" fill="#C0392B" />
+<text x="505" y="331" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">No end date</text>
+<g id="note"><text x="20" y="375" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Most periods run from filing, and an early return counts as filed on the due date. Property</text><text x="20" y="395" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">records run longer. Source: irs.gov, &quot;How long should I keep records?&quot; State periods may</text><text x="20" y="415" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">be longer.</text></g>
+</svg>

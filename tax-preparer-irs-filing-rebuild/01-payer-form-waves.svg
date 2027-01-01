@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 436" role="img" aria-label="Four waves of payer forms through the season">
+<title>Four waves of payer forms through the season</title>
+<rect width="640" height="436" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Payer forms arrive in waves</text></g>
+<rect x="20" y="58" width="450" height="70" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<rect x="20" y="58" width="92" height="70" rx="12" fill="#1E2A8E"/>
+<rect x="98" y="58" width="14" height="70" rx="0" fill="#1E2A8E"/>
+<text x="66" y="99" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Wave 1</text>
+<text x="128" y="88" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Wage and bank forms</text>
+<text x="128" y="112" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Around the end of January</text>
+<rect x="70" y="142" width="450" height="70" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<rect x="70" y="142" width="92" height="70" rx="12" fill="#1E2A8E"/>
+<rect x="148" y="142" width="14" height="70" rx="0" fill="#1E2A8E"/>
+<text x="116" y="183" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Wave 2</text>
+<text x="178" y="172" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Broker statements</text>
+<text x="178" y="196" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Often from mid-February</text>
+<rect x="120" y="226" width="450" height="70" rx="12" fill="#FFFFFF" stroke="#D4AF37" stroke-width="2.5"/>
+<rect x="120" y="226" width="92" height="70" rx="12" fill="#D4AF37"/>
+<rect x="198" y="226" width="14" height="70" rx="0" fill="#D4AF37"/>
+<text x="166" y="267" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Wave 3</text>
+<text x="228" y="256" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Corrected forms</text>
+<text x="228" y="280" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Any time after the first version</text>
+<rect x="170" y="310" width="450" height="70" rx="12" fill="#FFFFFF" stroke="#C4683A" stroke-width="2.5"/>
+<rect x="170" y="310" width="92" height="70" rx="12" fill="#C4683A"/>
+<rect x="248" y="310" width="14" height="70" rx="0" fill="#C4683A"/>
+<text x="216" y="351" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Wave 4</text>
+<text x="278" y="340" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Partnership and trust forms</text>
+<text x="278" y="364" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Often March or later</text>
+<g id="note"><text x="20" y="411" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">General pattern, not legal due dates. Check the current IRS instructions for each form.</text></g>
+</svg>

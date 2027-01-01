@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 358" role="img" aria-label="Children aged 16, 17, and 18 sorted to the right credit">
+<title>Children aged 16, 17, and 18 sorted to the right credit</title>
+<rect width="640" height="358" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Age on December 31, 2026 picks the credit</text></g>
+<rect x="20" y="66" width="192" height="214" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<circle cx="116" cy="116" r="34" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="3"/>
+<text x="116" y="126" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#141B5C" text-anchor="middle">16</text>
+<text x="116" y="172" font-family="Arial, sans-serif" font-size="16" fill="#374151" text-anchor="middle">Under 17</text>
+<text x="116" y="212.1" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">Child tax credit</text>
+<text x="116" y="258" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">Up to $2,200</text>
+<rect x="224" y="66" width="192" height="214" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<circle cx="320" cy="116" r="34" fill="#FFFFFF" stroke="#D4AF37" stroke-width="3"/>
+<text x="320" y="126" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#141B5C" text-anchor="middle">17</text>
+<text x="320" y="172" font-family="Arial, sans-serif" font-size="16" fill="#374151" text-anchor="middle">Not under 17</text>
+<text x="320" y="201.6" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">Credit for other</text><text x="320" y="222.6" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">dependents</text>
+<text x="320" y="258" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">Up to $500</text>
+<rect x="428" y="66" width="192" height="214" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<circle cx="524" cy="116" r="34" fill="#FFFFFF" stroke="#D4AF37" stroke-width="3"/>
+<text x="524" y="126" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#141B5C" text-anchor="middle">18</text>
+<text x="524" y="172" font-family="Arial, sans-serif" font-size="16" fill="#374151" text-anchor="middle">Not under 17</text>
+<text x="524" y="201.6" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">Credit for other</text><text x="524" y="222.6" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">dependents</text>
+<text x="524" y="258" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">Up to $500</text>
+<path d="M218 54V292" fill="none" stroke="#C4683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<g id="note"><text x="20" y="315" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Tax year 2026. Each child must also be a dependent who passes the citizenship and</text><text x="20" y="335" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">number tests. Check next year: Schedule 8812 instructions.</text></g>
+</svg>

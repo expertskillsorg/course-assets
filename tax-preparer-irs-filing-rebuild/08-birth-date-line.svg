@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 298" role="img" aria-label="The birth date cutoff">
+<title>The birth date cutoff</title>
+<rect width="640" height="298" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The birth date cutoff</text></g>
+<g id="badge-tax-year"><rect x="236.3" y="54" width="167.4" height="36" rx="18" fill="#1E2A8E"/><rect x="251.3" y="64" width="20" height="18" rx="3" fill="none" stroke="#D4AF37" stroke-width="2"/><path d="M251.28448 70H271.28448000000003M256.28448000000003 61v5M266.28448000000003 61v5" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="280.3" y="77.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Tax year 2026</text></g>
+<path d="M40 180H316" fill="none" stroke="#3E9B6B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M324 180H600" fill="none" stroke="#C4683A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 134V226" fill="none" stroke="#111827" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="210" cy="180" r="11" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="3"/>
+<circle cx="430" cy="180" r="11" fill="#C4683A" stroke="#FFFFFF" stroke-width="3"/>
+<text x="210" y="156" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">January 1, 1962</text>
+<text x="430" y="156" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">January 2, 1962</text>
+<text x="180" y="126" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#3E9B6B" text-anchor="middle">Passes the age test</text>
+<text x="460" y="126" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#C4683A" text-anchor="middle">Too young for 2026</text>
+<text x="190" y="214" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">and every earlier date</text>
+<text x="450" y="214" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">and every later date</text>
+
+<g id="note"><text x="20" y="255" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">The printed test is &quot;born before January 2, 1962.&quot; Form 1040, line 12d, uses the same</text><text x="20" y="275" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">date.</text></g>
+</svg>

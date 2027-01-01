@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 598" role="img" aria-label="Phishing email with five warning signs">
+<title>Phishing email with five warning signs</title>
+<rect width="640" height="598" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">A fake new client: five warning signs</text></g>
+<rect x="20" y="56" width="600" height="330" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2"/>
+<path d="M20 102V68a12 12 0 0 1 12 -12H608a12 12 0 0 1 12 12V102Z" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="36" y="86" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Inbox</text>
+<rect x="526" y="68" width="78" height="22" rx="4" fill="#FFFFFF" stroke="#C4683A" stroke-width="1.5"/>
+<text x="565" y="84" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#C4683A" text-anchor="middle">SAMPLE</text>
+<text x="38" y="132" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">From: Nils Farrow &lt;n.farrow.1099@example.com&gt;</text>
+<circle cx="594" cy="127" r="15" fill="#C0392B" stroke="#FFFFFF" stroke-width="2"/><text x="594" y="133" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="38" y="168" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Subject: URGENT new client, must file today</text>
+<circle cx="594" cy="163" r="15" fill="#C0392B" stroke="#FFFFFF" stroke-width="2"/><text x="594" y="169" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<path d="M20 188H620" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="38" y="218" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Dear Tax Preparer,</text>
+<circle cx="594" cy="213" r="15" fill="#C0392B" stroke="#FFFFFF" stroke-width="2"/><text x="594" y="219" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="38" y="244" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">My old preparer quit. All my tax papers are attached.</text>
+<rect x="38" y="256" width="270" height="42" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="2"/>
+<text x="52" y="283" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Tax_Papers_2026.zip</text>
+<circle cx="594" cy="277" r="15" fill="#C0392B" stroke="#FFFFFF" stroke-width="2"/><text x="594" y="283" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="38" y="330" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">If it won't open, sign in here with your email</text>
+<text x="38" y="352" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">password to unlock it.</text>
+<circle cx="594" cy="336" r="15" fill="#C0392B" stroke="#FFFFFF" stroke-width="2"/><text x="594" y="342" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<circle cx="36" cy="416" r="15" fill="#C0392B" stroke="#FFFFFF" stroke-width="2"/><text x="36" y="422" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="60" y="422" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">An address you don't know, with odd numbers in it</text>
+<circle cx="36" cy="452" r="15" fill="#C0392B" stroke="#FFFFFF" stroke-width="2"/><text x="36" y="458" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="60" y="458" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Pressure to act today</text>
+<circle cx="36" cy="488" r="15" fill="#C0392B" stroke="#FFFFFF" stroke-width="2"/><text x="36" y="494" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="60" y="494" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">No name: it was sent to many preparers</text>
+<circle cx="36" cy="524" r="15" fill="#C0392B" stroke="#FFFFFF" stroke-width="2"/><text x="36" y="530" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="60" y="530" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">An attachment from a stranger</text>
+<circle cx="36" cy="560" r="15" fill="#C0392B" stroke="#FFFFFF" stroke-width="2"/><text x="36" y="566" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="60" y="566" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A request for your password</text>
+</svg>

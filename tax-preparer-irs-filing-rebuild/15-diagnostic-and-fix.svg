@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 368" role="img" aria-label="A diagnostic message with a wrong and a right fix">
+<title>A diagnostic message with a wrong and a right fix</title>
+<rect width="640" height="368" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">One software message and its fix</text></g>
+<rect x="20" y="58" width="600" height="112" rx="12" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<circle cx="48" cy="88" r="11" fill="#C0392B"/><path d="M44 84l8 8M52 84l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="94" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Message: must be fixed before e-file</text>
+<text x="36" y="141.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Form 8867, line 11, has no answer. The child tax credit is claimed.</text>
+<rect x="20" y="204" width="292" height="110" rx="12" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+
+<text x="35" y="243" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Wrong fix</text>
+<text x="35" y="267" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Click &quot;Yes&quot; to make the message go</text>
+<text x="35" y="287" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">away.</text>
+<rect x="328" y="204" width="292" height="110" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+
+<text x="343" y="233" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Right fix</text>
+<text x="343" y="257" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Open the interview note, find the</text>
+<text x="343" y="277" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">answer about where the child lived,</text>
+<text x="343" y="297" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">then enter it. No note? Ask the client.</text>
+<g id="branch"><path d="M320 170V187H166V195" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M166 204L159.4 193L172.6 193Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="branch"><path d="M320 170V187H474V195" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M474 204L467.4 193L480.6 193Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="note"><text x="20" y="343" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">The message tells you a line is empty. Only the file tells you what belongs there.</text></g>
+</svg>

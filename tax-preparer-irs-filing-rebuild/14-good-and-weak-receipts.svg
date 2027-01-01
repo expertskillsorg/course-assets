@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 448" role="img" aria-label="A good receipt beside a weak one">
+<title>A good receipt beside a weak one</title>
+<rect width="640" height="448" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">A good receipt and a weak one</text></g>
+<path d="M20 58H312V340L292 346L272 334L252 346L232 334L212 346L192 334L172 346L152 334L132 346L112 334L92 346L72 334L52 346L32 334L20 340Z" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="166" y="92" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Corner Lantern Cafe</text>
+<text x="38" y="128" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Date: May 14, 2026</text>
+<text x="38" y="156" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">2 lunches: $32.00</text>
+<text x="38" y="184" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Paid: business card</text>
+<text x="38" y="212" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Handwritten on the back:</text>
+<text x="38" y="240" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">R. Dube, Fern Alley Books,</text>
+<text x="38" y="268" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">new logo project</text>
+<rect x="20" y="362" width="292" height="66" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<circle cx="48" cy="395" r="12.100000000000001" fill="#3E9B6B"/><path d="M42.5 395.55l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="390.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Amount, date, place, person,</text><text x="70" y="411.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">and purpose</text>
+<path d="M328 58H620V340L600 346L580 334L560 346L540 334L520 346L500 334L480 346L460 334L440 346L420 334L400 346L380 334L360 346L340 334L328 340Z" fill="#FFFFFF" stroke="#C4683A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="474" y="92" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Card statement line</text>
+<text x="346" y="128" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">05/14  CRNR LNTRN</text>
+<text x="346" y="156" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">$32.00</text>
+<text x="346" y="184" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start"></text>
+<text x="346" y="212" font-family="Arial, sans-serif" font-size="16" fill="#C0392B" text-anchor="start">? Who was there</text>
+<text x="346" y="240" font-family="Arial, sans-serif" font-size="16" fill="#C0392B" text-anchor="start">? What was bought</text>
+<text x="346" y="268" font-family="Arial, sans-serif" font-size="16" fill="#C0392B" text-anchor="start">? Why it was business</text>
+<rect x="328" y="362" width="292" height="66" rx="12" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.5"/>
+<circle cx="356" cy="395" r="12.100000000000001" fill="#C0392B"/><path d="M351.6 390.6l8.8 8.8M360.4 390.6l-8.8 8.8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="378" y="390.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Shows a payment, not a</text><text x="378" y="411.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">business purpose</text>
+</svg>

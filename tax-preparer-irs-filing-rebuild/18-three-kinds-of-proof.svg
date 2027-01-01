@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 342" role="img" aria-label="Three kinds of sign-in proof">
+<title>Three kinds of sign-in proof</title>
+<rect width="640" height="342" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Three kinds of proof</text></g>
+<rect x="20" y="56" width="192" height="182" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<rect x="72" y="88" width="88" height="28" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/><circle cx="88" cy="102" r="4" fill="#1E2A8E"/><circle cx="102" cy="102" r="4" fill="#1E2A8E"/><circle cx="116" cy="102" r="4" fill="#1E2A8E"/><circle cx="130" cy="102" r="4" fill="#1E2A8E"/><circle cx="144" cy="102" r="4" fill="#1E2A8E"/>
+<text x="116" y="170.1" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Something you know</text>
+<text x="116" y="201.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Password or</text><text x="116" y="220.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">passphrase</text>
+<rect x="224" y="56" width="192" height="182" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<rect x="304" y="74" width="32" height="56" rx="6" fill="#141B5C"/><rect x="308" y="81" width="24" height="40" rx="2" fill="#E8EAF6"/><circle cx="320" cy="126" r="2.5" fill="#FFFFFF"/>
+<text x="320" y="170.1" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Something you have</text>
+<text x="320" y="201.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Your phone or a security</text><text x="320" y="220.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">key</text>
+<rect x="428" y="56" width="192" height="182" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M516 112v-4a8 8 0 0 1 16 0v8" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M509 112v-7.5a15 15 0 0 1 30 0v11.5" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M502 112v-11a22 22 0 0 1 44 0v15" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="524" y="170.1" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Something you are</text>
+<text x="524" y="211.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Fingerprint or face</text>
+<g id="card"><rect x="20" y="254" width="600" height="68" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/><text x="38" y="284" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Multi-factor means at least two different kinds</text><text x="38" y="304" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Two passwords are still one kind: something you know.</text></g>
+</svg>

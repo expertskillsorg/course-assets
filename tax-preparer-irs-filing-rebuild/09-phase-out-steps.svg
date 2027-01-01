@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 580" role="img" aria-label="Four steps of the child tax credit phase-out at 207,400 dollars">
+<title>Four steps of the child tax credit phase-out at 207,400 dollars</title>
+<rect width="640" height="580" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Phase-out at $207,400, two children</text></g>
+<rect x="20" y="62" width="600" height="66" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<circle cx="54" cy="95" r="17" fill="#1E2A8E"/>
+<text x="54" y="101" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="88" y="90" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Find the excess</text>
+<text x="88" y="113" font-family="Arial, sans-serif" font-size="16" fill="#374151" text-anchor="start">207,400 - 200,000</text>
+<text x="602" y="102" font-family="'Courier New', monospace" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="end">7,400</text>
+<rect x="20" y="136" width="600" height="66" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<circle cx="54" cy="169" r="17" fill="#1E2A8E"/>
+<text x="54" y="175" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="88" y="164" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Round up to the next $1,000</text>
+<text x="88" y="187" font-family="Arial, sans-serif" font-size="16" fill="#374151" text-anchor="start">7,400 becomes</text>
+<text x="602" y="176" font-family="'Courier New', monospace" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="end">8,000</text>
+<rect x="20" y="210" width="600" height="66" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<circle cx="54" cy="243" r="17" fill="#1E2A8E"/>
+<text x="54" y="249" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="88" y="238" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Count the steps</text>
+<text x="88" y="261" font-family="Arial, sans-serif" font-size="16" fill="#374151" text-anchor="start">8,000 / 1,000</text>
+<text x="602" y="250" font-family="'Courier New', monospace" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="end">8</text>
+<rect x="20" y="284" width="600" height="66" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<circle cx="54" cy="317" r="17" fill="#1E2A8E"/>
+<text x="54" y="323" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="88" y="312" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Multiply by $50</text>
+<text x="88" y="335" font-family="Arial, sans-serif" font-size="16" fill="#374151" text-anchor="start">8 x 50</text>
+<text x="602" y="324" font-family="'Courier New', monospace" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="end">400</text>
+<g id="ladder"><rect x="20" y="366" width="600" height="50" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/><text x="82" y="397.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Credit before phase-out, 2 x $2,200</text><text x="604" y="397" font-family="'Courier New', monospace" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="end">4,400</text><rect x="20" y="424" width="600" height="50" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/><circle cx="52" cy="449" r="14" fill="#1E2A8E"/><path d="M-6 0H6" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(52 449)"/><text x="82" y="455.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Reduction</text><text x="604" y="455" font-family="'Courier New', monospace" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="end">400</text><rect x="20" y="482" width="600" height="50" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/><rect x="20" y="490" width="7" height="34" rx="0" fill="#3E9B6B"/><circle cx="52" cy="507" r="14" fill="#3E9B6B"/><path d="M-6 -3.5H6M-6 3.5H6" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(52 507)"/><text x="82" y="513.1" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Credit after phase-out</text><text x="604" y="513" font-family="'Courier New', monospace" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="end">4,000</text></g>
+<g id="note"><text x="20" y="557" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Tax year 2026, single parent. Check next year: Schedule 8812, lines 9 to 12.</text></g>
+</svg>

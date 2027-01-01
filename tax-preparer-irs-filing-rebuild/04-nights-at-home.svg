@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 522" role="img" aria-label="House calendar counting nights at home">
+<title>House calendar counting nights at home</title>
+<rect width="640" height="522" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Mateo's nights at his aunt's home, 2026</text></g>
+<path d="M50 138L320 54L590 138" fill="#1E2A8E" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="60" y="138" width="520" height="268" rx="3" fill="#E8EAF6" stroke="#141B5C" stroke-width="2.5"/>
+<rect x="84" y="154" width="110" height="70" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="139" y="177" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Jan</text>
+<text x="139" y="209" font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#374151" text-anchor="middle">0</text>
+<rect x="204" y="154" width="110" height="70" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="259" y="177" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Feb</text>
+<text x="259" y="209" font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#374151" text-anchor="middle">0</text>
+<rect x="324" y="154" width="110" height="70" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="379" y="177" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Mar</text>
+<text x="379" y="209" font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#374151" text-anchor="middle">0</text>
+<rect x="444" y="154" width="110" height="70" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="499" y="177" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Apr</text>
+<text x="499" y="209" font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#374151" text-anchor="middle">0</text>
+<rect x="84" y="234" width="110" height="70" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="139" y="257" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">May</text>
+<text x="139" y="289" font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#1E2A8E" text-anchor="middle">31</text>
+<rect x="204" y="234" width="110" height="70" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="259" y="257" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Jun</text>
+<text x="259" y="289" font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#1E2A8E" text-anchor="middle">30</text>
+<rect x="324" y="234" width="110" height="70" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="379" y="257" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Jul</text>
+<text x="379" y="289" font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#1E2A8E" text-anchor="middle">31</text>
+<rect x="444" y="234" width="110" height="70" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="499" y="257" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Aug</text>
+<text x="499" y="289" font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#1E2A8E" text-anchor="middle">31</text>
+<rect x="84" y="314" width="110" height="70" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="139" y="337" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Sep</text>
+<text x="139" y="369" font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#1E2A8E" text-anchor="middle">30</text>
+<rect x="204" y="314" width="110" height="70" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="259" y="337" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Oct</text>
+<text x="259" y="369" font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#1E2A8E" text-anchor="middle">31</text>
+<rect x="324" y="314" width="110" height="70" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="379" y="337" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Nov</text>
+<text x="379" y="369" font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#1E2A8E" text-anchor="middle">30</text>
+<rect x="444" y="314" width="110" height="70" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="499" y="337" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Dec</text>
+<text x="499" y="369" font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#1E2A8E" text-anchor="middle">31</text>
+<text x="320" y="116" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Moved in May 1</text>
+<rect x="20" y="430" width="600" height="42" rx="6" fill="#C5CBD8"/>
+<rect x="20" y="430" width="402.7" height="42" rx="6" fill="#3E9B6B"/>
+<text x="168" y="457" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">245 nights with his aunt</text>
+<text x="521.4" y="457" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">120 before</text>
+<path d="M320 423V482" fill="none" stroke="#111827" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="320" y="502" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Half of 365 is 182.5, so 183 nights is enough</text>
+</svg>

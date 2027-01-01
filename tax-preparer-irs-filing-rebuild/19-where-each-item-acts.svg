@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 626" role="img" aria-label="Where adjustments, deductions, and credits act">
+<title>Where adjustments, deductions, and credits act</title>
+<rect width="640" height="626" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Where each kind of item does its work</text></g>
+<rect x="20" y="56" width="250" height="50" rx="10" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="145" y="87" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Total income</text>
+<path d="M145 106V148" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M145 156l-7 -11h14Z" fill="#1E2A8E" />
+<g id="flow"><circle cx="352" cy="131" r="4.5" fill="#D4AF37"/><path d="M352 131H156" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M147 131L158 137.6L158 124.4Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="354" y="100" width="266" height="62" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="370" y="125" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Adjustment</text>
+<text x="370" y="148" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Student loan interest</text>
+<rect x="20" y="156" width="250" height="50" rx="10" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="145" y="187" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Adjusted gross income</text>
+<path d="M145 206V248" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M145 256l-7 -11h14Z" fill="#1E2A8E" />
+<g id="flow"><circle cx="352" cy="231" r="4.5" fill="#D4AF37"/><path d="M352 231H156" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M147 231L158 237.6L158 224.4Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="354" y="200" width="266" height="62" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="370" y="225" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Deduction</text>
+<text x="370" y="248" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Standard, or Schedule A</text>
+<rect x="20" y="256" width="250" height="50" rx="10" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="145" y="287" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Taxable income</text>
+<path d="M145 306V348" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M145 356l-7 -11h14Z" fill="#1E2A8E" />
+<rect x="20" y="356" width="250" height="50" rx="10" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="145" y="387" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Tax</text>
+<path d="M145 406V448" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M145 456l-7 -11h14Z" fill="#1E2A8E" />
+<g id="flow"><circle cx="352" cy="431" r="4.5" fill="#D4AF37"/><path d="M352 431H156" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M147 431L158 437.6L158 424.4Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="354" y="400" width="266" height="62" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="370" y="425" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Nonrefundable credit</text>
+<text x="370" y="448" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Child tax credit, line 19</text>
+<rect x="20" y="456" width="250" height="50" rx="10" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="145" y="487" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Total tax</text>
+<path d="M145 506V548" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M145 556l-7 -11h14Z" fill="#1E2A8E" />
+<g id="flow"><circle cx="352" cy="531" r="4.5" fill="#D4AF37"/><path d="M352 531H156" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M147 531L158 537.6L158 524.4Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="354" y="500" width="266" height="62" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="370" y="525" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Payments</text>
+<text x="370" y="548" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Withholding, refundable credits</text>
+<rect x="20" y="556" width="250" height="50" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="145" y="587" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Refund or balance due</text>
+</svg>

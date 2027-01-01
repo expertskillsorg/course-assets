@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 534" role="img" aria-label="Simplified Form 8332 with its parts labeled">
+<title>Simplified Form 8332 with its parts labeled</title>
+<rect width="700" height="534" fill="#FFFFFF"/>
+<g id="title"><text x="350" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Form 8332, and who fills in each part</text></g>
+<rect x="20" y="54" width="430" height="460" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<path d="M20 98V64a10 10 0 0 1 10 -10H440a10 10 0 0 1 10 10V98Z" fill="#1E2A8E" />
+<text x="36" y="82" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">Form 8332 (Rev. December 2025)</text>
+
+<path d="M20 98H450" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="38" y="124" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Name of noncustodial parent</text>
+<text x="38" y="150" font-family="Arial, sans-serif" font-size="16" fill="#1E2A8E" text-anchor="start">Curtis Sato, 000-00-4502</text>
+<rect x="486" y="99.5" width="196" height="71" rx="8" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.8"/>
+<text x="496" y="121.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">The parent who will claim</text><text x="496" y="140.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">the child, with that</text><text x="496" y="159.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">parent's own number</text>
+<path d="M452 135H484" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="21" y="172" width="428" height="138" rx="0" fill="#FBF6E3"/><rect x="21" y="172" width="6" height="138" rx="0" fill="#D4AF37"/>
+<path d="M20 172H450" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="38" y="198" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Part I: release for the current year</text>
+<text x="38" y="224" font-family="Arial, sans-serif" font-size="16" fill="#1E2A8E" text-anchor="start">Noelle Sato, tax year 2026</text>
+<text x="38" y="268" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#1E2A8E" text-anchor="start">Ingrid Sato</text>
+<path d="M38 276H290M310 276H430" fill="none" stroke="#111827" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="38" y="295" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Signature of custodial parent</text>
+<text x="310" y="268" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#1E2A8E" text-anchor="start">02/03/2027</text>
+<text x="310" y="295" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Date</text>
+<rect x="486" y="205.5" width="196" height="71" rx="8" fill="#FBF6E3" stroke="#D4AF37" stroke-width="1.8"/>
+<text x="496" y="227.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Filled in and signed by the</text><text x="496" y="246.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">custodial parent, Ingrid,</text><text x="496" y="265.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">for 2026 only</text>
+<path d="M452 241H484" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M20 310H450" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="38" y="336" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Part II: release for future years</text>
+<text x="38" y="362" font-family="Arial, sans-serif" font-size="16" font-style="italic" fill="#374151" text-anchor="start">Left blank</text>
+<rect x="486" y="328" width="196" height="52" rx="8" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.8"/>
+<text x="496" y="349.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Used only to release later</text><text x="496" y="368.9" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">years. List the years</text>
+<path d="M452 354H484" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M20 398H450" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="38" y="424" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Part III: take back a release for future years</text>
+<text x="38" y="450" font-family="Arial, sans-serif" font-size="16" font-style="italic" fill="#374151" text-anchor="start">Left blank</text>
+<rect x="486" y="406.5" width="196" height="71" rx="8" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.8"/>
+<text x="496" y="428.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Used later, to cancel a</text><text x="496" y="447.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">release. It starts the year</text><text x="496" y="466.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">after notice is given</text>
+<path d="M452 442H484" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20 486H450" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="36" y="505" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Simplified for practice. SAMPLE names and numbers</text>
+</svg>

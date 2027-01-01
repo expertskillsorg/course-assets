@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" role="img" aria-label="Filing status in the years after a spouse dies">
+<title>Filing status in the years after a spouse dies</title>
+<rect width="640" height="500" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Samuel: Ruth died in September 2025</text></g>
+<path d="M64 96V390" fill="none" stroke="#C5CBD8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="64" cy="96" r="31" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="3"/>
+<text x="64" y="102" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">2025</text>
+<rect x="112" y="56" width="508" height="82" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="130" y="80" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Year of death</text>
+<text x="130" y="103" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Married filing jointly</text>
+<text x="130" y="125" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Last joint return with Ruth</text>
+<circle cx="64" cy="194" r="31" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="3"/>
+<text x="64" y="200" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">2026</text>
+<rect x="112" y="154" width="508" height="82" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="130" y="178" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">First year after</text>
+<text x="130" y="201" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Qualifying surviving spouse</text>
+<text x="130" y="223" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Ada, 8, at home all year</text>
+<circle cx="64" cy="292" r="31" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="3"/>
+<text x="64" y="298" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">2027</text>
+<rect x="112" y="252" width="508" height="82" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="130" y="276" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Second year after</text>
+<text x="130" y="299" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Qualifying surviving spouse</text>
+<text x="130" y="321" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Same tests, checked again</text>
+<circle cx="64" cy="390" r="31" fill="#D4AF37" stroke="#FFFFFF" stroke-width="3"/>
+<text x="64" y="396" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">2028</text>
+<rect x="112" y="350" width="508" height="82" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="130" y="374" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Third year after</text>
+<text x="130" y="397" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Head of household</text>
+<text x="130" y="419" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Only if its own tests are met; if not, single</text>
+<g id="note"><text x="20" y="461" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">2026 and 2027 use the joint standard deduction and brackets, on a return for Samuel</text><text x="20" y="481" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">alone. Any remarriage changes the answer.</text></g>
+</svg>

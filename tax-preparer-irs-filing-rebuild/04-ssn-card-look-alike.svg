@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 574" role="img" aria-label="Social Security card look-alike with three parts to check">
+<title>Social Security card look-alike with three parts to check</title>
+<rect width="640" height="574" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Read three things on the card</text></g>
+<rect x="110" y="58" width="420" height="232" rx="16" fill="#F3F6FB" stroke="#1E2A8E" stroke-width="3"/>
+<rect x="122" y="70" width="396" height="208" rx="10" fill="none" stroke="#C5CBD8" stroke-width="2"/>
+<text x="140" y="100" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#374151" text-anchor="start">SOCIAL SECURITY CARD LOOK-ALIKE</text>
+<rect x="430" y="82" width="76" height="24" rx="4" fill="#FFFFFF" stroke="#C4683A" stroke-width="1.5"/>
+<text x="468" y="99" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#C4683A" text-anchor="middle">SAMPLE</text>
+<rect x="190" y="120" width="260" height="40" rx="6" fill="#FFFFFF" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="320" y="147" font-family="'Courier New', monospace" font-size="22" font-weight="700" fill="#1E2A8E" text-anchor="middle">000-00-4601</text>
+<rect x="160" y="172" width="320" height="40" rx="6" fill="#FFFFFF" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="320" y="198" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">DELIA R MARCHBANKS</text>
+<rect x="160" y="224" width="320" height="40" rx="6" fill="#FFFFFF" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="320" y="249" font-family="Arial, sans-serif" font-size="15" font-style="italic" fill="#374151" text-anchor="middle">(a work note may be printed here)</text>
+<path d="M78 140H184" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="62" cy="140" r="17" fill="#1E2A8E"/>
+<text x="62" y="146" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<path d="M78 192H154" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="62" cy="192" r="17" fill="#1E2A8E"/>
+<text x="62" y="198" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<path d="M78 244H154" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="62" cy="244" r="17" fill="#1E2A8E"/>
+<text x="62" y="250" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<g id="table"><rect x="20" y="312" width="600" height="242" rx="10" fill="#FFFFFF"/><path d="M20 354V322a10 10 0 0 1 10 -10H610a10 10 0 0 1 10 10V354Z" fill="#1E2A8E" /><text x="34" y="338.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Look at</text><text x="211.8" y="338.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">What to do</text><text x="34" y="382.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">1  Number</text><text x="211.8" y="382.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Copy all nine digits, then read them back</text><rect x="21" y="400" width="598" height="46" rx="0" fill="#F5F7FC"/><path d="M21 400H619" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><text x="34" y="428.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">2  Name</text><text x="211.8" y="428.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Spell it exactly as printed, even after a marriage</text><path d="M21 446H619" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><text x="34" y="474.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">3  Work note</text><text x="211.8" y="474.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;Not Valid for Employment&quot;: some credits are blocked</text><rect x="21" y="492" width="598" height="62" rx="0" fill="#F5F7FC"/><path d="M21 492H619" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><text x="34" y="528.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start"></text><text x="211.8" y="518.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">&quot;Valid for Work Only With DHS Authorization&quot;: good</text><text x="211.8" y="539.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">while that authorization lasts</text><path d="M197.8 354V554" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="20" y="312" width="600" height="242" rx="10" fill="none" stroke="#C5CBD8" stroke-width="1.5"/></g>
+</svg>

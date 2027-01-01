@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" role="img" aria-label="Two timelines showing when the status rule is tested">
+<title>Two timelines showing when the status rule is tested</title>
+<rect width="640" height="470" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The answer is fixed on the first filing date</text></g>
+<text x="20" y="76" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Credit claimed on the first return</text>
+<path d="M40 120H600" fill="none" stroke="#C5CBD8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="130" cy="120" r="10" fill="#C4683A" stroke="#FFFFFF" stroke-width="3"/>
+<text x="130" y="102" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">April</text>
+<text x="130" y="148" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Files, rule not met</text>
+<circle cx="330" cy="120" r="10" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="3"/>
+<text x="330" y="102" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">December</text>
+<text x="330" y="148" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Status changes</text>
+<circle cx="510" cy="120" r="10" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="3"/>
+<text x="510" y="102" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Later</text>
+<text x="510" y="148" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Amends</text>
+<g id="outcome-no"><rect x="20" y="164" width="600" height="52" rx="12" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.5"/><circle cx="45" cy="190" r="11" fill="#C4683A"/><path d="M40 190h10" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><text x="66" y="195.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Refunded part stays lost for that tax year</text></g>
+<text x="20" y="260" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Credit first claimed after the change</text>
+<path d="M40 304H600" fill="none" stroke="#C5CBD8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="130" cy="304" r="10" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="3"/>
+<text x="130" y="286" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">April</text>
+<text x="130" y="332" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Files, no credit claimed</text>
+<circle cx="330" cy="304" r="10" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="3"/>
+<text x="330" y="286" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">December</text>
+<text x="330" y="332" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Status changes</text>
+<circle cx="510" cy="304" r="10" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="3"/>
+<text x="510" y="286" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">Later</text>
+<text x="510" y="332" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">First claims it</text>
+<g id="outcome-pass"><rect x="20" y="348" width="600" height="52" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/><circle cx="45" cy="374" r="11" fill="#3E9B6B"/><path d="M40 374.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><text x="66" y="379.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">The rule is tested on the later date</text></g>
+<g id="note"><text x="20" y="427" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Which road fits a client can turn on immigration law. Send that question to an immigration</text><text x="20" y="447" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">attorney before filing.</text></g>
+</svg>

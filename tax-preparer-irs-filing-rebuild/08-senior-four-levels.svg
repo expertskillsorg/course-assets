@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 432" role="img" aria-label="The senior deduction at four income levels">
+<title>The senior deduction at four income levels</title>
+<rect width="640" height="432" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The senior deduction at four income levels</text></g>
+<g id="badge-tax-year"><rect x="236.3" y="54" width="167.4" height="36" rx="18" fill="#1E2A8E"/><rect x="251.3" y="64" width="20" height="18" rx="3" fill="none" stroke="#D4AF37" stroke-width="2"/><path d="M251.28448 70H271.28448000000003M256.28448000000003 61v5M266.28448000000003 61v5" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="280.3" y="77.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Tax year 2026</text></g>
+<rect x="60" y="146" width="94" height="180" rx="5" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="107" y="136" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">$6,000</text>
+<text x="107" y="352" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="middle">$70,000</text>
+<rect x="202" y="164" width="94" height="162" rx="5" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="249" y="154" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">$5,400</text>
+<text x="249" y="352" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="middle">$85,000</text>
+<rect x="344" y="236" width="94" height="90" rx="5" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="391" y="226" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">$3,000</text>
+<text x="391" y="352" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="middle">$125,000</text>
+
+<text x="533" y="316" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#C4683A" text-anchor="middle">$0</text>
+<text x="533" y="352" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="middle">$175,000</text>
+<path d="M30 326H610" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="320" y="378" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Modified AGI, one eligible person, not a joint return</text>
+
+<g id="note"><text x="20" y="409" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Full at $75,000 or less. Gone at $175,000.</text></g>
+</svg>

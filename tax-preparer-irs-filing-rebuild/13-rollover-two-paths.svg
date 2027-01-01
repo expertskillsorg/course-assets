@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 514" role="img" aria-label="Direct rollover and 60-day rollover compared">
+<title>Direct rollover and 60-day rollover compared</title>
+<rect width="640" height="514" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Moving $50,000 out of a workplace plan</text></g>
+<rect x="20" y="58" width="290" height="44" rx="10" fill="#3E9B6B"/>
+<text x="165" y="86" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Direct rollover</text>
+<rect x="20" y="122" width="290" height="92" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="165" y="148.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Plan sends the money straight to</text><text x="165" y="169.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">the new IRA</text>
+<text x="165" y="198" font-family="'Courier New', monospace" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="middle">50,000</text>
+<path d="M165 214v14" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M159 227h12l-6 9Z" fill="#374151" />
+<rect x="20" y="238" width="290" height="71" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="165" y="264.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Tax withheld</text>
+<text x="165" y="293" font-family="'Courier New', monospace" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="middle">0</text>
+<path d="M165 309v14" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M159 322h12l-6 9Z" fill="#374151" />
+<rect x="20" y="333" width="290" height="71" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="165" y="359.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Arrives in the IRA</text>
+<text x="165" y="388" font-family="'Courier New', monospace" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="middle">50,000</text>
+<path d="M165 404v14" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M159 417h12l-6 9Z" fill="#374151" />
+<rect x="20" y="428" width="290" height="41" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="165" y="454.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Nothing taxable, nothing to replace</text>
+
+<rect x="330" y="58" width="290" height="44" rx="10" fill="#C4683A"/>
+<text x="475" y="86" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">60-day rollover</text>
+<rect x="330" y="122" width="290" height="92" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="475" y="148.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Plan pays the client, who has 60</text><text x="475" y="169.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">days</text>
+<text x="475" y="198" font-family="'Courier New', monospace" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="middle">50,000</text>
+<path d="M475 214v14" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M469 227h12l-6 9Z" fill="#374151" />
+<rect x="330" y="238" width="290" height="71" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="475" y="264.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Withheld for federal tax, 20%</text>
+<text x="475" y="293" font-family="'Courier New', monospace" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="middle">10,000</text>
+<path d="M475 309v14" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M469 322h12l-6 9Z" fill="#374151" />
+<rect x="330" y="333" width="290" height="71" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="475" y="359.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Check the client receives</text>
+<text x="475" y="388" font-family="'Courier New', monospace" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="middle">40,000</text>
+<path d="M475 404v14" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M469 417h12l-6 9Z" fill="#374151" />
+<rect x="330" y="428" width="290" height="62" rx="10" fill="#FBEFE8" stroke="#C4683A" stroke-width="2"/>
+<text x="475" y="454.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">Must add 10,000 of other money to</text><text x="475" y="475.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">roll over all 50,000</text>
+
+</svg>

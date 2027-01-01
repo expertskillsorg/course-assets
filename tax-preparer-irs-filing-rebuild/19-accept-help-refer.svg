@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 644" role="img" aria-label="Traffic light list of returns">
+<title>Traffic light list of returns</title>
+<rect width="640" height="644" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Accept, get help, or refer</text></g>
+<rect x="20" y="56" width="600" height="180" rx="16" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<circle cx="72" cy="146" r="30" fill="#3E9B6B"/>
+<text x="134" y="90" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Accept: you practiced it</text>
+<circle cx="140" cy="117" r="3.5" fill="#3E9B6B"/>
+<text x="152" y="123" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">W-2 wages with bank interest</text>
+<circle cx="140" cy="147" r="3.5" fill="#3E9B6B"/>
+<text x="152" y="153" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Tips, overtime, or a qualifying car loan</text>
+<circle cx="140" cy="177" r="3.5" fill="#3E9B6B"/>
+<text x="152" y="183" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Child credits with a full due diligence file</text>
+<circle cx="140" cy="207" r="3.5" fill="#3E9B6B"/>
+<text x="152" y="213" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Retired couple with a pension and Social Security</text>
+<rect x="20" y="250" width="600" height="180" rx="16" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<circle cx="72" cy="340" r="30" fill="#D4AF37"/>
+<text x="134" y="284" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Get help: a second review every time</text>
+<circle cx="140" cy="311" r="3.5" fill="#D4AF37"/>
+<text x="152" y="317" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Your first one-owner business return</text>
+<circle cx="140" cy="341" r="3.5" fill="#D4AF37"/>
+<text x="152" y="347" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">One rental, or a simple Schedule K-1</text>
+<circle cx="140" cy="371" r="3.5" fill="#D4AF37"/>
+<text x="152" y="377" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Work or a move across state lines</text>
+<circle cx="140" cy="401" r="3.5" fill="#D4AF37"/>
+<text x="152" y="407" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Any form you have never filed before</text>
+<rect x="20" y="444" width="600" height="180" rx="16" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.5"/>
+<circle cx="72" cy="534" r="30" fill="#C4683A"/>
+<text x="134" y="478" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Refer: not this season</text>
+<circle cx="140" cy="505" r="3.5" fill="#C4683A"/>
+<text x="152" y="511" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Partnership, company, trust, estate, or gift returns</text>
+<circle cx="140" cy="535" r="3.5" fill="#C4683A"/>
+<text x="152" y="541" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Nonresident returns and foreign account reports</text>
+<circle cx="140" cy="565" r="3.5" fill="#C4683A"/>
+<text x="152" y="571" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Income above the business deduction threshold</text>
+<circle cx="140" cy="595" r="3.5" fill="#C4683A"/>
+<text x="152" y="601" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Audits and collection notices</text>
+</svg>

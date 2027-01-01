@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 530" role="img" aria-label="Four workers and whether each can claim the credit">
+<title>Four workers and whether each can claim the credit</title>
+<rect width="640" height="530" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Four workers, four answers</text></g>
+<rect x="20" y="60" width="600" height="104" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<g id="avatar" transform="translate(34 70) scale(0.7)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#1E2A8E" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#BA8153" /><circle cx="41" cy="50" r="4.5" fill="#BA8153"/><circle cx="79" cy="50" r="4.5" fill="#BA8153"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#CF9A6C"/><path d="M40 49C36 27 48 17 62 18C78 18 84 32 80 49C79 42 76 37 71 35C61 39 50 37 45 38C42 41 41 45 40 49Z" fill="#1F1A1D" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<text x="134" y="92" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Bashir, 24, no child</text>
+<text x="134" y="116" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Wages $14,000</text>
+<circle cx="146" cy="139" r="11" fill="#C0392B"/><path d="M142 135l8 8M150 135l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="166" y="145" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#C4683A" text-anchor="start">No: too young on December 31</text>
+<rect x="20" y="176" width="600" height="104" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<g id="avatar" transform="translate(34 186) scale(0.7)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M36 70C32 30 42 16 60 16C78 16 88 30 84 70C78 75 72 74 70 70H50C48 74 42 75 36 70Z" fill="#A3A9B3" /><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#3E9B6B" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#EFC9B3" /><ellipse cx="60" cy="48" rx="19" ry="23" fill="#F8DFCF"/><path d="M41 52C40 32 47 24 60 24C73 24 80 32 79 52C76 42 70 36 62 33C56 39 46 42 41 52Z" fill="#A3A9B3" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<text x="134" y="208" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Winifred, 58, raising a grandson</text>
+<text x="134" y="232" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Wages $21,500</text>
+<circle cx="146" cy="255" r="11" fill="#3E9B6B"/><path d="M141 255.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="166" y="261" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#3E9B6B" text-anchor="start">Yes, one child</text>
+<rect x="20" y="292" width="600" height="104" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<g id="avatar" transform="translate(34 302) scale(0.7)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#C4683A" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#DBA67E" /><circle cx="41" cy="50" r="4.5" fill="#DBA67E"/><circle cx="79" cy="50" r="4.5" fill="#DBA67E"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#EABF9B"/><path d="M40 53C38 43 39 37 43 33C43 41 42 47 42 54ZM80 53C82 43 81 37 77 33C77 41 78 47 78 54Z" fill="#5A3A28" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<text x="134" y="324" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Emmett, 47, two children</text>
+<text x="134" y="348" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Wages $30,000, investments $12,900</text>
+<circle cx="146" cy="371" r="11" fill="#C0392B"/><path d="M142 367l8 8M150 367l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="166" y="377" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#C4683A" text-anchor="start">No: investment income too high</text>
+<rect x="20" y="408" width="600" height="104" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<g id="avatar" transform="translate(34 418) scale(0.7)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M34 92C30 34 40 16 60 16C80 16 90 34 86 92C78 96 72 94 70 88H50C48 94 42 96 34 92Z" fill="#1F1A1D" /><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#D4AF37" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#5F3A28" /><ellipse cx="60" cy="48" rx="19" ry="23" fill="#744B36"/><path d="M41 52C40 32 47 24 60 24C73 24 80 32 79 52C76 42 70 36 62 33C56 39 46 42 41 52Z" fill="#1F1A1D" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<text x="134" y="440" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Lidia, 36, separated, one child</text>
+<text x="134" y="464" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Wages $26,000, separate return</text>
+<circle cx="146" cy="487" r="11" fill="#3E9B6B"/><path d="M141 487.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="166" y="493" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#3E9B6B" text-anchor="start">Yes, separated spouse rule</text>
+</svg>

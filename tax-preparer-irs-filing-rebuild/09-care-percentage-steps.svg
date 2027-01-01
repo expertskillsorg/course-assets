@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 504" role="img" aria-label="Care credit percentage falling from 50 to 20 percent as income rises">
+<title>Care credit percentage falling from 50 to 20 percent as income rises</title>
+<rect width="640" height="504" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The percentage goes down in steps as AGI rises</text></g>
+<g id="badge-tax-year"><rect x="20" y="54" width="167.4" height="36" rx="18" fill="#1E2A8E"/><rect x="35" y="64" width="20" height="18" rx="3" fill="none" stroke="#D4AF37" stroke-width="2"/><path d="M35 70H55M40 61v5M50 61v5" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="64" y="77.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Tax year 2026</text></g>
+<path d="M66 322.22222222222223H616" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="327.2" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">20%</text>
+<path d="M66 264.44444444444446H616" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="269.4" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">30%</text>
+<path d="M66 206.66666666666669H616" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="211.7" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">40%</text>
+<path d="M66 148.8888888888889H616" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="153.9" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">50%</text>
+<path d="M66 148.8888888888889H134.75V154.66666666666666H143.91666666666669V160.44444444444446H153.08333333333331V166.22222222222223H162.25V172H171.41666666666669V177.77777777777777H180.58333333333334V183.55555555555557H189.75V189.33333333333334H198.91666666666666V195.11111111111111H208.08333333333334V200.88888888888889H217.25V206.66666666666669H226.41666666666669V212.44444444444443H235.58333333333334V218.22222222222223H244.75V224H253.91666666666666V229.7777777777778H263.08333333333337V235.55555555555554H409.75V241.33333333333334H418.9166666666667V247.11111111111111H428.0833333333333V252.8888888888889H437.25V258.6666666666667H446.4166666666667V264.44444444444446H455.58333333333337V270.22222222222223H464.75V276H473.9166666666667V281.77777777777777H483.0833333333333V287.55555555555554H492.25V293.33333333333337H501.41666666666663V299.1111111111111H510.5833333333333V304.8888888888889H519.75V310.6666666666667H528.9166666666667V316.44444444444446H538.0833333333333V322.22222222222223H616V380H66Z" fill="#E8EAF6" />
+<path d="M66 148.8888888888889H134.75V154.66666666666666H143.91666666666669V160.44444444444446H153.08333333333331V166.22222222222223H162.25V172H171.41666666666669V177.77777777777777H180.58333333333334V183.55555555555557H189.75V189.33333333333334H198.91666666666666V195.11111111111111H208.08333333333334V200.88888888888889H217.25V206.66666666666669H226.41666666666669V212.44444444444443H235.58333333333334V218.22222222222223H244.75V224H253.91666666666666V229.7777777777778H263.08333333333337V235.55555555555554H409.75V241.33333333333334H418.9166666666667V247.11111111111111H428.0833333333333V252.8888888888889H437.25V258.6666666666667H446.4166666666667V264.44444444444446H455.58333333333337V270.22222222222223H464.75V276H473.9166666666667V281.77777777777777H483.0833333333333V287.55555555555554H492.25V293.33333333333337H501.41666666666663V299.1111111111111H510.5833333333333V304.8888888888889H519.75V310.6666666666667H528.9166666666667V316.44444444444446H538.0833333333333V322.22222222222223H616" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M66 120V380H616" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M134.75 380v8" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="134.8" y="404" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">$15,000</text>
+<path d="M263.08333333333337 380v8" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="263.1" y="404" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">$43,000</text>
+<path d="M409.75 380v8" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="409.8" y="404" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">$75,000</text>
+<path d="M538.0833333333333 380v8" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="538.1" y="404" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">$103,000</text>
+<text x="100.4" y="138.9" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">50%</text>
+<text x="336.4" y="223.6" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">35%</text>
+<text x="577" y="310.2" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">20%</text>
+<text x="341" y="430" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">AGI, all filers except joint</text>
+<g id="note"><text x="20" y="461" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Joint return: 35% lasts from over $43,000 to $150,000, and 20% applies above $206,000.</text><text x="20" y="481" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Read the exact percentage in the line 8 table of the Form 2441 instructions.</text></g>
+</svg>

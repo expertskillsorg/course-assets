@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 429" role="img" aria-label="Deductible, limited, and not deductible costs">
+<title>Deductible, limited, and not deductible costs</title>
+<rect width="640" height="429" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Three groups of costs</text></g>
+<rect x="20" y="58" width="600" height="81" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<circle cx="56" cy="98.5" r="15.399999999999999" fill="#3E9B6B"/><path d="M49 99.2l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="90" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Deductible in full</text>
+<text x="92" y="116" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Supplies, ads, liability insurance, bookkeeping, business licenses</text>
+<rect x="20" y="153" width="600" height="104" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<circle cx="56" cy="205" r="16" fill="#D4AF37"/><text x="56" y="211" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">%</text>
+<text x="92" y="185" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Deductible in part</text>
+<text x="92" y="211" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Business meals, generally 50 percent. Phone, car, and laptop at</text>
+<text x="92" y="234" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">the business share</text>
+<rect x="20" y="271" width="600" height="104" rx="14" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5"/>
+<circle cx="56" cy="323" r="15.399999999999999" fill="#C0392B"/><path d="M50.4 317.4l11.2 11.2M61.6 317.4l-11.2 11.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="303" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Not on Schedule C</text>
+<text x="92" y="329" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Personal costs, commuting, fines, entertainment, own health</text>
+<text x="92" y="352" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">insurance</text>
+<g id="note"><text x="20" y="404" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Health insurance is not lost. It may be deducted on Schedule 1, line 17.</text></g>
+</svg>

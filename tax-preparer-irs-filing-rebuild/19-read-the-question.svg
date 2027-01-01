@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 452" role="img" aria-label="Exam question with key words marked">
+<title>Exam question with key words marked</title>
+<rect width="640" height="452" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">How to read an exam question</text></g>
+<rect x="20" y="56" width="600" height="122" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="57.2" y="73" width="116.2" height="27" rx="5" fill="#FBF6E3"/>
+<rect x="317.9" y="73" width="89.8" height="27" rx="5" fill="#FBF6E3"/>
+<rect x="143.1" y="141" width="160.6" height="27" rx="5" fill="#FBF6E3"/>
+<text x="40" y="92" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">In tax year 2026, a married couple files jointly.</text>
+<text x="40" y="126" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Both are 40, and no one can claim them.</text>
+<text x="40" y="160" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">What is their standard deduction?</text>
+<rect x="20" y="194" width="600" height="46" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="48" cy="217" r="11" fill="#C0392B"/><path d="M44 213l8 8M52 213l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="223" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">A  $16,100</text>
+<text x="230" y="223" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Right year, wrong status</text>
+<rect x="20" y="248" width="600" height="46" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="48" cy="271" r="11" fill="#C0392B"/><path d="M44 267l8 8M52 267l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="277" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">B  $24,150</text>
+<text x="230" y="277" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Head of household amount</text>
+<rect x="20" y="302" width="600" height="46" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="48" cy="325" r="11" fill="#C0392B"/><path d="M44 321l8 8M52 321l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="331" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">C  $31,500</text>
+<text x="230" y="331" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Joint, but tax year 2025</text>
+<rect x="20" y="356" width="600" height="46" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<circle cx="48" cy="379" r="11" fill="#3E9B6B"/><path d="M43 379.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="385" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">D  $32,200</text>
+<text x="230" y="385" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Joint, tax year 2026</text>
+<g id="note"><text x="20" y="427" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Mark the year, the filing status, and what is asked. Then read the answers.</text></g>
+</svg>

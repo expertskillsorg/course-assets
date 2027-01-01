@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 288" role="img" aria-label="Switching between joint and separate returns">
+<title>Switching between joint and separate returns</title>
+<rect width="640" height="288" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Changing your mind works in one direction</text></g>
+<rect x="20" y="60" width="190" height="66" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="115" y="88.6" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Two separate</text><text x="115" y="109.6" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">returns</text>
+<rect x="430" y="60" width="190" height="66" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="525" y="99.1" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">One joint return</text>
+<path d="M214 93H417" fill="none" stroke="#3E9B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M426 93l-11 -7v14Z" fill="#3E9B6B" stroke="#3E9B6B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="320" cy="93" r="14.3" fill="#3E9B6B"/><path d="M313.5 93.65l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="320" y="126" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Usually allowed</text>
+<text x="320" y="146" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">for 3 years from the due date</text>
+<rect x="20" y="180" width="190" height="66" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="115" y="219.1" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">One joint return</text>
+<rect x="430" y="180" width="190" height="66" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="525" y="208.6" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Two separate</text><text x="525" y="229.6" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">returns</text>
+<path d="M214 213H417" fill="none" stroke="#C0392B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M426 213l-11 -7v14Z" fill="#C0392B" stroke="#C0392B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="320" cy="213" r="14.3" fill="#C0392B"/><path d="M314.8 207.8l10.4 10.4M325.2 207.8l-10.4 10.4" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="320" y="246" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Not allowed</text>
+<text x="320" y="266" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">once the due date has passed</text>
+</svg>

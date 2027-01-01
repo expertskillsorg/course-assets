@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 554" role="img" aria-label="A misleading advertisement and its corrected version">
+<title>A misleading advertisement and its corrected version</title>
+<rect width="640" height="554" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">One advertisement, before and after</text></g>
+<rect x="20" y="56" width="290" height="40" rx="10" fill="#C0392B"/>
+<text x="165" y="83" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Before</text>
+<rect x="330" y="56" width="290" height="40" rx="10" fill="#3E9B6B"/>
+<text x="475" y="83" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">After</text>
+<rect x="20" y="106" width="290" height="68" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="1.5"/>
+<circle cx="44" cy="140" r="9.9" fill="#C0392B"/><path d="M40.4 136.4l7.2 7.2M47.6 136.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="145.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">IRS Certified Tax Experts</text>
+<rect x="330" y="106" width="290" height="68" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5"/>
+<circle cx="354" cy="140" r="9.9" fill="#3E9B6B"/><path d="M349.5 140.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="376" y="135.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Individual tax returns, federal</text><text x="376" y="156.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">and state</text>
+<rect x="20" y="184" width="290" height="68" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="1.5"/>
+<circle cx="44" cy="218" r="9.9" fill="#C0392B"/><path d="M40.4 214.4l7.2 7.2M47.6 214.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="223.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Maximum refund guaranteed</text>
+<rect x="330" y="184" width="290" height="68" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5"/>
+<circle cx="354" cy="218" r="9.9" fill="#3E9B6B"/><path d="M349.5 218.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="376" y="213.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Every credit and deduction</text><text x="376" y="234.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">your records support</text>
+<rect x="20" y="262" width="290" height="68" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="1.5"/>
+<circle cx="44" cy="296" r="9.9" fill="#C0392B"/><path d="M40.4 292.4l7.2 7.2M47.6 292.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="301.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Refund in days</text>
+<rect x="330" y="262" width="290" height="68" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5"/>
+<circle cx="354" cy="296" r="9.9" fill="#3E9B6B"/><path d="M349.5 296.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="376" y="291.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">We show you how to track</text><text x="376" y="312.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">your refund at irs.gov</text>
+<rect x="20" y="340" width="290" height="68" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="1.5"/>
+<circle cx="44" cy="374" r="9.9" fill="#C0392B"/><path d="M40.4 370.4l7.2 7.2M47.6 370.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="379.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">File with your last pay stub</text>
+<rect x="330" y="340" width="290" height="68" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5"/>
+<circle cx="354" cy="374" r="9.9" fill="#3E9B6B"/><path d="M349.5 374.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="376" y="369.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">We e-file once your W-2</text><text x="376" y="390.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">forms are in</text>
+<rect x="20" y="418" width="290" height="68" rx="10" fill="#FAEAE8" stroke="#C0392B" stroke-width="1.5"/>
+<circle cx="44" cy="452" r="9.9" fill="#C0392B"/><path d="M40.4 448.4l7.2 7.2M47.6 448.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="457.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">We fight the IRS for you</text>
+<rect x="330" y="418" width="290" height="68" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5"/>
+<circle cx="354" cy="452" r="9.9" fill="#3E9B6B"/><path d="M349.5 452.45l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="376" y="447.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">Questions about a return we</text><text x="376" y="468.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">prepared? Call us</text>
+<g id="note"><text x="20" y="511" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Sample advertisement for an invented office. &quot;Authorized IRS e-file Provider&quot; may be</text><text x="20" y="531" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">added after approval.</text></g>
+</svg>

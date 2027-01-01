@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 222" role="img" aria-label="The years these deductions cover">
+<title>The years these deductions cover</title>
+<rect width="640" height="222" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The years these deductions cover</text></g>
+<rect x="20" y="60" width="90" height="80" rx="10" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2"/>
+<text x="65" y="94" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">2024</text>
+<circle cx="65" cy="120" r="8.8" fill="#C0392B"/><path d="M61.8 116.8l6.4 6.4M68.2 116.8l-6.4 6.4" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="122" y="60" width="90" height="80" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="167" y="94" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">2025</text>
+<circle cx="167" cy="120" r="8.8" fill="#3E9B6B"/><path d="M163 120.4l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="224" y="60" width="90" height="80" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3.5"/>
+<text x="269" y="94" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">2026</text>
+<circle cx="269" cy="120" r="8.8" fill="#3E9B6B"/><path d="M265 120.4l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="326" y="60" width="90" height="80" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="371" y="94" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">2027</text>
+<circle cx="371" cy="120" r="8.8" fill="#3E9B6B"/><path d="M367 120.4l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="428" y="60" width="90" height="80" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="473" y="94" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">2028</text>
+<circle cx="473" cy="120" r="8.8" fill="#3E9B6B"/><path d="M469 120.4l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="530" y="60" width="90" height="80" rx="10" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2"/>
+<text x="575" y="94" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">2029</text>
+<circle cx="575" cy="120" r="8.8" fill="#C0392B"/><path d="M571.8 116.8l6.4 6.4M578.2 116.8l-6.4 6.4" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="269" y="168" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">This course</text>
+<path d="M269 152V146" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+<g id="note"><text x="20" y="199" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">All four deductions share the same four tax years: 2025, 2026, 2027, and 2028.</text></g>
+</svg>

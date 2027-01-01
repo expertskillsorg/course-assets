@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 492" role="img" aria-label="PTIN for the person, EFIN for the firm">
+<title>PTIN for the person, EFIN for the firm</title>
+<rect width="640" height="492" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Two numbers, two jobs</text></g>
+<g id="panel"><rect x="20" y="56" width="290" height="416" rx="16" fill="#F5F7FC"/></g>
+<g id="panel"><rect x="330" y="56" width="290" height="416" rx="16" fill="#F5F7FC"/></g>
+<g id="avatar" transform="translate(105 72) scale(1)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#3E9B6B" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#885537" /><circle cx="41" cy="50" r="4.5" fill="#885537"/><circle cx="79" cy="50" r="4.5" fill="#885537"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#A06A47"/><circle cx="41" cy="42" r="8" fill="#1F1A1D"/><circle cx="42" cy="31" r="9" fill="#1F1A1D"/><circle cx="50" cy="23" r="10" fill="#1F1A1D"/><circle cx="61" cy="20" r="10" fill="#1F1A1D"/><circle cx="71" cy="23" r="10" fill="#1F1A1D"/><circle cx="78" cy="32" r="9" fill="#1F1A1D"/><circle cx="79" cy="42" r="8" fill="#1F1A1D"/><circle cx="56" cy="29" r="8" fill="#1F1A1D"/><circle cx="66" cy="29" r="8" fill="#1F1A1D"/><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<rect x="415" y="96" width="120" height="92" rx="4" fill="#E8EAF6" stroke="#141B5C" stroke-width="2"/>
+<rect x="405" y="82" width="140" height="18" rx="3" fill="#1E2A8E"/>
+<rect x="428" y="112" width="22" height="22" rx="2" fill="#FFFFFF" stroke="#141B5C" stroke-width="1.5"/>
+<rect x="464" y="112" width="22" height="22" rx="2" fill="#FFFFFF" stroke="#141B5C" stroke-width="1.5"/>
+<rect x="500" y="112" width="22" height="22" rx="2" fill="#FFFFFF" stroke="#141B5C" stroke-width="1.5"/>
+<rect x="462" y="148" width="26" height="40" rx="2" fill="#D4AF37" stroke="#141B5C" stroke-width="1.5"/>
+<text x="165" y="220" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1E2A8E" text-anchor="middle">PTIN</text>
+<text x="475" y="220" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1E2A8E" text-anchor="middle">EFIN</text>
+<g id="card"><rect x="34" y="236" width="262" height="74" rx="12" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/><text x="165" y="266" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Names the person</text><text x="165" y="291" font-family="Arial, sans-serif" font-size="15.5" fill="#111827" text-anchor="middle">Dana Whitlock</text></g>
+<g id="card"><rect x="344" y="236" width="262" height="74" rx="12" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/><text x="475" y="266" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Names the e-file provider</text><text x="475" y="291" font-family="Arial, sans-serif" font-size="15.5" fill="#111827" text-anchor="middle">Whitlock Tax Desk</text></g>
+<g id="card"><rect x="34" y="320" width="262" height="48" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/><text x="165" y="349" font-family="Arial, sans-serif" font-size="15.5" fill="#111827" text-anchor="middle">P and eight digits</text></g>
+<g id="card"><rect x="344" y="320" width="262" height="48" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/><text x="475" y="349" font-family="Arial, sans-serif" font-size="15.5" fill="#111827" text-anchor="middle">Six digits</text></g>
+<g id="card"><rect x="34" y="380" width="262" height="68" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/><text x="165" y="409" font-family="Arial, sans-serif" font-size="15.5" fill="#111827" text-anchor="middle">Goes on each return she</text><text x="165" y="429" font-family="Arial, sans-serif" font-size="15.5" fill="#111827" text-anchor="middle">prepares for pay</text></g>
+<g id="card"><rect x="344" y="380" width="262" height="68" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/><text x="475" y="409" font-family="Arial, sans-serif" font-size="15.5" fill="#111827" text-anchor="middle">Travels with every return the firm</text><text x="475" y="429" font-family="Arial, sans-serif" font-size="15.5" fill="#111827" text-anchor="middle">e-files</text></g>
+</svg>

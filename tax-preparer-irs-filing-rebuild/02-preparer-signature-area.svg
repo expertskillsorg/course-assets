@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 556" role="img" aria-label="Paid preparer part of the Form 1040 signature area">
+<title>Paid preparer part of the Form 1040 signature area</title>
+<rect width="640" height="556" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Where your name and PTIN go</text></g>
+<rect x="20" y="56" width="600" height="480" rx="10" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<path d="M20 100V66a10 10 0 0 1 10 -10H610a10 10 0 0 1 10 10V100Z" fill="#1E2A8E" />
+<text x="36" y="85" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">Form 1040, signature area</text>
+<text x="604" y="84" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="end">Tax year 2026</text>
+<text x="36" y="128" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Sign Here</text>
+<text x="604" y="128" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">The client signs</text>
+<rect x="36" y="140" width="290" height="56" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="46" y="159" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Your signature</text>
+
+<rect x="334" y="140" width="110" height="56" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="344" y="159" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Date</text>
+
+<rect x="452" y="140" width="152" height="56" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="462" y="159" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Your occupation</text>
+
+<rect x="21" y="214" width="598" height="292" rx="0" fill="#FBF6E3"/>
+<rect x="21" y="214" width="6" height="292" rx="0" fill="#D4AF37"/>
+<text x="36" y="242" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Paid Preparer Use Only</text>
+<text x="604" y="242" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">You fill this in</text>
+<rect x="36" y="254" width="278" height="56" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="46" y="273" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Preparer's name</text>
+<text x="46" y="297" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">Dana Whitlock</text>
+<rect x="326" y="254" width="278" height="56" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="336" y="273" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Preparer's signature</text>
+<text x="336" y="297" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#1E2A8E" text-anchor="start">D. Whitlock</text>
+<rect x="36" y="318" width="170" height="56" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="46" y="337" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Date</text>
+<text x="46" y="361" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#1E2A8E" text-anchor="start">00/00/2027</text>
+<rect x="218" y="318" width="186" height="56" rx="5" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="228" y="337" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">PTIN</text>
+<text x="228" y="361" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">P00000000</text>
+<rect x="420" y="336" width="20" height="20" rx="3" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<text x="450" y="352" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Self-employed</text>
+<rect x="36" y="382" width="278" height="56" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="46" y="401" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Firm's name</text>
+<text x="46" y="425" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">Whitlock Tax Desk</text>
+<rect x="326" y="382" width="278" height="56" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="336" y="401" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Firm's EIN</text>
+<text x="336" y="425" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">00-0000100</text>
+<rect x="36" y="446" width="278" height="56" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="46" y="465" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Firm's address</text>
+<text x="46" y="489" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">Office address</text>
+<rect x="326" y="446" width="278" height="56" rx="5" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="336" y="465" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Phone no.</text>
+<text x="336" y="489" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">Office phone</text>
+<path d="M21 508H619" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="36" y="527" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Simplified for practice</text>
+</svg>

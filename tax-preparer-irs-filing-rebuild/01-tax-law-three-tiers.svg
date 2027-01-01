@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 464" role="img" aria-label="Congress, Treasury, and the IRS in three tiers">
+<title>Congress, Treasury, and the IRS in three tiers</title>
+<rect width="640" height="464" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Who makes, explains, and applies tax law</text></g>
+<rect x="120" y="60" width="400" height="104" rx="12" fill="#141B5C"/>
+<text x="320" y="92" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Congress</text>
+<text x="320" y="118" font-family="Arial, sans-serif" font-size="17" fill="#FFFFFF" text-anchor="middle">Writes the law</text>
+<text x="320" y="144" font-family="Arial, sans-serif" font-size="16" font-style="italic" fill="#FFFFFF" text-anchor="middle">The Internal Revenue Code</text>
+<path d="M320 167L320 188" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 197L313.4 186L326.6 186Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="70" y="200" width="500" height="104" rx="12" fill="#1E2A8E"/>
+<text x="320" y="232" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Treasury Department</text>
+<text x="320" y="258" font-family="Arial, sans-serif" font-size="17" fill="#FFFFFF" text-anchor="middle">Explains the law in detail</text>
+<text x="320" y="284" font-family="Arial, sans-serif" font-size="16" font-style="italic" fill="#FFFFFF" text-anchor="middle">Treasury regulations</text>
+<path d="M320 307L320 328" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 337L313.4 326L326.6 326Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="340" width="600" height="104" rx="12" fill="#3E9B6B"/>
+<text x="320" y="372" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Internal Revenue Service</text>
+<text x="320" y="398" font-family="Arial, sans-serif" font-size="17" fill="#FFFFFF" text-anchor="middle">Runs the system</text>
+<text x="320" y="424" font-family="Arial, sans-serif" font-size="16" font-style="italic" fill="#FFFFFF" text-anchor="middle">Forms, instructions, notices, refunds</text>
+</svg>

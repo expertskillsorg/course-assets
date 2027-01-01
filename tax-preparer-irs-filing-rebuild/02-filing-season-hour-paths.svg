@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" role="img" aria-label="Annual Filing Season Program hours, 18 or 15">
+<title>Annual Filing Season Program hours, 18 or 15</title>
+<rect width="640" height="410" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Two paths through the filing season program</text></g>
+<text x="22" y="68" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Most preparers</text>
+<rect x="22" y="82" width="198" height="58" rx="0" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/>
+<text x="121" y="118" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">6</text>
+<rect x="220" y="82" width="330" height="58" rx="0" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/>
+<text x="385" y="118" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">10</text>
+<rect x="550" y="82" width="66" height="58" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="583" y="118" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="22" y="166" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">6 + 10 + 2 = 18 hours</text>
+<text x="22" y="202" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Exempt preparers</text>
+<rect x="22" y="216" width="99" height="58" rx="0" fill="#C4683A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="71.5" y="252" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<rect x="121" y="216" width="330" height="58" rx="0" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/>
+<text x="286" y="252" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">10</text>
+<rect x="451" y="216" width="66" height="58" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="484" y="252" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="22" y="300" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">3 + 10 + 2 = 15 hours</text>
+<rect x="22" y="336" width="20" height="20" rx="4" fill="#D4AF37"/>
+<text x="52" y="352" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Refresher course with a test</text>
+<rect x="330" y="336" width="20" height="20" rx="4" fill="#1E2A8E"/>
+<text x="360" y="352" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Federal tax law</text>
+<rect x="22" y="370" width="20" height="20" rx="4" fill="#C4683A"/>
+<text x="52" y="386" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Updates, no test</text>
+<rect x="330" y="370" width="20" height="20" rx="4" fill="#3E9B6B"/>
+<text x="360" y="386" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Ethics</text>
+</svg>

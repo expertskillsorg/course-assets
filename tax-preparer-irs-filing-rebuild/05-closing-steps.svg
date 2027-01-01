@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 444" role="img" aria-label="Five steps that close an engagement">
+<title>Five steps that close an engagement</title>
+<rect width="640" height="444" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Five steps to close an engagement</text></g>
+<path d="M50 88V162" fill="none" stroke="#C5CBD8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="86" y="58" width="534" height="62" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="50" cy="89" r="20" fill="#1E2A8E"/>
+<text x="50" y="96" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="104" y="95" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Write</text>
+<text x="184" y="84.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">A short closing letter with the date, what is done, and what</text><text x="184" y="105.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">is not</text>
+<path d="M50 164V238" fill="none" stroke="#C5CBD8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="86" y="134" width="534" height="62" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="50" cy="165" r="20" fill="#C4683A"/>
+<text x="50" y="172" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="104" y="171" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Warn</text>
+<text x="184" y="170.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Name every deadline that is still running</text>
+<path d="M50 240V314" fill="none" stroke="#C5CBD8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="86" y="210" width="534" height="62" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="50" cy="241" r="20" fill="#D4AF37"/>
+<text x="50" y="248" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="104" y="247" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Return</text>
+<text x="184" y="246.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Give back all of the client's original papers</text>
+<path d="M50 316V390" fill="none" stroke="#C5CBD8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="86" y="286" width="534" height="62" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="50" cy="317" r="20" fill="#1E2A8E"/>
+<text x="50" y="324" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="104" y="323" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Keep</text>
+<text x="184" y="322.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Hold your own required copies and notes</text>
+<path d="M50 392V392" fill="none" stroke="#C5CBD8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="86" y="362" width="534" height="62" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<circle cx="50" cy="393" r="20" fill="#3E9B6B"/>
+<text x="50" y="400" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="104" y="399" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Close</text>
+<text x="184" y="398.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">End portal access and note the date in the file</text>
+</svg>

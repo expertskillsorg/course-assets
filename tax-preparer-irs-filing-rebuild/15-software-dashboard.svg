@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 428" role="img" aria-label="Software features shown as a dashboard">
+<title>Software features shown as a dashboard</title>
+<rect width="640" height="428" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">What good software gives you</text></g>
+<rect x="20" y="58" width="600" height="40" rx="10" fill="#141B5C"/>
+<circle cx="42" cy="78" r="6" fill="#C0392B"/>
+<circle cx="62" cy="78" r="6" fill="#D4AF37"/>
+<circle cx="82" cy="78" r="6" fill="#3E9B6B"/>
+<text x="320" y="84" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Season dashboard</text>
+<rect x="20" y="110" width="292" height="90" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+
+<text x="35" y="139" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Checking</text>
+<text x="35" y="163" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Clear messages, due diligence</text>
+<text x="35" y="183" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">prompts, prior-year comparison</text>
+<rect x="328" y="110" width="292" height="90" rx="12" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.5"/>
+
+<text x="343" y="139" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Security</text>
+<text x="343" y="163" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Own login for each person, multi-factor</text>
+<text x="343" y="183" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">sign-in, activity log</text>
+<rect x="20" y="214" width="292" height="90" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+
+<text x="35" y="243" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Client portal</text>
+<text x="35" y="267" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Encrypted uploads and electronic</text>
+<text x="35" y="287" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">signing that meets the rules</text>
+<rect x="328" y="214" width="292" height="90" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+
+<text x="343" y="243" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Backup and export</text>
+<text x="343" y="267" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Daily backup. You can take your client</text>
+<text x="343" y="287" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">data with you.</text>
+<rect x="20" y="318" width="292" height="90" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+
+<text x="35" y="347" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">E-file status</text>
+<text x="35" y="371" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Accepted, rejected, and pending on</text>
+<text x="35" y="391" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">one screen</text>
+<rect x="328" y="318" width="292" height="90" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2.5"/>
+
+<text x="343" y="347" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Support</text>
+<text x="343" y="371" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Real help at night and on weekends in</text>
+<text x="343" y="391" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">April</text>
+</svg>

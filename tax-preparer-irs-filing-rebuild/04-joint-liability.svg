@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 402" role="img" aria-label="Joint liability shared by both spouses">
+<title>Joint liability shared by both spouses</title>
+<rect width="640" height="402" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">One joint return, one bill, two people who owe it</text></g>
+<g id="avatar" transform="translate(40 58) scale(1)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M36 70C32 30 42 16 60 16C78 16 88 30 84 70C78 75 72 74 70 70H50C48 74 42 75 36 70Z" fill="#5A3A28" /><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#C4683A" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#DBA67E" /><ellipse cx="60" cy="48" rx="19" ry="23" fill="#EABF9B"/><path d="M41 52C40 32 47 24 60 24C73 24 80 32 79 52C76 42 70 36 62 33C56 39 46 42 41 52Z" fill="#5A3A28" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<g id="avatar" transform="translate(480 58) scale(1)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#1E2A8E" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#EFC9B3" /><circle cx="41" cy="50" r="4.5" fill="#EFC9B3"/><circle cx="79" cy="50" r="4.5" fill="#EFC9B3"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#F8DFCF"/><path d="M40 49C36 27 48 17 62 18C78 18 84 32 80 49C79 42 76 37 71 35C61 39 50 37 45 38C42 41 41 45 40 49Z" fill="#C99A4B" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<text x="100" y="204" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">Spouse A</text>
+<text x="540" y="204" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">Spouse B</text>
+<text x="100" y="225" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">earned $70,000</text>
+<text x="540" y="225" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">earned $0</text>
+<rect x="215" y="64" width="210" height="110" rx="10" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<rect x="215" y="64" width="210" height="34" rx="10" fill="#1E2A8E"/>
+<text x="320" y="87" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Joint return</text>
+<text x="320" y="124" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">Balance due</text>
+<text x="320" y="154" font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#C4683A" text-anchor="middle">$1,800</text>
+<rect x="20" y="248" width="290" height="106" rx="12" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.5"/>
+<text x="165" y="275" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">The common belief</text>
+<text x="165" y="311.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">A earned it, so the IRS can ask</text><text x="165" y="333.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">only A for the $1,800.</text>
+<rect x="330" y="248" width="290" height="106" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="475" y="275" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">The rule</text>
+<text x="475" y="311.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">The IRS can ask A or B for all</text><text x="475" y="333.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">$1,800, plus interest.</text>
+<circle cx="44" cy="269" r="11" fill="#C0392B"/><path d="M40 265l8 8M48 265l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="354" cy="269" r="11" fill="#3E9B6B"/><path d="M349 269.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<g id="note"><text x="20" y="381" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">If one spouse hid income from the other, Form 8857 asks the IRS for relief.</text></g>
+</svg>

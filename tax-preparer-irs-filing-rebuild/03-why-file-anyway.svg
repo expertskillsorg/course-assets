@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 532" role="img" aria-label="Four reasons to file below the limit">
+<title>Four reasons to file below the limit</title>
+<rect width="640" height="532" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Below the limit, and still worth filing</text></g>
+<rect x="20" y="56" width="292" height="220" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="114" y="84" width="104" height="60" rx="6" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<circle cx="166" cy="114" r="17" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="166" y="121" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#3E9B6B" text-anchor="middle">$</text>
+<text x="166" y="184" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Get withholding back</text>
+<text x="166" y="223.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Tax taken from pay can come back</text><text x="166" y="243.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">only on a return</text>
+<rect x="328" y="56" width="292" height="220" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="436" y="78" width="76" height="72" rx="5" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5"/>
+<path d="M450 96H498M450 110H484" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="504" cy="140" r="17" fill="#D4AF37" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M496 140h16M504 132v16" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="474" y="184" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Claim a refundable credit</text>
+<text x="474" y="223.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Some credits pay out even with no tax</text><text x="474" y="243.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">owed</text>
+<rect x="20" y="292" width="292" height="220" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5"/>
+<circle cx="166" cy="350" r="36" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="4"/>
+<path d="M166 350V326M166 350L182 360" fill="none" stroke="#141B5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="166" cy="350" r="4" fill="#141B5C"/>
+<text x="166" y="420" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Start the review clock</text>
+<text x="166" y="459.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">The IRS time limit to review begins</text><text x="166" y="479.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">with a filed return</text>
+<rect x="328" y="292" width="292" height="220" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5"/>
+<path d="M474 312L506 324V350C506 370 490 382 474 390C458 382 442 370 442 350V324Z" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="474" cy="350" r="15.399999999999999" fill="#3E9B6B"/><path d="M467 350.7l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="474" y="420" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Guard the record</text>
+<text x="474" y="459.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">A return on file makes a false one</text><text x="474" y="479.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">easier to catch</text>
+</svg>

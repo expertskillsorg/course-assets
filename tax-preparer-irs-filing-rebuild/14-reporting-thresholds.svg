@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Reporting thresholds for 2025 and 2026 payments">
+<title>Reporting thresholds for 2025 and 2026 payments</title>
+<rect width="640" height="480" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">When a payer must send Form 1099-NEC</text></g>
+<rect x="20" y="62" width="292" height="170" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2.5"/>
+<text x="166" y="96" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Payments made in 2025</text>
+<text x="166" y="150" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#1E2A8E" text-anchor="middle">$600</text>
+<text x="166" y="176" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">or more from one payer</text>
+<rect x="41" y="196" width="250" height="16" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="41" y="196" width="75" height="16" rx="8" fill="#C5CBD8"/>
+<rect x="328" y="62" width="292" height="170" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="474" y="96" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Payments made in 2026</text>
+<text x="474" y="150" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#1E2A8E" text-anchor="middle">$2,000</text>
+<text x="474" y="176" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="middle">or more from one payer</text>
+<rect x="349" y="196" width="250" height="16" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="349" y="196" width="250" height="16" rx="8" fill="#D4AF37"/>
+<g id="table"><rect x="20" y="256" width="600" height="150" rx="10" fill="#FFFFFF"/><path d="M20 298V266a10 10 0 0 1 10 -10H610a10 10 0 0 1 10 10V298Z" fill="#1E2A8E" /><text x="34" y="282.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Form 1099-K, tax year 2026</text><text x="306.7" y="282.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">When it is required</text><text x="34" y="334.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Apps and marketplaces</text><text x="306.7" y="324.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Over $20,000 and also over 200</text><text x="306.7" y="345.3" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">transactions</text><rect x="21" y="360" width="598" height="46" rx="0" fill="#F5F7FC"/><path d="M21 360H619" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><text x="34" y="388.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Payment cards</text><text x="306.7" y="388.8" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">No minimum</text><path d="M292.7 298V406" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="20" y="256" width="600" height="150" rx="10" fill="none" stroke="#C5CBD8" stroke-width="1.5"/></g>
+<g id="note"><text x="20" y="435" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">These amounts decide who sends a form. They never decide what is taxable. Check the</text><text x="20" y="455" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">1099 instructions every year.</text></g>
+</svg>

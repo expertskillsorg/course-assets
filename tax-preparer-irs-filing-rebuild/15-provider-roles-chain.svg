@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 534" role="img" aria-label="E-file provider roles in a chain">
+<title>E-file provider roles in a chain</title>
+<rect width="640" height="534" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Who handles an e-filed return</text></g>
+<rect x="20" y="58" width="600" height="70" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2.5"/>
+
+<text x="35" y="87" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Software developer</text>
+<text x="35" y="111" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Writes the program that builds the electronic return</text>
+<g id="branch"><path d="M320 128V153" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 162L313.4 151L326.6 151Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="20" y="162" width="600" height="70" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+
+<text x="35" y="191" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Electronic return originator (ERO)</text>
+<text x="35" y="215" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Dana's office. Has the client's signed approval and starts the filing.</text>
+<g id="branch"><path d="M320 232V257" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 266L313.4 255L326.6 255Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="20" y="266" width="600" height="90" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+
+<text x="35" y="295" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Transmitter</text>
+<text x="35" y="319" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Sends the return to the IRS and brings back the answer. Often the software</text>
+<text x="35" y="339" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">company.</text>
+<g id="branch"><path d="M320 356V381" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 390L313.4 379L326.6 379Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="20" y="390" width="600" height="70" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+
+<text x="35" y="419" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">IRS e-file system</text>
+<text x="35" y="443" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Checks the return, then accepts or rejects it</text>
+<g id="note"><text x="20" y="489" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Some firms add a service provider between the ERO and the transmitter to format the</text><text x="20" y="509" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">file.</text></g>
+</svg>

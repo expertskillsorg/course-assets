@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 316" role="img" aria-label="Income year 2026 beside filing season 2027">
+<title>Income year 2026 beside filing season 2027</title>
+<rect width="640" height="316" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Two years in every conversation</text></g>
+<rect x="20" y="62" width="292" height="130" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<rect x="328" y="62" width="292" height="130" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="166" y="96" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Tax year 2026</text>
+<text x="166" y="126" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">The money is earned</text>
+<text x="166" y="160" font-family="Arial, sans-serif" font-size="16" fill="#374151" text-anchor="middle">January 1 to December 31, 2026</text>
+<text x="474" y="96" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">2027 filing season</text>
+<text x="474" y="126" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">The return is filed</text>
+<text x="474" y="160" font-family="Arial, sans-serif" font-size="16" fill="#374151" text-anchor="middle">Regular due date: April 15, 2027</text>
+<g id="callout"><path d="M166 236L166 204" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M166 195L172.6 206L159.4 206Z" fill="#D4AF37" stroke="#D4AF37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><rect x="60" y="236" width="520" height="60" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/><text x="74" y="261.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">The return, its forms, and every figure on it carry the year 2026, even</text><text x="74" y="281.4" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">though you work on it in 2027.</text></g>
+</svg>

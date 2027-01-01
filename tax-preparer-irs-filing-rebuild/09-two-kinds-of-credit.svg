@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 514" role="img" aria-label="Nonrefundable and refundable credits as two containers">
+<title>Nonrefundable and refundable credits as two containers</title>
+<rect width="640" height="514" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">A $1,000 credit meets $300 of tax</text></g>
+<rect x="20" y="66" width="290" height="428" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="165" y="98" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Nonrefundable</text>
+<rect x="60" y="122" width="120" height="161" rx="0" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<rect x="60" y="283" width="120" height="69" rx="0" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="2"/>
+<path d="M68 142l104 104M68 192l70 70M110 138l62 62" fill="none" stroke="#E5E7EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="120" y="210" font-family="'Courier New', monospace" font-size="22" font-weight="700" fill="#C4683A" text-anchor="middle">700</text>
+<text x="120" y="324" font-family="'Courier New', monospace" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">300</text>
+<text x="192" y="184.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#C4683A" text-anchor="start">Not used.</text><text x="192" y="205.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#C4683A" text-anchor="start">No refund</text><text x="192" y="226.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#C4683A" text-anchor="start">from it</text>
+<text x="192" y="313.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="start">Cancels</text><text x="192" y="334.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="start">the tax</text>
+<path d="M40 370H290" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="398" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Tax left</text>
+<text x="290" y="398" font-family="'Courier New', monospace" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="end">0</text>
+<text x="40" y="428" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Credit refunded</text>
+<text x="290" y="428" font-family="'Courier New', monospace" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="end">0</text>
+<text x="40" y="458" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Credit that helped</text>
+<text x="290" y="458" font-family="'Courier New', monospace" font-size="18" font-weight="700" fill="#C4683A" text-anchor="end">300</text>
+<rect x="330" y="66" width="290" height="428" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="475" y="98" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Refundable</text>
+<rect x="370" y="122" width="120" height="161" rx="0" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<rect x="370" y="283" width="120" height="69" rx="0" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="2"/>
+<text x="430" y="210" font-family="'Courier New', monospace" font-size="22" font-weight="700" fill="#3E9B6B" text-anchor="middle">700</text>
+<text x="430" y="324" font-family="'Courier New', monospace" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">300</text>
+<text x="502" y="184.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#3E9B6B" text-anchor="start">Paid out</text><text x="502" y="205.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#3E9B6B" text-anchor="start">as part of</text><text x="502" y="226.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#3E9B6B" text-anchor="start">a refund</text>
+<text x="502" y="313.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="start">Cancels</text><text x="502" y="334.3" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="start">the tax</text>
+<path d="M350 370H600" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="350" y="398" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Tax left</text>
+<text x="600" y="398" font-family="'Courier New', monospace" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="end">0</text>
+<text x="350" y="428" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Credit refunded</text>
+<text x="600" y="428" font-family="'Courier New', monospace" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="end">700</text>
+<text x="350" y="458" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Credit that helped</text>
+<text x="600" y="458" font-family="'Courier New', monospace" font-size="18" font-weight="700" fill="#3E9B6B" text-anchor="end">1,000</text>
+</svg>

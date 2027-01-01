@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Employer care benefits of 2,500 dollars reducing two cost limits">
+<title>Employer care benefits of 2,500 dollars reducing two cost limits</title>
+<rect width="640" height="480" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Employer benefits come off the limit first</text></g>
+<rect x="20" y="62" width="600" height="166" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="40" y="94" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Two children: limit $6,000</text>
+<rect x="40" y="110" width="233.3" height="42" rx="0" fill="#C4683A"/>
+<text x="156.7" y="137" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Benefits 2,500</text>
+<rect x="273.3" y="110" width="326.7" height="42" rx="0" fill="#3E9B6B"/>
+<text x="436.7" y="137" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Left 3,500</text>
+<text x="40" y="182" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">3,500 of costs can still count</text>
+<text x="40" y="210" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">3,500 x 35% = $1,225</text>
+<rect x="20" y="244" width="600" height="166" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="40" y="276" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">One child: limit $3,000</text>
+<rect x="40" y="292" width="233.3" height="42" rx="0" fill="#C4683A"/>
+<text x="156.7" y="319" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Benefits 2,500</text>
+<rect x="273.3" y="292" width="46.7" height="42" rx="0" fill="#3E9B6B"/>
+<text x="332" y="319" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#3E9B6B" text-anchor="start">Left 500</text>
+<text x="40" y="364" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">500 of costs can still count</text>
+<text x="40" y="392" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">500 x 35% = $175</text>
+<g id="note"><text x="20" y="437" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Tax year 2026. Both families paid $6,000 for care and had $2,500 of it covered tax-free</text><text x="20" y="457" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">by an employer. AGI is between $43,000 and $75,000.</text></g>
+</svg>

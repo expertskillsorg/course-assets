@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 537" role="img" aria-label="Combined income stacked from three blocks">
+<title>Combined income stacked from three blocks</title>
+<rect width="640" height="537" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Combined income is three blocks</text></g>
+<rect x="40" y="58" width="240" height="86.8" rx="4" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+<text x="160" y="107.4" font-family="'Courier New', monospace" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">14,000</text>
+<text x="300" y="96.9" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Half of the benefits</text>
+<text x="300" y="117.9" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">28,000 x 50%. Only half goes in this test.</text>
+<rect x="40" y="166.8" width="240" height="30" rx="4" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="160" y="187.8" font-family="'Courier New', monospace" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">1,000</text>
+<text x="300" y="177.3" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Tax-exempt interest</text>
+<text x="300" y="198.3" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Not taxed, but it counts here.</text>
+<rect x="40" y="218.8" width="240" height="192.2" rx="4" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+<text x="160" y="320.9" font-family="'Courier New', monospace" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">31,000</text>
+<text x="300" y="310.4" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Other income</text>
+<text x="300" y="331.4" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Pension 27,000 and taxable interest 4,000.</text>
+<rect x="40" y="433" width="560" height="50" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="56" y="464" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Combined income</text>
+<text x="584" y="465" font-family="'Courier New', monospace" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="end">46,000</text>
+<g id="note"><text x="20" y="512" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Florian and Edwina Tasker, joint return. The tax-exempt block is drawn taller than scale.</text></g>
+</svg>

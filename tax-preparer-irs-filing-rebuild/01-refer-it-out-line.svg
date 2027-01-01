@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 414" role="img" aria-label="Beginner returns on one side and specialist returns on the other">
+<title>Beginner returns on one side and specialist returns on the other</title>
+<rect width="640" height="414" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">What a beginner prepares and what goes to a specialist</text></g>
+<g id="checklist"><rect x="20" y="58" width="280" height="282" rx="16" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5"/><text x="38" y="92" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Prepare, with review</text><circle cx="50" cy="130" r="11" fill="#3E9B6B"/><path d="M45 130.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><text x="72" y="136.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Wages and bank interest</text><circle cx="50" cy="170" r="11" fill="#3E9B6B"/><path d="M45 170.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><text x="72" y="176.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Common credits</text><circle cx="50" cy="210" r="11" fill="#3E9B6B"/><path d="M45 210.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><text x="72" y="216.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Student loan interest</text><circle cx="50" cy="250" r="11" fill="#3E9B6B"/><path d="M45 250.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><text x="72" y="256.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Simple retirement income</text><circle cx="50" cy="299" r="11" fill="#3E9B6B"/><path d="M45 299.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><text x="72" y="294.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">A small one-person</text><text x="72" y="316.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">business</text></g>
+<rect x="340" y="58" width="280" height="300" rx="16" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="358" y="92" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Refer it out</text>
+<circle cx="370" cy="139" r="11" fill="#D4AF37"/>
+<text x="370" y="144.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">?</text>
+<text x="392" y="134.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Partnership or company</text><text x="392" y="156.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">returns</text>
+<circle cx="370" cy="188" r="11" fill="#D4AF37"/>
+<text x="370" y="193.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">?</text>
+<text x="392" y="194.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Trusts and estates</text>
+<circle cx="370" cy="228" r="11" fill="#D4AF37"/>
+<text x="370" y="233.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">?</text>
+<text x="392" y="234.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Nonresident returns</text>
+<circle cx="370" cy="277" r="11" fill="#D4AF37"/>
+<text x="370" y="282.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">?</text>
+<text x="392" y="272.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Several rentals or a large</text><text x="392" y="294.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">sale</text>
+<circle cx="370" cy="326" r="11" fill="#D4AF37"/>
+<text x="370" y="331.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">?</text>
+<text x="392" y="332.1" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Audits and tax disputes</text>
+<path d="M320 58V358" fill="none" stroke="#C4683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8"/>
+<g id="note"><text x="20" y="387" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">As your training grows, the line moves. It never disappears.</text></g>
+</svg>

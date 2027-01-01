@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Three choices for a refund">
+<title>Three choices for a refund</title>
+<rect width="640" height="400" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Three choices for a refund</text></g>
+<rect x="170" y="58" width="300" height="70" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5"/>
+
+<text x="185" y="87" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Form 1040, line 34</text>
+<text x="185" y="111" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Amount you overpaid</text>
+<rect x="20" y="194" width="189.3" height="132" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+
+<text x="35" y="244" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">One account</text>
+<text x="35" y="268" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Fill in lines 35b, 35c,</text>
+<text x="35" y="288" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">and 35d.</text>
+<rect x="225.3" y="194" width="189.3" height="132" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+
+<text x="240.3" y="223" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Two or three</text>
+<text x="240.3" y="245" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">accounts</text>
+<text x="240.3" y="269" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Check the box on line</text>
+<text x="240.3" y="289" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">35a and attach Form</text>
+<text x="240.3" y="309" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">8888.</text>
+<rect x="430.7" y="194" width="189.3" height="132" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5"/>
+
+<text x="445.7" y="234" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Next year's tax</text>
+<text x="445.7" y="258" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Enter the amount on</text>
+<text x="445.7" y="278" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">line 36. It can't be</text>
+<text x="445.7" y="298" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">changed later.</text>
+<g id="branch"><path d="M320 128V161H114.66666666666667V185" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M114.7 194L108.1 183L121.3 183Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="branch"><path d="M320 128V185" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 194L313.4 183L326.6 183Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="branch"><path d="M320 128V161H525.3333333333334V185" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M525.3 194L518.7 183L531.9 183Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="note"><text x="20" y="355" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Choices can be combined: part of the overpayment on line 36, and the rest to one or</text><text x="20" y="375" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">more accounts.</text></g>
+</svg>

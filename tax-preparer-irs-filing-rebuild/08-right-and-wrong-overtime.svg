@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 284" role="img" aria-label="Which amount is right for Ulrich?">
+<title>Which amount is right for Ulrich?</title>
+<rect width="640" height="284" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Which amount is right for Ulrich?</text></g>
+<circle cx="36" cy="78" r="11" fill="#C0392B"/><path d="M32 74l8 8M40 74l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="74" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">All overtime pay</text>
+<text x="58" y="95" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">100 hours x $30</text>
+<rect x="290" y="58" width="240" height="40" rx="5" fill="#FBEFE8" stroke="#C4683A" stroke-width="2"/>
+<text x="540" y="84" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">3,000</text>
+<circle cx="36" cy="144" r="11" fill="#C0392B"/><path d="M32 140l8 8M40 140l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="140" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">The regular part</text>
+<text x="58" y="161" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">100 hours x $20</text>
+<rect x="290" y="124" width="160" height="40" rx="5" fill="#FBEFE8" stroke="#C4683A" stroke-width="2"/>
+<text x="460" y="150" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">2,000</text>
+<circle cx="36" cy="210" r="11" fill="#3E9B6B"/><path d="M31 210.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="206" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">The premium part</text>
+<text x="58" y="227" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">100 hours x $10</text>
+<rect x="290" y="190" width="80" height="40" rx="5" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="380" y="216" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">1,000</text>
+
+<g id="note"><text x="20" y="261" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">100 overtime hours, regular rate $20, overtime rate $30.</text></g>
+</svg>

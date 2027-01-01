@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 742" role="img" aria-label="Form 8879 with four areas labeled">
+<title>Form 8879 with four areas labeled</title>
+<rect width="640" height="742" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Form 8879 in four areas</text></g>
+<rect x="20" y="58" width="600" height="42" rx="0" fill="#1E2A8E"/>
+<text x="36" y="85" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">Form 8879, IRS e-file Signature Authorization</text>
+<rect x="20" y="100" width="600" height="42" rx="0" fill="#E8EAF6" stroke="#C5CBD8" stroke-width="1.5"/>
+<circle cx="46" cy="121" r="15" fill="#1E2A8E"/>
+<text x="46" y="127" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="72" y="127" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Top: who is signing</text>
+<rect x="20" y="142" width="600" height="38" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="38" y="167" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Jordan Pruitt</text>
+<text x="602" y="167" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="end">000-00-1001</text>
+<rect x="20" y="180" width="600" height="38" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="38" y="205" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">Submission Identification Number</text>
+<text x="602" y="205" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="end">added after filing</text>
+<rect x="20" y="218" width="600" height="42" rx="0" fill="#E8EAF6" stroke="#C5CBD8" stroke-width="1.5"/>
+<circle cx="46" cy="239" r="15" fill="#1E2A8E"/>
+<text x="46" y="245" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="72" y="245" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Part I: amounts from the return, 2026</text>
+<rect x="20" y="260" width="600" height="38" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="38" y="285" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">1  Adjusted gross income</text>
+<text x="602" y="285" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="end">38,446</text>
+<rect x="20" y="298" width="600" height="38" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="38" y="323" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">2  Total tax</text>
+<text x="602" y="323" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="end">2,431</text>
+<rect x="20" y="336" width="600" height="38" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="38" y="361" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">3  Federal income tax withheld</text>
+<text x="602" y="361" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="end">2,610</text>
+<rect x="20" y="374" width="600" height="38" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="38" y="399" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">4  Amount you want refunded to you</text>
+<text x="602" y="399" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="end">179</text>
+<rect x="20" y="412" width="600" height="38" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="38" y="437" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">5  Amount you owe</text>
+
+<rect x="20" y="450" width="600" height="42" rx="0" fill="#E8EAF6" stroke="#C5CBD8" stroke-width="1.5"/>
+<circle cx="46" cy="471" r="15" fill="#1E2A8E"/>
+<text x="46" y="477" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="72" y="477" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Part II: declaration, PIN, signature, date</text>
+<rect x="20" y="492" width="600" height="38" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="38" y="517" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">PIN: five digits, not all zeros</text>
+<text x="602" y="517" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="end">1 2 3 4 5</text>
+<rect x="20" y="530" width="600" height="92" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<g id="signature-line"><path d="M42 572l12 12M54 572l-12 12" fill="none" stroke="#C4683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M38 588H448" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M70 578c8 -30 20 -38 20 -24c0 12 -14 30 -8 28c8 -2 12 -22 18 -20c5 2 -4 18 3 18c8 0 10 -18 16 -17c5 1 -3 16 4 16c8 0 14 -32 20 -32c6 0 -12 32 -4 32c8 0 12 -14 18 -14c5 0 0 12 7 12c10 0 20 -8 34 -12" fill="none" stroke="#1E2A8E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><text x="38" y="608" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Jordan's signature</text><path d="M468 588H598" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="468" y="608" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Date</text><text x="474" y="580" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#1E2A8E" text-anchor="start">02/09/2027</text></g>
+<rect x="20" y="622" width="600" height="42" rx="0" fill="#E8EAF6" stroke="#C5CBD8" stroke-width="1.5"/>
+<circle cx="46" cy="643" r="15" fill="#1E2A8E"/>
+<text x="46" y="649" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="72" y="649" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">Part III: Practitioner PIN method only</text>
+<rect x="20" y="664" width="600" height="38" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="38" y="689" font-family="Arial, sans-serif" font-size="16" fill="#111827" text-anchor="start">The ERO enters an EFIN and PIN, then signs</text>
+
+<text x="36" y="722" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Simplified for practice</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="When the contract pays double">
+<title>When the contract pays double</title>
+<rect width="640" height="310" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">When the contract pays double</text></g>
+<g id="badge-check-current"><rect x="176.4" y="54" width="287.2" height="36" rx="18" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/><circle cx="199.4" cy="70" r="7" fill="none" stroke="#141B5C" stroke-width="2.4"/><path d="M204.40576 75l6 6" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="218.4" y="77.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Check current IRS instructions</text></g>
+<text x="20" y="143" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Time and a half</text>
+<rect x="190" y="110" width="200" height="54" rx="5" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<text x="290" y="134" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Regular</text>
+<text x="290" y="154" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="middle">$20</text>
+<rect x="394" y="110" width="110" height="54" rx="5" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="449" y="134" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Half</text>
+<text x="449" y="154" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="middle">$10</text>
+<text x="20" y="215" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Double time</text>
+<rect x="190" y="182" width="200" height="54" rx="5" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<text x="290" y="206" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Regular</text>
+<text x="290" y="226" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="middle">$20</text>
+<rect x="394" y="182" width="110" height="54" rx="5" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<text x="449" y="206" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Half</text>
+<text x="449" y="226" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="middle">$10</text>
+<rect x="508" y="182" width="110" height="54" rx="5" fill="#FBEFE8" stroke="#C4683A" stroke-width="2"/>
+<text x="563" y="206" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="middle">Contract</text>
+<text x="563" y="226" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1E2A8E" text-anchor="middle">$10</text>
+
+<g id="note"><text x="20" y="267" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">The gold half is the part federal law requires. The contract's extra $10 is generally not</text><text x="20" y="287" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">deductible.</text></g>
+</svg>

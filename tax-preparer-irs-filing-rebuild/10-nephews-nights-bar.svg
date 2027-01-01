@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Nights the nephews spent with their uncle">
+<title>Nights the nephews spent with their uncle</title>
+<rect width="640" height="300" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Were the boys there more than half of 2026?</text></g>
+<rect x="20" y="92" width="600" height="48" rx="6" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5"/>
+<rect x="419.5" y="92" width="200.5" height="48" rx="0" fill="#C4683A"/>
+<text x="219.7" y="122" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="middle">With their mother: 243 nights</text>
+<text x="519.7" y="122" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Uncle: 122 nights</text>
+<text x="20" y="80" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">January 1</text>
+<text x="419.5" y="80" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">September 1</text>
+<text x="620" y="80" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="end">December 31</text>
+<text x="20" y="182" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">Needed: 183 nights</text>
+<rect x="20" y="192" width="300.8" height="24" rx="4" fill="#3E9B6B"/>
+<text x="20" y="244" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#141B5C" text-anchor="start">He has: 122 nights</text>
+<rect x="20" y="254" width="200.5" height="24" rx="4" fill="#C4683A"/>
+<text x="230.5" y="272" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#C4683A" text-anchor="start">61 short</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 436" role="img" aria-label="The threshold line for simple and complex QBI cases">
+<title>The threshold line for simple and complex QBI cases</title>
+<rect width="640" height="436" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Where the simple method stops</text></g>
+<g id="badge-tax-year"><rect x="20" y="56" width="167.4" height="36" rx="18" fill="#1E2A8E"/><rect x="35" y="66" width="20" height="18" rx="3" fill="none" stroke="#D4AF37" stroke-width="2"/><path d="M35 72H55M40 63v5M50 63v5" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="64" y="79.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Tax year 2026</text></g>
+<text x="20" y="128" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Single and most other filers</text>
+<rect x="20" y="142" width="280" height="46" rx="0" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<rect x="300" y="142" width="200" height="46" rx="0" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<rect x="500" y="142" width="120" height="46" rx="0" fill="#FBEFE8" stroke="#C4683A" stroke-width="2"/>
+<text x="160" y="171" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">Form 8995</text>
+<text x="400" y="171" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">Limits phase in</text>
+<text x="560" y="171" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Full limits</text>
+<path d="M300 138V198M500 138V198" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="300" y="220" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">$201,750</text>
+<text x="500" y="220" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">$276,750</text>
+<text x="20" y="258" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Married filing jointly</text>
+<rect x="20" y="272" width="280" height="46" rx="0" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<rect x="300" y="272" width="200" height="46" rx="0" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2"/>
+<rect x="500" y="272" width="120" height="46" rx="0" fill="#FBEFE8" stroke="#C4683A" stroke-width="2"/>
+<text x="160" y="301" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">Form 8995</text>
+<text x="400" y="301" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">Limits phase in</text>
+<text x="560" y="301" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Full limits</text>
+<path d="M300 268V328M500 268V328" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="300" y="350" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">$403,500</text>
+<text x="500" y="350" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">$553,500</text>
+<g id="note"><text x="20" y="391" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Measure taxable income before the QBI deduction. Past the first mark, use Form 8995-A</text><text x="20" y="411" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">and refer the return. Amounts from Rev. Proc. 2025-32.</text></g>
+</svg>

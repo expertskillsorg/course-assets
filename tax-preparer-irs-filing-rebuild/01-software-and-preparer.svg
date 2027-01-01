@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 478" role="img" aria-label="What tax software does and what the preparer decides">
+<title>What tax software does and what the preparer decides</title>
+<rect width="640" height="478" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Software does the arithmetic. You decide.</text></g>
+<g id="panel"><rect x="20" y="58" width="292" height="400" rx="16" fill="#F5F7FC"/></g>
+<g id="panel"><rect x="328" y="58" width="292" height="400" rx="16" fill="#F5F7FC"/></g>
+<g id="laptop-lock" transform="translate(96 76) scale(0.88)"><rect x="22" y="6" width="116" height="82" rx="7" fill="#141B5C"/><rect x="29" y="13" width="102" height="68" rx="3" fill="#E8EAF6"/><path d="M6 92H154L146 106a6 6 0 0 1 -5 3H19a6 6 0 0 1 -5 -3Z" fill="#C5CBD8" stroke="#141B5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M66 92h28l-3 5h-22Z" fill="#374151" /><path d="M69 44V36a11 11 0 0 1 22 0V44" fill="none" stroke="#141B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><rect x="61" y="43" width="38" height="30" rx="5" fill="#D4AF37" stroke="#141B5C" stroke-width="2"/><circle cx="80" cy="55" r="4" fill="#141B5C"/><path d="M80 56V64" fill="none" stroke="#141B5C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="avatar" transform="translate(420 72) scale(0.92)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#3E9B6B" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#885537" /><circle cx="41" cy="50" r="4.5" fill="#885537"/><circle cx="79" cy="50" r="4.5" fill="#885537"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#A06A47"/><circle cx="41" cy="42" r="8" fill="#1F1A1D"/><circle cx="42" cy="31" r="9" fill="#1F1A1D"/><circle cx="50" cy="23" r="10" fill="#1F1A1D"/><circle cx="61" cy="20" r="10" fill="#1F1A1D"/><circle cx="71" cy="23" r="10" fill="#1F1A1D"/><circle cx="78" cy="32" r="9" fill="#1F1A1D"/><circle cx="79" cy="42" r="8" fill="#1F1A1D"/><circle cx="56" cy="29" r="8" fill="#1F1A1D"/><circle cx="66" cy="29" r="8" fill="#1F1A1D"/><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<text x="166" y="218" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">The software</text>
+<text x="474" y="218" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">The preparer</text>
+<rect x="34" y="236" width="264" height="42" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="50" y="263" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Adds and subtracts</text>
+<rect x="34" y="288" width="264" height="42" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="50" y="315" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Moves totals between forms</text>
+<rect x="34" y="340" width="264" height="42" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="50" y="367" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Looks up the tax</text>
+<rect x="34" y="392" width="264" height="42" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<text x="50" y="419" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Flags blank fields</text>
+<rect x="342" y="236" width="264" height="42" rx="8" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="358" y="263" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Is this fact true?</text>
+<rect x="342" y="288" width="264" height="42" rx="8" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="358" y="315" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Is anything missing?</text>
+<rect x="342" y="340" width="264" height="42" rx="8" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="358" y="367" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Which rule fits?</text>
+<rect x="342" y="392" width="264" height="42" rx="8" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2"/>
+<text x="358" y="419" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="start">Does the result make sense?</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 378" role="img" aria-label="Calendar marking the last six months of the year">
+<title>Calendar marking the last six months of the year</title>
+<rect width="640" height="378" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Halima's year: apart for all of the last six months</text></g>
+<text x="20" y="70" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">January to June: not tested</text>
+<rect x="20" y="82" width="90" height="80" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="65" y="104" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Jan</text>
+<rect x="28" y="118" width="74" height="30" rx="4" fill="#C4683A"/>
+<text x="65" y="138" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">home</text>
+<rect x="122" y="82" width="90" height="80" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="167" y="104" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Feb</text>
+<rect x="130" y="118" width="74" height="30" rx="4" fill="#C4683A"/>
+<text x="167" y="138" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">home</text>
+<rect x="224" y="82" width="90" height="80" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="269" y="104" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Mar</text>
+<rect x="232" y="118" width="74" height="30" rx="4" fill="#C4683A"/>
+<text x="269" y="138" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">home</text>
+<rect x="326" y="82" width="90" height="80" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="371" y="104" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Apr</text>
+<rect x="334" y="118" width="74" height="30" rx="4" fill="#C4683A"/>
+<text x="371" y="138" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">home</text>
+<rect x="428" y="82" width="90" height="80" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="473" y="104" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">May</text>
+<rect x="436" y="118" width="46.6" height="30" rx="4" fill="#C4683A"/>
+<path d="M482.62 114V152" fill="none" stroke="#111827" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="530" y="82" width="90" height="80" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5"/>
+<text x="575" y="104" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Jun</text>
+<text x="575" y="138" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">away</text>
+<text x="473" y="182" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Husband moves out May 20</text>
+<text x="20" y="220" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="start">July to December: a spouse in the home fails the test</text>
+<rect x="20" y="232" width="90" height="80" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="65" y="254" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Jul</text>
+<circle cx="65" cy="284" r="12.100000000000001" fill="#3E9B6B"/><path d="M59.5 284.55l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="122" y="232" width="90" height="80" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="167" y="254" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Aug</text>
+<circle cx="167" cy="284" r="12.100000000000001" fill="#3E9B6B"/><path d="M161.5 284.55l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="224" y="232" width="90" height="80" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="269" y="254" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Sep</text>
+<circle cx="269" cy="284" r="12.100000000000001" fill="#3E9B6B"/><path d="M263.5 284.55l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="326" y="232" width="90" height="80" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="371" y="254" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Oct</text>
+<circle cx="371" cy="284" r="12.100000000000001" fill="#3E9B6B"/><path d="M365.5 284.55l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="428" y="232" width="90" height="80" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="473" y="254" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Nov</text>
+<circle cx="473" cy="284" r="12.100000000000001" fill="#3E9B6B"/><path d="M467.5 284.55l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="530" y="232" width="90" height="80" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5"/>
+<text x="575" y="254" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Dec</text>
+<circle cx="575" cy="284" r="12.100000000000001" fill="#3E9B6B"/><path d="M569.5 284.55l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<g id="note"><text x="20" y="339" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">A tick means the spouse did not live in the home that month. A spouse who is only away</text><text x="20" y="359" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">for a while (deployment, hospital, work trip) still counts as living there.</text></g>
+</svg>

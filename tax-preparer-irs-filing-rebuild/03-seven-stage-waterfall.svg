@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 770" role="img" aria-label="Seven stages of Form 1040">
+<title>Seven stages of Form 1040</title>
+<rect width="640" height="770" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Seven stages, from person to result</text></g>
+<rect x="20" y="56" width="600" height="76" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<circle cx="50" cy="94" r="16" fill="#1E2A8E"/>
+<text x="50" y="100" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="78" y="80" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Who you are</text>
+<text x="78" y="101" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Name, filing status, dependents</text>
+<text x="78" y="121" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Top of page 1</text>
+<text x="606" y="100" font-family="'Courier New', monospace" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="end">Single</text>
+<path d="M320 134V143" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 152l-7 -11h14Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="29" y="154" width="582" height="76" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<circle cx="59" cy="192" r="16" fill="#1E2A8E"/>
+<text x="59" y="198" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="87" y="178" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">What came in</text>
+<text x="87" y="199" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Wages 39,850 + interest 180</text>
+<text x="87" y="219" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Lines 1a to 9</text>
+<text x="597" y="198" font-family="'Courier New', monospace" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="end">40,030</text>
+<path d="M320 232V241" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 250l-7 -11h14Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="38" y="252" width="564" height="76" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<circle cx="68" cy="290" r="16" fill="#1E2A8E"/>
+<text x="68" y="296" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="96" y="276" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">What comes off</text>
+<text x="96" y="297" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Adjustments 1,000, then deduction 16,100</text>
+<text x="96" y="317" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Lines 10 to 15</text>
+<text x="588" y="296" font-family="'Courier New', monospace" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="end">22,930</text>
+<path d="M320 330V339" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 348l-7 -11h14Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="47" y="350" width="546" height="76" rx="12" fill="#FBF6E3" stroke="#C4683A" stroke-width="2"/>
+<circle cx="77" cy="388" r="16" fill="#C4683A"/>
+<text x="77" y="394" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="105" y="374" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">The tax</text>
+<text x="105" y="395" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Tax on the 22,930 that is left</text>
+<text x="105" y="415" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Line 16</text>
+<text x="579" y="394" font-family="'Courier New', monospace" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="end">2,503</text>
+<path d="M320 428V437" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 446l-7 -11h14Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="56" y="448" width="528" height="76" rx="12" fill="#FBF6E3" stroke="#C4683A" stroke-width="2"/>
+<circle cx="86" cy="486" r="16" fill="#C4683A"/>
+<text x="86" y="492" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="114" y="472" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">The credits</text>
+<text x="114" y="493" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">A 200 credit lowers the tax</text>
+<text x="114" y="513" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Lines 19 to 24a</text>
+<text x="570" y="492" font-family="'Courier New', monospace" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="end">2,303</text>
+<path d="M320 526V535" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 544l-7 -11h14Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="65" y="546" width="510" height="76" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<circle cx="95" cy="584" r="16" fill="#1E2A8E"/>
+<text x="95" y="590" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="123" y="570" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">The payments</text>
+<text x="123" y="591" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">Tax already paid during the year</text>
+<text x="123" y="611" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Lines 25a to 33</text>
+<text x="561" y="590" font-family="'Courier New', monospace" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="end">2,750</text>
+<path d="M320 624V633" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M320 642l-7 -11h14Z" fill="#374151" stroke="#374151" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="74" y="644" width="492" height="76" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2"/>
+<circle cx="104" cy="682" r="16" fill="#3E9B6B"/>
+<text x="104" y="688" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+<text x="132" y="668" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">The result</text>
+<text x="132" y="689" font-family="Arial, sans-serif" font-size="15" fill="#111827" text-anchor="start">2,750 paid, minus 2,303 of total tax</text>
+<text x="132" y="709" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="start">Lines 34 to 37</text>
+<text x="552" y="688" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="end">Refund 447</text>
+<g id="note"><text x="20" y="749" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">Tax year 2026. Sample taxpayer: Marisol Tennant, single, under 65.</text></g>
+</svg>

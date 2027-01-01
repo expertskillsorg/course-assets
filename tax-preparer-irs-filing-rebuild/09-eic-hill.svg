@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-label="Hill-shaped graph of the Earned Income Credit for zero to three children">
+<title>Hill-shaped graph of the Earned Income Credit for zero to three children</title>
+<rect width="640" height="520" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The shape of the credit, not filing jointly</text></g>
+<g id="badge-tax-year"><rect x="20" y="52" width="167.4" height="36" rx="18" fill="#1E2A8E"/><rect x="35" y="62" width="20" height="18" rx="3" fill="none" stroke="#D4AF37" stroke-width="2"/><path d="M35 68H55M40 59v5M50 59v5" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="64" y="75.5" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Tax year 2026</text></g>
+<path d="M70 420H610" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="62" y="425" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">$0</text>
+<path d="M70 351.1111111111111H610" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="62" y="356.1" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">$2,000</text>
+<path d="M70 282.22222222222223H610" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="62" y="287.2" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">$4,000</text>
+<path d="M70 213.33333333333334H610" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="62" y="218.3" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">$6,000</text>
+<path d="M70 144.44444444444446H610" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="62" y="149.4" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="end">$8,000</text>
+<text x="70" y="442" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">$0</text>
+<text x="153.1" y="442" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">$10k</text>
+<text x="236.2" y="442" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">$20k</text>
+<text x="319.2" y="442" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">$30k</text>
+<text x="402.3" y="442" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">$40k</text>
+<text x="485.4" y="442" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">$50k</text>
+<text x="568.5" y="442" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="middle">$60k</text>
+<path d="M70 110V420H610" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="340" y="466" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Earned income</text>
+<path d="M70 420L221.9476923076923 136.48777777777775H268.47076923076924L593.1686153846155 420" fill="none" stroke="#141B5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70 420L221.9476923076923 168.00444444444446H268.47076923076924L557.0716923076923 420" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70 420L178.16615384615386 267.51444444444445H268.47076923076924L498.6187692307692 420" fill="none" stroke="#3E9B6B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70 420L142.11076923076922 397.12888888888887H160.22153846153844L232.3323076923077 420" fill="none" stroke="#C4683A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="368" y="113" width="250" height="25" rx="0" fill="#FFFFFF"/>
+<path d="M376 126h26" fill="none" stroke="#141B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="410" y="132" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">3 or more children: $8,231</text>
+<rect x="368" y="138" width="250" height="25" rx="0" fill="#FFFFFF"/>
+<path d="M376 151h26" fill="none" stroke="#1E2A8E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="410" y="157" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">2 children: $7,316</text>
+<rect x="368" y="163" width="250" height="25" rx="0" fill="#FFFFFF"/>
+<path d="M376 176h26" fill="none" stroke="#3E9B6B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="410" y="182" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">1 child: $4,427</text>
+<rect x="368" y="188" width="250" height="25" rx="0" fill="#FFFFFF"/>
+<path d="M376 201h26" fill="none" stroke="#C4683A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="410" y="207" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="start">No child: $664</text>
+<g id="note"><text x="20" y="497" font-family="Arial, sans-serif" font-size="15" fill="#374151" text-anchor="start">The label shows the most each group can get. Drawn from Publication 596 amounts.</text></g>
+</svg>
