@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 535" width="960" height="535" role="img">
+<title>resuscitation-record</title>
+<rect x="0" y="0" width="960" height="535" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">A resuscitation record with the key times marked</text></g>
+<rect x="24" y="73" width="912" height="446" rx="16" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25 125V89a15 15 0 0 1 15 -15H920a15 15 0 0 1 15 15V125Z" fill="#1E2A8E" />
+<text x="44" y="107" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">Time (a.m.)</text>
+<text x="172" y="107" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">What was seen and done</text>
+<text x="916" y="107" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="end">Key time</text>
+<rect x="40" y="141" width="104" height="44" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="170" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">3:10</text>
+<text x="172" y="170" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Found in bed 12: no response, gasping, no definite pulse</text>
+<text x="916" y="170" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#C4683A" text-anchor="end">Time found</text>
+<path d="M40 195L920 195" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="40" y="205" width="104" height="44" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="234" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">3:10</text>
+<text x="172" y="234" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Code called. CPR started, 30:2</text>
+<text x="916" y="234" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#C4683A" text-anchor="end">CPR started</text>
+<path d="M40 259L920 259" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="40" y="269" width="104" height="44" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="298" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">3:11</text>
+<text x="172" y="298" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">AED on, pads on. Shock advised. Shock 1 given</text>
+<text x="916" y="298" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#C4683A" text-anchor="end">Shock 1</text>
+<path d="M40 323L920 323" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="362" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">3:12</text>
+<text x="172" y="362" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Oxygen tubing found off, reconnected. Chest rising</text>
+<path d="M40 387L920 387" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="40" y="397" width="104" height="44" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="426" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">3:13</text>
+<text x="172" y="426" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Shock advised. Shock 2 given. CPR resumed at once</text>
+<text x="916" y="426" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#C4683A" text-anchor="end">Shock 2</text>
+<path d="M40 451L920 451" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="40" y="461" width="104" height="44" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="490" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">3:14</text>
+<text x="172" y="490" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Verbal report to Dr. Ishikawa. Code team took over</text>
+<text x="916" y="490" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#C4683A" text-anchor="end">Handover</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 661" width="960" height="661" role="img">
+<title>One 2-minute cycle around the AED</title>
+<rect x="0" y="0" width="960" height="661" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">One 2-minute cycle around the AED</text></g>
+<text x="138" y="168" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="end">Compressor</text>
+<text x="138" y="256" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="end">AED</text>
+<rect x="150" y="125" width="433.8" height="72" rx="8" fill="#3E9B6B" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="367.4" y="167.5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Cycles of 30:2, about 2 minutes</text>
+<rect x="586.8" y="125" width="184.2" height="72" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="679.4" y="156.5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Hands off: switch</text><text x="679.4" y="178.5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">here</text>
+<rect x="774" y="125" width="43.8" height="72" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="796.4" y="167.5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle"></text>
+<rect x="820.8" y="125" width="106.2" height="72" rx="8" fill="#3E9B6B" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="874.4" y="167.5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">30:2 again</text>
+<rect x="150" y="213" width="433.8" height="72" rx="8" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="367.4" y="255.5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Silent, or keeping time</text>
+<rect x="586.8" y="213" width="106.2" height="72" rx="8" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="640.4" y="255.5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Analyzes</text>
+<rect x="696" y="213" width="75" height="72" rx="8" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="734" y="243.4" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">Shock</text><text x="734" y="265.4" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">advised</text>
+<rect x="774" y="213" width="43.8" height="72" rx="8" fill="#D4AF37" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="796.4" y="255.5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle"></text>
+<path d="M800.5 227.24l-13.6 23.8h13.6l-8.5 21.76l20.4 -28.220000000000002h-13.6l6.8 -17.34z" fill="#141B5C" />
+<rect x="820.8" y="213" width="106.2" height="72" rx="8" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="874.4" y="255.5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Quiet</text>
+<path d="M149 115L149 289" fill="none" stroke="#C4683A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="154" y="107" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start">0:00</text>
+<path d="M585.8 115L585.8 289" fill="none" stroke="#C4683A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="586.8" y="107" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">2:00</text>
+<path d="M695 211L695 289" fill="none" stroke="#C4683A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="696" y="107" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">2:06</text>
+<path d="M773 115L773 289" fill="none" stroke="#C4683A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="770" y="87" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">2:08</text>
+<path d="M819.8 115L819.8 289" fill="none" stroke="#C4683A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="830.8" y="107" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">2:09</text>
+<text x="150" y="315" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="start">The last part of the line is stretched so that you can read it.</text>
+<rect x="40" y="347" width="880" height="42" rx="10" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="375" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">0:00</text>
+<text x="160" y="375" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Compressions restart. 30:2 for about 2 minutes</text>
+<rect x="40" y="397" width="880" height="42" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="425" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">1:30</text>
+<text x="160" y="425" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">&quot;Thirty seconds to switch. Emeka, you are next&quot;</text>
+<rect x="40" y="447" width="880" height="42" rx="10" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="475" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">2:00</text>
+<text x="160" y="475" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">The AED analyzes. Hands off, and the compressors switch</text>
+<rect x="40" y="497" width="880" height="42" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="525" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">2:06</text>
+<text x="160" y="525" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">&quot;Shock advised.&quot; One look, &quot;Clear!&quot;</text>
+<rect x="40" y="547" width="880" height="42" rx="10" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="575" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">2:08</text>
+<text x="160" y="575" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Shock</text>
+<rect x="40" y="597" width="880" height="42" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="625" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">2:09</text>
+<text x="160" y="625" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">The new compressor pushes. Hands were off for 9 seconds</text>
+</svg>

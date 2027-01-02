@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 647" width="960" height="647" role="img">
+<title>from-one-rescuer-to-two</title>
+<rect x="0" y="0" width="960" height="647" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">From one rescuer to two</text></g>
+<text x="116" y="160" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="end">Joelle</text>
+<text x="116" y="252" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="end">Hollis</text>
+<rect x="130" y="117" width="66.7" height="72" rx="6" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="163.3" y="148.6" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text><text x="163.3" y="169.6" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">breaths</text>
+<rect x="196.7" y="117" width="213.3" height="72" rx="6" fill="#3E9B6B" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="303.3" y="159.1" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">30 compressions</text>
+<rect x="410" y="117" width="120" height="72" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="470" y="159.1" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">To the head</text>
+<rect x="530" y="117" width="213.3" height="72" rx="6" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="636.7" y="148.6" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Airway open, mask</text><text x="636.7" y="169.6" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">sealed</text>
+<rect x="743.3" y="117" width="53.3" height="72" rx="6" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="770" y="159.1" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<rect x="796.7" y="117" width="133.3" height="72" rx="6" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="863.3" y="159.1" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Watches</text>
+<rect x="130" y="209" width="280" height="72" rx="6" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="270" y="251.1" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">AED on, pads on</text>
+<rect x="410" y="209" width="120" height="72" rx="6" fill="#FBEFE8" stroke="#C4683A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="470" y="251.1" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">Clear, shock</text>
+<rect x="530" y="209" width="213.3" height="72" rx="6" fill="#3E9B6B" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="636.7" y="251.1" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">30 compressions</text>
+<rect x="743.3" y="209" width="53.3" height="72" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="796.7" y="209" width="133.3" height="72" rx="6" fill="#3E9B6B" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="863.3" y="251.1" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">30 more</text>
+<path d="M130 109L130 287" fill="none" stroke="#C4683A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="130" y="101" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">1:30</text>
+<path d="M410 109L410 287" fill="none" stroke="#C4683A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="410" y="101" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">1:51</text>
+<path d="M530 109L530 287" fill="none" stroke="#C4683A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="530" y="101" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">2:00</text>
+<path d="M743.3 109L743.3 287" fill="none" stroke="#C4683A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="743.3" y="101" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">2:16</text>
+<rect x="24" y="351" width="912" height="48" rx="10" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="44" y="382" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">1:30</text>
+<text x="110" y="382" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Hollis arrives. &quot;AED and bag-mask here.&quot; Joelle gives her 2 breaths and goes on</text>
+<rect x="24" y="407" width="912" height="48" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="44" y="438" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">1:35</text>
+<text x="110" y="438" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Joelle compresses. Hollis turns on the AED, bares the chest, and places the pads</text>
+<rect x="24" y="463" width="912" height="48" rx="10" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="44" y="494" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">1:51</text>
+<text x="110" y="494" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">The AED analyzes. Joelle moves to the head. Hollis stays at the chest</text>
+<rect x="24" y="519" width="912" height="48" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="44" y="550" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">1:59</text>
+<text x="110" y="550" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Shock. Hollis starts compressions at 2:00</text>
+<rect x="24" y="575" width="912" height="48" rx="10" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="44" y="606" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">2:16</text>
+<text x="110" y="606" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Joelle gives 2 breaths with the bag-mask. The two-rescuer rhythm has begun</text>
+</svg>

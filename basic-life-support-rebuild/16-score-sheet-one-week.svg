@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 499" width="960" height="499" role="img">
+<title>score-sheet-one-week</title>
+<rect x="0" y="0" width="960" height="499" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">One week on the score sheet</text></g>
+<rect x="24" y="75" width="912" height="56" rx="8" fill="#141B5C" />
+<text x="67" y="110" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Day</text>
+<text x="158" y="110" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Ratio</text>
+<text x="289" y="110" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">30 s, no sound</text>
+<text x="446" y="110" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Longest pause</text>
+<text x="590" y="110" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">2-minute count</text>
+<text x="798" y="110" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">What to change</text>
+<rect x="24" y="131" width="912" height="62" rx="0" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="67" y="169" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">Mon</text>
+<text x="158" y="169" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">30:2</text>
+<rect x="247" y="142" width="84" height="40" rx="10" fill="#FBEFE8" stroke="#C4683A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="289" y="169" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">63</text>
+<rect x="404" y="142" width="84" height="40" rx="10" fill="#FBEFE8" stroke="#C4683A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="446" y="169" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">12 s</text>
+<rect x="548" y="142" width="84" height="40" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="590" y="169" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">150</text>
+<text x="798" y="169" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#374151" text-anchor="middle">Slow down. Shorter pause</text>
+<rect x="24" y="193" width="912" height="62" rx="0" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="67" y="231" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">Wed</text>
+<text x="158" y="231" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">30:2</text>
+<rect x="247" y="204" width="84" height="40" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="289" y="231" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">52</text>
+<rect x="404" y="204" width="84" height="40" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="446" y="231" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">9 s</text>
+<rect x="548" y="204" width="84" height="40" rx="10" fill="#FBEFE8" stroke="#C4683A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="590" y="231" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">145</text>
+<text x="798" y="231" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#374151" text-anchor="middle">Cup closer to the cushion</text>
+<rect x="24" y="255" width="912" height="62" rx="0" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="67" y="293" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">Fri</text>
+<text x="158" y="293" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">30:2</text>
+<rect x="247" y="266" width="84" height="40" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="289" y="293" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">55</text>
+<rect x="404" y="266" width="84" height="40" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="446" y="293" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">7 s</text>
+<rect x="548" y="266" width="84" height="40" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="590" y="293" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">155</text>
+<text x="798" y="293" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#374151" text-anchor="middle">Keep this pace</text>
+<rect x="24" y="317" width="912" height="62" rx="0" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="67" y="355" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">Sat</text>
+<text x="158" y="355" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">15:2</text>
+<rect x="247" y="328" width="84" height="40" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="289" y="355" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">55</text>
+<rect x="404" y="328" width="84" height="40" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="446" y="355" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">4 s</text>
+<rect x="548" y="328" width="84" height="40" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="590" y="355" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">150</text>
+<text x="798" y="355" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#374151" text-anchor="middle">First try at 15. Keep it</text>
+<rect x="24" y="379" width="912" height="62" rx="0" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="67" y="417" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">Sun</text>
+<text x="158" y="417" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">30:2</text>
+<rect x="247" y="390" width="84" height="40" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="289" y="417" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">56</text>
+<rect x="404" y="390" width="84" height="40" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="446" y="417" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">6 s</text>
+<rect x="548" y="390" width="84" height="40" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="590" y="417" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="middle">168</text>
+<text x="798" y="417" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#374151" text-anchor="middle">Nothing. Same again</text>
+<text x="480" y="475" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Green: in range. Orange: work on this next</text>
+</svg>

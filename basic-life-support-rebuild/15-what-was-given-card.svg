@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 531" width="960" height="531" role="img">
+<title>what-was-given-card</title>
+<rect x="0" y="0" width="960" height="531" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">What was given: a card for the ambulance crew</text></g>
+<rect x="24" y="75" width="912" height="378" rx="16" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25 127V91a15 15 0 0 1 15 -15H920a15 15 0 0 1 15 15V127Z" fill="#1E2A8E" />
+<text x="48" y="109" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="start">What</text>
+<text x="388" y="109" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="start">When</text>
+<text x="568" y="109" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="start">How much</text>
+<text x="48" y="171" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Sedative</text>
+<text x="388" y="171" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#C4683A" text-anchor="start">10:38</text>
+<text x="568" y="171" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Name and dose from the record</text>
+<path d="M40 195L920 195" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="48" y="233" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Local anesthetic</text>
+<text x="388" y="233" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#C4683A" text-anchor="start">10:42</text>
+<text x="568" y="233" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Name, amount, and which side</text>
+<path d="M40 257L920 257" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="48" y="295" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Sedative, second dose</text>
+<text x="388" y="295" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#C4683A" text-anchor="start">10:47</text>
+<text x="568" y="295" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Name and dose from the record</text>
+<path d="M40 319L920 319" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="48" y="357" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Oxygen by bag-mask</text>
+<text x="388" y="357" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#C4683A" text-anchor="start">10:52</text>
+<text x="568" y="357" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">15 liters a minute</text>
+<path d="M40 381L920 381" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="48" y="419" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Naloxone</text>
+<text x="388" y="419" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#C4683A" text-anchor="start">None</text>
+<text x="568" y="419" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">No opioid was used</text>
+<g><rect x="258.7" y="467" width="442.6" height="38" rx="17" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-chip="1"/><text x="480" y="493.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Copy it from the record. Never from memory</text></g>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 471" width="960" height="471" role="img">
+<title>when-to-switch</title>
+<rect x="0" y="0" width="960" height="471" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">When to switch</text></g>
+<text x="40" y="95" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">AED attached: switch while it analyzes</text>
+<rect x="40" y="111" width="425.8" height="72" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="252.9" y="153.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">About 2 minutes of 30:2</text>
+<rect x="465.8" y="111" width="28.4" height="72" rx="0" fill="#C4683A" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="494.2" y="111" width="425.8" height="72" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="707.1" y="153.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">About 2 minutes of 30:2</text>
+<circle cx="480" cy="211" r="20" fill="#C4683A" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M471 206L483.8 206" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M490 206L482.2 210.7L482.2 201.3Z" fill="#FFFFFF" />
+<path d="M489 217L476.2 217" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M470 217L477.8 212.3L477.8 221.7Z" fill="#FFFFFF" />
+<text x="514" y="218" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Switch during the analysis</text>
+<text x="40" y="285" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">No AED yet: switch during the breaths after cycle 5</text>
+<rect x="40" y="301" width="70.3" height="72" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="75.1" y="343.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<rect x="110.3" y="301" width="17.7" height="72" rx="0" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="128" y="301" width="70.3" height="72" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="163.1" y="343.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<rect x="198.3" y="301" width="17.7" height="72" rx="0" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="216" y="301" width="70.3" height="72" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="251.1" y="343.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<rect x="286.3" y="301" width="17.7" height="72" rx="0" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="304" y="301" width="70.3" height="72" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="339.1" y="343.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<rect x="374.3" y="301" width="17.7" height="72" rx="0" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="392" y="301" width="70.3" height="72" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="427.1" y="343.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<rect x="462.3" y="301" width="17.7" height="72" rx="0" fill="#C4683A" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="480" y="301" width="70.3" height="72" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="515.1" y="343.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<rect x="550.3" y="301" width="17.7" height="72" rx="0" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="568" y="301" width="70.3" height="72" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="603.1" y="343.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<rect x="638.3" y="301" width="17.7" height="72" rx="0" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="656" y="301" width="70.3" height="72" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="691.1" y="343.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<rect x="726.3" y="301" width="17.7" height="72" rx="0" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="744" y="301" width="70.3" height="72" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="779.1" y="343.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<rect x="814.3" y="301" width="17.7" height="72" rx="0" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="832" y="301" width="70.3" height="72" rx="0" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="867.1" y="343.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<rect x="902.3" y="301" width="17.7" height="72" rx="0" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="471.1" cy="401" r="20" fill="#C4683A" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M462.1 396L474.9 396" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M481.1 396L473.3 400.7L473.3 391.3Z" fill="#FFFFFF" />
+<path d="M480.1 407L467.4 407" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M461.1 407L468.9 402.3L468.9 411.7Z" fill="#FFFFFF" />
+<text x="514" y="408" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Switch during these breaths</text>
+<rect x="250" y="439" width="20" height="16" rx="3" fill="#3E9B6B" />
+<text x="278" y="453" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="start">Compressions</text>
+<rect x="430" y="439" width="20" height="16" rx="3" fill="#D4AF37" />
+<text x="458" y="453" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="start">Breaths</text>
+<rect x="610" y="439" width="20" height="16" rx="3" fill="#C4683A" />
+<text x="638" y="453" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="start">Switch</text>
+</svg>

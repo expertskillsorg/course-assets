@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 321" width="960" height="321" role="img">
+<title>people-move-between-pathways</title>
+<rect x="0" y="0" width="960" height="321" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">People move between pathways</text></g>
+<path d="M284 167L338.5 167" fill="none" stroke="#C4683A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M351 167L335.4 176.4L335.4 157.6Z" fill="#C4683A" />
+<path d="M609 167L663.5 167" fill="none" stroke="#C4683A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M676 167L660.4 176.4L660.4 157.6Z" fill="#C4683A" />
+<path d="M351 211L296.5 211" fill="none" stroke="#3E9B6B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M284 211L299.6 201.6L299.6 220.4Z" fill="#3E9B6B" />
+<path d="M676 211L621.5 211" fill="none" stroke="#3E9B6B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M609 211L624.6 201.6L624.6 220.4Z" fill="#3E9B6B" />
+<path d="M155 127C155 73 805 73 805 121" fill="none" stroke="#C4683A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M805 107L805 117.6" fill="none" stroke="#C4683A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><path d="M805 128L797.2 115L812.8 115Z" fill="#C4683A" />
+<g><rect x="30" y="131" width="250" height="110" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="155" y="179.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">1. Monitor</text><text x="155" y="207.6" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="middle">Breathing and a pulse</text></g>
+<g><rect x="355" y="131" width="250" height="110" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="480" y="179.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">2. Rescue breathing</text><text x="480" y="207.6" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="middle">A pulse only</text></g>
+<g><rect x="680" y="131" width="250" height="110" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="805" y="179.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">3. CPR</text><text x="805" y="207.6" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="middle">No definite pulse</text></g>
+<path d="M180 291L230 291" fill="none" stroke="#C4683A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="244" y="298" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">getting worse</text>
+<path d="M520 291L570 291" fill="none" stroke="#3E9B6B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="584" y="298" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">getting better</text>
+</svg>

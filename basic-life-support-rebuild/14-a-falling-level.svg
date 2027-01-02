@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 511" width="960" height="511" role="img">
+<title>Mrs. Vandermeer: four scores in fifteen minutes</title>
+<rect x="0" y="0" width="960" height="511" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Mrs. Vandermeer: four scores in fifteen minutes</text></g>
+<rect x="210" y="93" width="726" height="88" rx="8" fill="#EAF5EF" />
+<text x="44" y="146" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#141B5C" text-anchor="middle">A</text>
+<text x="76" y="145" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Alert</text>
+<rect x="210" y="185" width="726" height="88" rx="8" fill="#E8EAF6" />
+<text x="44" y="238" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#141B5C" text-anchor="middle">V</text>
+<text x="76" y="237" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Voice</text>
+<rect x="210" y="277" width="726" height="88" rx="8" fill="#FBF6E3" />
+<text x="44" y="330" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#141B5C" text-anchor="middle">P</text>
+<text x="76" y="329" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Pain</text>
+<rect x="210" y="369" width="726" height="88" rx="8" fill="#FAEAE8" />
+<text x="44" y="422" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#141B5C" text-anchor="middle">U</text>
+<text x="76" y="421" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="start">Unresponsive</text>
+<path d="M290 139L470 139" fill="none" stroke="#C4683A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M470 139L650 231" fill="none" stroke="#C4683A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M650 231L830 323" fill="none" stroke="#C4683A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="290" cy="139" r="20" fill="#C4683A" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="290" y="147" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="290" y="489" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">2:05</text>
+<circle cx="470" cy="139" r="20" fill="#C4683A" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="470" y="147" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="470" y="489" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">2:10</text>
+<circle cx="650" cy="231" r="20" fill="#C4683A" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="650" y="239" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">V</text>
+<text x="650" y="489" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">2:15</text>
+<circle cx="830" cy="323" r="20" fill="#C4683A" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="830" y="331" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">P</text>
+<text x="830" y="489" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">2:20</text>
+<g><path d="M714 145L656 211" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M714 145L656 211" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="656" cy="211" r="5" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><g><rect x="700" y="107" width="227.4" height="38" rx="17" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-chip="1"/><text x="813.7" y="133.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">First drop: report now</text></g></g>
+<g><path d="M830 387L830 343" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M830 387L830 343" fill="none" stroke="#C0392B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="830" cy="343" r="5" fill="#C0392B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><g><rect x="600" y="387" width="326.1" height="63" rx="17" fill="#FAEAE8" stroke="#C0392B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-chip="1"/><text x="763.1" y="413.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Jaw thrust, check breathing and</text><text x="763.1" y="438.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">pulse</text></g></g>
+</svg>

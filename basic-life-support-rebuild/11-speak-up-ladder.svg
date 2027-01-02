@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 563" width="960" height="563" role="img">
+<title>speak-up-ladder</title>
+<rect x="0" y="0" width="960" height="563" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">The speak-up ladder</text></g>
+<path d="M120 457L120 71" fill="none" stroke="#C9A27A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M836 457L836 71" fill="none" stroke="#C9A27A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="98" y="357" width="760" height="72" rx="14" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="138" cy="393" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="138" y="399.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="172" y="400" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#141B5C" text-anchor="start">Observe</text>
+<text x="300" y="400" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Look again. Is the chest really moving too little?</text>
+<rect x="98" y="265" width="760" height="72" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="138" cy="301" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="138" y="307.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="172" y="308" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#141B5C" text-anchor="start">State</text>
+<text x="300" y="308" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">&quot;Compressions are shallow.&quot;</text>
+<rect x="98" y="173" width="760" height="72" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="138" cy="209" r="16" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="138" y="215.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#111827" text-anchor="middle">3</text>
+<text x="172" y="216" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#141B5C" text-anchor="start">Suggest</text>
+<text x="300" y="216" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">&quot;Push deeper, at least 2 inches.&quot;</text>
+<rect x="98" y="81" width="760" height="72" rx="14" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="138" cy="117" r="16" fill="#C4683A" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="138" y="123.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="172" y="124" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#141B5C" text-anchor="start">Insist</text>
+<text x="300" y="124" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">&quot;Switch now. Kwame, take over.&quot;</text>
+<path d="M900 443L900 95.6" fill="none" stroke="#1E2A8E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M900 81L910.9 99.2L889.1 99.2Z" fill="#1E2A8E" />
+<g><rect x="24" y="475" width="912" height="51" rx="14" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="480" y="507.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Danger right now? Skip the lower steps: &quot;Stop! Hand on the bed!&quot;</text></g>
+</svg>

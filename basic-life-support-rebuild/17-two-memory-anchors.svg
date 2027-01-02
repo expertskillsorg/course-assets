@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 583" width="960" height="583" role="img">
+<title>two-memory-anchors</title>
+<rect x="0" y="0" width="960" height="583" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Two memory anchors: six links, five measures</text></g>
+<text x="24" y="93" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">The chain of survival: what has to happen, in order</text>
+<rect x="298" y="154" width="52" height="18" rx="9" fill="#FFFFFF" stroke="#8E97A8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="610" y="154" width="52" height="18" rx="9" fill="#FFFFFF" stroke="#8E97A8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="298" y="274" width="52" height="18" rx="9" fill="#FFFFFF" stroke="#8E97A8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="610" y="274" width="52" height="18" rx="9" fill="#FFFFFF" stroke="#8E97A8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M792 211V223H168V235" fill="none" stroke="#8E97A8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="24" y="115" width="288" height="96" rx="46" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="62" cy="163" r="16" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="62" y="169.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="188" y="145.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Recognition and</text><text x="188" y="170.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">emergency</text><text x="188" y="195.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">activation</text>
+<rect x="336" y="115" width="288" height="96" rx="46" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="374" cy="163" r="16" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="374" y="169.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="500" y="170.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">High-quality CPR</text>
+<rect x="648" y="115" width="288" height="96" rx="46" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="686" cy="163" r="16" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="686" y="169.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="812" y="170.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Defibrillation</text>
+<rect x="24" y="235" width="288" height="96" rx="46" fill="#FBF6E3" stroke="#D4AF37" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="62" cy="283" r="16" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="62" y="289.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#111827" text-anchor="middle">4</text>
+<text x="188" y="277.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Advanced</text><text x="188" y="302.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">resuscitation</text>
+<rect x="336" y="235" width="288" height="96" rx="46" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="374" cy="283" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="374" y="289.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="500" y="277.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Post-cardiac arrest</text><text x="500" y="302.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">care</text>
+<rect x="648" y="235" width="288" height="96" rx="46" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="686" cy="283" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="686" y="289.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="812" y="277.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Recovery and</text><text x="812" y="302.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">survivorship</text>
+<text x="24" y="377" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">The five measures: how well link 2 is done</text>
+<rect x="24" y="397" width="172" height="168" rx="14" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="24" y="397" width="172" height="48" rx="14" fill="#3E9B6B" />
+<rect x="24" y="425" width="172" height="20" rx="0" fill="#3E9B6B" />
+<text x="110" y="428" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Rate</text>
+<text x="110" y="500" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">100 to 120 a</text><text x="110" y="523" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">minute</text>
+<rect x="209" y="397" width="172" height="168" rx="14" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="209" y="397" width="172" height="48" rx="14" fill="#3E9B6B" />
+<rect x="209" y="425" width="172" height="20" rx="0" fill="#3E9B6B" />
+<text x="295" y="428" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Depth</text>
+<text x="295" y="477" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Adult at least 2</text><text x="295" y="500" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">inches, child</text><text x="295" y="523" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">about 2, infant</text><text x="295" y="546" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">about 1.5</text>
+<rect x="394" y="397" width="172" height="168" rx="14" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="394" y="397" width="172" height="48" rx="14" fill="#3E9B6B" />
+<rect x="394" y="425" width="172" height="20" rx="0" fill="#3E9B6B" />
+<text x="480" y="428" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Recoil</text>
+<text x="480" y="500" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Full height after</text><text x="480" y="523" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">every push</text>
+<rect x="579" y="397" width="172" height="168" rx="14" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="579" y="397" width="172" height="48" rx="14" fill="#3E9B6B" />
+<rect x="579" y="425" width="172" height="20" rx="0" fill="#3E9B6B" />
+<text x="665" y="428" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Pauses</text>
+<text x="665" y="500" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Under 10 seconds</text><text x="665" y="523" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">each</text>
+<rect x="764" y="397" width="172" height="168" rx="14" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="764" y="397" width="172" height="48" rx="14" fill="#3E9B6B" />
+<rect x="764" y="425" width="172" height="20" rx="0" fill="#3E9B6B" />
+<text x="850" y="428" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Ventilation</text>
+<text x="850" y="500" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">1 second, chest</text><text x="850" y="523" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">just rises</text>
+</svg>

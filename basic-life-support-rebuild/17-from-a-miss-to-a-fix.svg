@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 275" width="960" height="275" role="img">
+<title>from-a-miss-to-a-fix</title>
+<rect x="0" y="0" width="960" height="275" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">From a miss to a fix</text></g>
+<rect x="24" y="69" width="212" height="190" rx="16" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="130" cy="103" r="18" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="130" y="110.6" font-family="Arial, Helvetica, sans-serif" font-size="20.7" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="130" y="151" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">Mark</text>
+<text x="130" y="197.5" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Put a cross beside the</text><text x="130" y="221.5" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">case you missed</text>
+<path d="M238 164L246.7 164" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M255 164L244.6 170.2L244.6 157.8Z" fill="#1E2A8E" />
+<rect x="257" y="69" width="212" height="190" rx="16" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="363" cy="103" r="18" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="363" y="110.6" font-family="Arial, Helvetica, sans-serif" font-size="20.7" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="363" y="151" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">Sort</text>
+<text x="363" y="197.5" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Find its topic on the</text><text x="363" y="221.5" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">score grid</text>
+<path d="M471 164L479.7 164" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M488 164L477.6 170.2L477.6 157.8Z" fill="#1E2A8E" />
+<rect x="490" y="69" width="212" height="190" rx="16" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="596" cy="103" r="18" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="596" y="110.6" font-family="Arial, Helvetica, sans-serif" font-size="20.7" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="596" y="151" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">Return</text>
+<text x="596" y="197.5" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Open the one lesson</text><text x="596" y="221.5" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">in the last column</text>
+<path d="M704 164L712.7 164" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M721 164L710.6 170.2L710.6 157.8Z" fill="#1E2A8E" />
+<rect x="723" y="69" width="212" height="190" rx="16" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="829" cy="103" r="18" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="829" y="110.6" font-family="Arial, Helvetica, sans-serif" font-size="20.7" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="829" y="151" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">Repeat</text>
+<text x="829" y="197.5" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Try the missed cases</text><text x="829" y="221.5" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">again after two days</text>
+</svg>

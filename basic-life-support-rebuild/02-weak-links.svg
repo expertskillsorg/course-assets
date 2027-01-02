@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 590" width="960" height="590" role="img">
+<title>Three weak links</title>
+<rect x="0" y="0" width="960" height="590" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Three weak links</text></g>
+<g><rect x="24" y="84" width="912" height="134" rx="16" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="44" y="158" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">A late call</text>
+<rect x="276" y="122" width="94" height="58" rx="29" fill="#FFFFFF" stroke="#C0392B" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="52 20"/>
+<text x="323" y="159" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<rect x="380" y="122" width="94" height="58" rx="29" fill="#FFFFFF" stroke="#D4AF37" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<text x="427" y="159" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<rect x="484" y="122" width="94" height="58" rx="29" fill="#FFFFFF" stroke="#D4AF37" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<text x="531" y="159" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="768" y="145.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Everything after it starts 3</text><text x="768" y="170.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">minutes late</text>
+<g><rect x="24" y="234" width="912" height="134" rx="16" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="44" y="308" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Slow, shallow CPR</text>
+<rect x="276" y="272" width="94" height="58" rx="29" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<text x="323" y="309" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<rect x="380" y="272" width="94" height="58" rx="29" fill="#FFFFFF" stroke="#C0392B" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="52 20"/>
+<text x="427" y="309" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<rect x="484" y="272" width="94" height="58" rx="29" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<text x="531" y="309" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="768" y="295.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">The brain gets even less than</text><text x="768" y="320.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">partial flow</text>
+<g><rect x="24" y="384" width="912" height="134" rx="16" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="44" y="458" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">A delayed shock</text>
+<rect x="276" y="422" width="94" height="58" rx="29" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<text x="323" y="459" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<rect x="380" y="422" width="94" height="58" rx="29" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<text x="427" y="459" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<rect x="484" y="422" width="94" height="58" rx="29" fill="#FFFFFF" stroke="#C0392B" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="52 20"/>
+<text x="531" y="459" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="768" y="445.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">A shockable rhythm goes</text><text x="768" y="470.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">untreated</text>
+<g><rect x="105" y="540" width="129.9" height="36" rx="17" fill="#FAEAE8" stroke="#C0392B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-chip="1"/><text x="170" y="564.5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">Cracked link</text></g>
+<g><rect x="360.3" y="540" width="135.3" height="36" rx="17" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-chip="1"/><text x="428" y="564.5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">Delayed by it</text></g>
+<g><rect x="620.7" y="540" width="138.5" height="36" rx="17" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-chip="1"/><text x="690" y="564.5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">Done on time</text></g>
+</svg>

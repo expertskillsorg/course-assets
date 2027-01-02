@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 373" width="960" height="373" role="img">
+<title>personal-renewal-timeline</title>
+<rect x="0" y="0" width="960" height="373" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Your own renewal timeline</text></g>
+<path d="M50 219L910 219" fill="none" stroke="#C5CBD8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M930 219l-26 -14v28z" fill="#C5CBD8" />
+<circle cx="80" cy="219" r="19" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="170" cy="219" r="11" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="250" cy="219" r="11" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="330" cy="219" r="11" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="490" cy="219" r="11" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="570" cy="219" r="11" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="650" cy="219" r="11" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="730" cy="219" r="11" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="810" cy="219" r="11" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="410" cy="219" r="19" fill="#D4AF37" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="860" cy="219" r="19" fill="#C4683A" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M80 161L80 199" fill="none" stroke="#8E97A8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<g><rect x="24" y="73" width="230" height="88" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="139" y="110.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">You finish the course</text><text x="139" y="138.6" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="middle">Put the dates in now</text></g>
+<path d="M410 161L410 199" fill="none" stroke="#8E97A8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<g><rect x="296" y="73" width="230" height="104" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="411" y="105.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Guidelines are</text><text x="411" y="130.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">revised</text><text x="411" y="159.1" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="middle">Review the course again</text></g>
+<path d="M860 161L860 199" fill="none" stroke="#8E97A8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<g><rect x="706" y="73" width="230" height="88" rx="14" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="821" y="110.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The next revision</text><text x="821" y="138.6" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="middle">Review it once more</text></g>
+<g><rect x="24" y="263" width="446" height="92" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="247" y="302.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Every green dot: one 15-minute refresher</text><text x="247" y="330.6" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="middle">Once a month: adult, child, infant, AED, choking</text></g>
+<g><rect x="490" y="263" width="446" height="101" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="713" y="295.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">After a revision: a full review</text><text x="713" y="324.1" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="middle">Find what changed, and replace your old notes and</text><text x="713" y="346.1" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="middle">cards</text></g>
+</svg>

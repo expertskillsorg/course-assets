@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 469" width="960" height="469" role="img">
+<title>airway-devices-to-recognize</title>
+<rect x="0" y="0" width="960" height="469" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Know them when you see them</text></g>
+<rect x="24" y="69" width="296" height="380" rx="16" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="172" y="107" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">Oral airway</text>
+<path d="M120 179V255" fill="none" stroke="#5E9CC4" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M120 181V253" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M120 217H172Q230 217 230 283" fill="none" stroke="#5E9CC4" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M120 217H172Q230 217 230 282" fill="none" stroke="#DCEBF7" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M134 217H172Q228 217 230 275" fill="none" stroke="#5E9CC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="172" y="356" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Curved and rigid, with a flange at</text><text x="172" y="379" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">the lips</text>
+<text x="172" y="421.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Only with no gag reflex</text>
+<rect x="332" y="69" width="296" height="380" rx="16" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="480" y="107" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">Nasal airway</text>
+<path d="M416 189Q482 185 522 225Q546 251 548 291" fill="none" stroke="#4E9A78" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M416 189Q482 185 522 225Q546 251 548 289" fill="none" stroke="#BFE3D0" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M398 165L424 177V201L398 215Z" fill="#BFE3D0" stroke="#4E9A78" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="480" y="356" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Soft tube through a nostril, flared</text><text x="480" y="379" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">at the end</text>
+<text x="480" y="421.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Placed by trained staff</text>
+<rect x="640" y="69" width="296" height="380" rx="16" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="788" y="107" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">Advanced airway</text>
+<path d="M728 173Q790 177 816 229T854 305" fill="none" stroke="#5E9CC4" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M728 173Q790 177 816 229T854 305" fill="none" stroke="#DCEBF7" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="702" y="159" width="30" height="28" rx="5" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="838" cy="269" rx="24" ry="15" fill="#CFE6F5" stroke="#5E9CC4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" transform="rotate(62 838 269)"/>
+<path d="M804 211Q780 237 768 265" fill="none" stroke="#8E97A8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="764" cy="275" rx="8" ry="13" fill="#F1F5FC" stroke="#8E97A8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="788" y="356" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Tube into or over the windpipe;</text><text x="788" y="379" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">the bag connects to it</text>
+<text x="788" y="421.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Compressions do not pause</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 597" width="960" height="597" role="img">
+<title>three-checks-timed</title>
+<rect x="0" y="0" width="960" height="597" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Three checks, three findings</text></g>
+<text x="230" y="93" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">0 s</text>
+<text x="470" y="93" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">5 s</text>
+<text x="710" y="93" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">10 s</text>
+<rect x="20" y="105" width="920" height="142" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="30" y="147.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Mr.</text><text x="30" y="172.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Lindholm</text>
+<text x="30" y="209" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">7 seconds</text>
+<text x="222" y="155" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111827" text-anchor="end">Chest</text>
+<text x="222" y="217" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111827" text-anchor="end">Pulse</text>
+<path d="M230.0 147.0L235.7 143.5L241.4 140.2L247.1 137.2L252.8 134.7L258.5 132.8L264.2 131.5L269.9 131.0L275.6 131.3L281.3 132.3L286.9 134.0L292.6 136.3L298.3 139.2L304.0 142.4L309.7 145.8L315.4 149.3L321.1 152.7L326.8 155.8L332.5 158.5L338.2 160.7L343.9 162.2L349.6 162.9L355.3 162.9L361.0 162.1L366.7 160.6L372.4 158.5L378.1 155.8L383.8 152.7L389.5 149.3L395.2 145.8L400.8 142.4L406.5 139.1L412.2 136.3L417.9 134.0L423.6 132.3L429.3 131.3L435.0 131.0L440.7 131.5L446.4 132.8L452.1 134.7L457.8 137.3L463.5 140.3L469.2 143.6L474.9 147.1L480.6 150.5L486.3 153.8L492.0 156.8L497.7 159.3L503.4 161.3L509.1 162.5L514.7 163.0L520.4 162.7L526.1 161.7L531.8 160.0L537.5 157.6L543.2 154.8L548.9 151.5L554.6 148.1L560.3 144.6L566.0 141.2" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M230 215H247L254 189L261 215H290.2L297.2 189L304.2 215H333.4L340.4 189L347.4 215H376.6L383.6 189L390.6 215H419.79999999999995L426.79999999999995 189L433.79999999999995 215H463L470 189L477 215H506.20000000000005L513.2 189L520.2 215H566" fill="none" stroke="#C4683A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M566 111L566 239" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="826" y="147.5" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Breathing and a pulse</text>
+<g><rect x="778.3" y="186" width="95.3" height="38" rx="17" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-chip="1"/><text x="826" y="212.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Monitor</text></g>
+<rect x="20" y="267" width="920" height="142" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="30" y="309.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Mrs.</text><text x="30" y="334.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Castellano</text>
+<text x="30" y="371" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">8 seconds</text>
+<text x="222" y="317" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111827" text-anchor="end">Chest</text>
+<text x="222" y="379" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111827" text-anchor="end">Pulse</text>
+<path d="M230 313H383.6L398 283L417.20000000000005 313H614" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M230 377H247L254 351L261 377H290.2L297.2 351L304.2 377H333.4L340.4 351L347.4 377H376.6L383.6 351L390.6 377H419.79999999999995L426.79999999999995 351L433.79999999999995 377H463L470 351L477 377H506.20000000000005L513.2 351L520.2 377H549.4L556.4 351L563.4 377H614" fill="none" stroke="#C4683A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M614 273L614 401" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="826" y="309.5" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">A pulse, only gasps</text>
+<g><rect x="730.1" y="348" width="191.7" height="38" rx="17" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-chip="1"/><text x="826" y="374.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Rescue breathing</text></g>
+<rect x="20" y="429" width="920" height="142" rx="14" fill="#F5F7FC" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="30" y="484.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Mr. Achebe</text>
+<text x="30" y="533" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">10 seconds</text>
+<text x="222" y="479" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111827" text-anchor="end">Chest</text>
+<text x="222" y="541" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#111827" text-anchor="end">Pulse</text>
+<path d="M230 475L710 475" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="470" y="537" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#374151" text-anchor="middle">nothing you can be sure of</text>
+<path d="M710 435L710 563" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="826" y="471.5" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">No definite pulse</text>
+<g><rect x="791.4" y="510" width="69.2" height="38" rx="17" fill="#FBEFE8" stroke="#C4683A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-chip="1"/><text x="826" y="536.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">CPR</text></g>
+</svg>

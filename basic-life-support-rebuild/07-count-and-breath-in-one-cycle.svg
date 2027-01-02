@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 489" width="960" height="489" role="img">
+<title>count-and-breath-in-one-cycle</title>
+<rect x="0" y="0" width="960" height="489" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">The count and the breaths in one cycle</text></g>
+<text x="118" y="124" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="end">Compressor</text>
+<text x="118" y="220" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="end">Voice</text>
+<text x="118" y="316" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="end">Ventilator</text>
+<rect x="130" y="81" width="640" height="72" rx="8" fill="#3E9B6B" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="450" y="123.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">30 compressions</text>
+<rect x="770" y="81" width="160" height="72" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="850" y="123.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Hands hover</text>
+<rect x="130" y="177" width="480" height="72" rx="8" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="370" y="219.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">&quot;1, 2, 3, 4 ...&quot; low and even</text>
+<rect x="610" y="177" width="160" height="72" rx="8" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="690" y="207.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">&quot;27, 28, 29, 30&quot;</text><text x="690" y="231.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">louder</text>
+<rect x="770" y="177" width="160" height="72" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="850" y="219.1" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">&quot;Breath, breath&quot;</text>
+<rect x="130" y="273" width="480" height="72" rx="8" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="370" y="315.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Airway open, watches depth, recoil, and rate</text>
+<rect x="610" y="273" width="160" height="72" rx="8" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="690" y="303.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Mask sealed,</text><text x="690" y="327.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">hand on the bag</text>
+<rect x="770" y="273" width="160" height="72" rx="8" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="850" y="303.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">2 breaths, 1</text><text x="850" y="327.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">second each</text>
+<path d="M770 73L770 361" fill="none" stroke="#C4683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<path d="M930 73L930 361" fill="none" stroke="#C4683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<text x="130" y="385" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">0 s</text>
+<text x="770" y="385" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">16 s</text>
+<text x="930" y="385" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="end">20 s</text>
+<g><rect x="54.1" y="405" width="851.9" height="63" rx="17" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-chip="1"/><text x="480" y="431.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Breaths start as 30 ends. Compressions restart as breath 2 finishes: a pause of about 4</text><text x="480" y="456.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">seconds</text></g>
+</svg>

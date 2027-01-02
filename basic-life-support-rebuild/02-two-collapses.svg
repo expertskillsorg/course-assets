@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img">
+<title>Same collapse, with and without CPR</title>
+<rect x="0" y="0" width="960" height="470" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Same collapse, same ambulance, 8 minutes</text></g>
+<text x="70" y="120" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">A neighbor starts CPR at 1 minute</text>
+<rect x="70" y="136" width="768" height="64" rx="12" fill="#B9BEC9" stroke="#8E97A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="166" y="136" width="672" height="64" rx="12" fill="#3E9B6B" stroke="#37805f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="502" y="176" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">CPR: blood is moving for about 7 minutes</text>
+<path d="M70 202L70 212" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="232" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">0</text>
+<path d="M166 202L166 212" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="166" y="232" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">1</text>
+<path d="M262 202L262 212" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="262" y="232" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">2</text>
+<path d="M358 202L358 212" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="358" y="232" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">3</text>
+<path d="M454 202L454 212" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="454" y="232" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">4</text>
+<path d="M550 202L550 212" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="550" y="232" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">5</text>
+<path d="M646 202L646 212" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="646" y="232" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">6</text>
+<path d="M742 202L742 212" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="742" y="232" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">7</text>
+<path d="M838 202L838 212" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="838" y="232" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">8</text>
+<path d="M838 130V206" fill="none" stroke="#D4AF37" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="870" y="165.8" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Crew</text>
+<text x="70" y="310" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">No one starts CPR</text>
+<rect x="70" y="326" width="768" height="64" rx="12" fill="#B9BEC9" stroke="#8E97A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="454" y="366" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">No blood flow for 8 minutes</text>
+<path d="M70 392L70 402" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="422" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">0</text>
+<path d="M166 392L166 402" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="166" y="422" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">1</text>
+<path d="M262 392L262 402" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="262" y="422" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">2</text>
+<path d="M358 392L358 402" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="358" y="422" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">3</text>
+<path d="M454 392L454 402" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="454" y="422" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">4</text>
+<path d="M550 392L550 402" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="550" y="422" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">5</text>
+<path d="M646 392L646 402" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="646" y="422" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">6</text>
+<path d="M742 392L742 402" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="742" y="422" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">7</text>
+<path d="M838 392L838 402" fill="none" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="838" y="422" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111827" text-anchor="middle">8</text>
+<path d="M838 320V396" fill="none" stroke="#D4AF37" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="870" y="355.8" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Crew</text>
+<text x="480" y="456" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Minutes after the collapse</text>
+</svg>

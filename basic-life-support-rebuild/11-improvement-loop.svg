@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 547" width="960" height="547" role="img">
+<title>improvement-loop</title>
+<rect x="0" y="0" width="960" height="547" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">The improvement loop</text></g>
+<path d="M620 141Q703.6 171.2 747.4 231.2" fill="none" stroke="#1E2A8E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M756 243L736.5 234.7L754.1 221.9Z" fill="#1E2A8E" />
+<path d="M756 359Q704 432.5 633.6 459.7" fill="none" stroke="#1E2A8E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M620 465L633 448.2L640.9 468.6Z" fill="#1E2A8E" />
+<path d="M340 465Q256 432.5 212.4 370.9" fill="none" stroke="#1E2A8E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M204 359L223.4 367.5L205.6 380.2Z" fill="#1E2A8E" />
+<path d="M204 243Q256.4 171.2 326.3 145.9" fill="none" stroke="#1E2A8E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M340 141L326.6 157.5L319.2 136.9Z" fill="#1E2A8E" />
+<rect x="348" y="77" width="264" height="92" rx="18" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="480" y="117" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">Event</text>
+<text x="480" y="147" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Times and facts are recorded</text>
+<rect x="648" y="255" width="264" height="92" rx="18" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="780" y="295" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">Debrief</text>
+<text x="780" y="325" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Five questions, no blame</text>
+<rect x="348" y="433" width="264" height="92" rx="18" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="480" y="473" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">One change</text>
+<text x="480" y="503" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">One owner, one date</text>
+<rect x="48" y="255" width="264" height="92" rx="18" fill="#FBEFE8" stroke="#C4683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="180" y="295" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">Practice</text>
+<text x="180" y="325" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Drill the change as a team</text>
+<text x="480" y="277.9" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">The next team</text><text x="480" y="306.9" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">starts from a</text><text x="480" y="335.9" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">better place</text>
+</svg>

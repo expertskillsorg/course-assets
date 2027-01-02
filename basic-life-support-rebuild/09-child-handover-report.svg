@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 481" width="960" height="481" role="img">
+<title>child-handover-report</title>
+<rect x="0" y="0" width="960" height="481" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">What the next team needs to hear</text></g>
+<rect x="24" y="71" width="912" height="58" rx="12" fill="#E8EAF6" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="58" cy="100" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="58" y="106.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="94" y="107" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Who</text>
+<text x="300" y="107" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">&quot;Dev, 6 years old, about 45 pounds&quot;</text>
+<rect x="24" y="137" width="912" height="58" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="58" cy="166" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="58" y="172.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="94" y="173" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">What happened</text>
+<text x="300" y="173" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">&quot;Severe asthma. Stopped breathing normally at 10:42&quot;</text>
+<rect x="24" y="203" width="912" height="58" rx="12" fill="#E8EAF6" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="58" cy="232" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="58" y="238.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="94" y="239" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">What we found</text>
+<text x="300" y="239" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">&quot;Pulse 84, then 42 with poor perfusion&quot;</text>
+<rect x="24" y="269" width="912" height="58" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="58" cy="298" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="58" y="304.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="94" y="305" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">What we did</text>
+<text x="300" y="305" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">&quot;Breaths first. CPR from 10:43, for just under 4 minutes&quot;</text>
+<rect x="24" y="335" width="912" height="58" rx="12" fill="#E8EAF6" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="58" cy="364" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="58" y="370.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="94" y="371" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">The AED</text>
+<text x="300" y="371" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">&quot;Child pads on. Two analyses, no shock&quot;</text>
+<rect x="24" y="401" width="912" height="58" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="58" cy="430" r="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="58" y="436.7" font-family="Arial, Helvetica, sans-serif" font-size="18.4" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="94" y="437" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">How he is now</text>
+<text x="300" y="437" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">&quot;Pulse about 96. We are still breathing for him&quot;</text>
+</svg>

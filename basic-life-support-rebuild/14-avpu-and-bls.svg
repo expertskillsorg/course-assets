@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 606" width="960" height="606" role="img">
+<title>What each level means for the BLS rescuer</title>
+<rect x="0" y="0" width="960" height="606" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">What each level means for the BLS rescuer</text></g>
+<text x="150" y="101" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">Level</text>
+<text x="400" y="101" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">Airway</text>
+<text x="730" y="101" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">Do</text>
+<rect x="24" y="119" width="912" height="86" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="70" cy="162" r="27" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="172" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="112" y="169" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Alert</text>
+<text x="400" y="156.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Airway is probably</text><text x="400" y="181.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">safe</text>
+<text x="730" y="156.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Keep still. Repeat the score, and report</text><text x="730" y="181.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">any change</text>
+<rect x="24" y="215" width="912" height="86" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="70" cy="258" r="27" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="268" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#FFFFFF" text-anchor="middle">V</text>
+<text x="112" y="265" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Voice</text>
+<text x="400" y="252.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Airway may not stay</text><text x="400" y="277.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">safe</text>
+<text x="730" y="265.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Stay at the head. Watch every breath</text>
+<rect x="24" y="311" width="912" height="86" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="70" cy="354" r="27" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="364" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#FFFFFF" text-anchor="middle">P</text>
+<text x="112" y="361" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Pain</text>
+<text x="400" y="361.2" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Airway is at risk</text>
+<text x="730" y="348.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Jaw thrust. Check breathing and pulse</text><text x="730" y="373.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">together</text>
+<rect x="24" y="407" width="912" height="86" rx="14" fill="#FAEAE8" stroke="#C0392B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="70" cy="450" r="27" fill="#C0392B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="460" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#FFFFFF" text-anchor="middle">U</text>
+<text x="112" y="457" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Unresponsive</text>
+<text x="400" y="444.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Airway is</text><text x="400" y="469.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">unprotected</text>
+<text x="730" y="444.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Shout for help. Check breathing and</text><text x="730" y="469.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">pulse together</text>
+<g><rect x="24" y="509" width="912" height="79" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="480" y="541.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">P or U: check for at least 5 and no more than 10 seconds</text><text x="480" y="570.1" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="middle">Then choose the pathway: monitor, rescue breathing, or CPR</text></g>
+</svg>

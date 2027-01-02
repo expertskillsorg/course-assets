@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 710" width="960" height="710" role="img">
+<title>pulse-check-in-severe-cold</title>
+<rect x="0" y="0" width="960" height="710" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Checking a pulse in severe cold</text></g>
+<rect x="24" y="73" width="449" height="190" rx="16" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="248" y="109" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">Usual body temperature</text>
+<path d="M68 171h32l7 -30 l9 52 l9 -22 h15h32l7 -30 l9 52 l9 -22 h15h32l7 -30 l9 52 l9 -22 h15h32l7 -30 l9 52 l9 -22 h15h32l7 -30 l9 52 l9 -22 h15" fill="none" stroke="#3E9B6B" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="248" y="239" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="middle">Strong and regular under your fingers</text>
+<rect x="487" y="73" width="449" height="190" rx="16" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="711" y="109" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">Severe cold</text>
+<path d="M531 171h140l7 -13 l9 22 l9 -9 h15h140l7 -13 l9 22 l9 -9 h15" fill="none" stroke="#C4683A" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="711" y="239" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#111827" text-anchor="middle">Slow, faint, easy to miss</text>
+<path d="M480 374L480 392.7" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M480 400L474.5 390.9L485.5 390.9Z" fill="#374151" />
+<path d="M270 460L244 460" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M244 460L244 574.7" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M244 582L238.5 572.9L249.5 572.9Z" fill="#374151" />
+<path d="M690 460L716 460" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M716 460L716 574.7" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M716 582L710.5 572.9L721.5 572.9Z" fill="#374151" />
+<g><rect x="200" y="295" width="560" height="79" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="480" y="327.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Check breathing and pulse together, with care</text><text x="480" y="356.1" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="middle">Both can be very slow and faint</text></g>
+<g><path d="M480 400L690 460L480 520L270 460Z" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="480" y="467.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Definitely a pulse?</text></g>
+<g><rect x="24" y="582" width="440" height="104" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="244" y="614.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Yes: breathing normally, monitor. If not,</text><text x="244" y="639.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">rescue breathing</text><text x="244" y="668.1" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="middle">Gentle handling. Keep warming</text></g>
+<g><rect x="496" y="582" width="440" height="79" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="716" y="614.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">No, or you are in doubt: start CPR</text><text x="716" y="643.1" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="middle">AED as soon as it arrives. Dry the chest first</text></g>
+</svg>

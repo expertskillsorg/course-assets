@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 834" width="960" height="834" role="img">
+<title>from-adult-to-child</title>
+<rect x="0" y="0" width="960" height="834" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">From adult BLS to child BLS</text></g>
+<rect x="244" y="69" width="340" height="48" rx="12" fill="#1E2A8E" />
+<text x="414" y="101" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">Adult</text>
+<rect x="590" y="69" width="346" height="48" rx="12" fill="#3E9B6B" />
+<text x="763" y="101" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">Child</text>
+<rect x="24" y="125" width="214" height="74" rx="10" fill="#F5F7FC" />
+<text x="36" y="169.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Depth</text>
+<rect x="244" y="125" width="340" height="74" rx="10" fill="#E8EAF6" />
+<text x="414" y="156.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">At least 2 inches (5 cm), not more</text><text x="414" y="181.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">than 2.4 inches (6 cm)</text>
+<rect x="590" y="125" width="346" height="74" rx="10" fill="#EAF5EF" />
+<text x="763" y="156.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">About 2 inches (5 cm), at least one</text><text x="763" y="181.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">third of the chest</text>
+<rect x="24" y="206" width="214" height="74" rx="10" fill="#F5F7FC" />
+<text x="36" y="250.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Hands</text>
+<rect x="244" y="206" width="340" height="74" rx="10" fill="#E8EAF6" />
+<text x="414" y="250.2" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Two</text>
+<rect x="590" y="206" width="346" height="74" rx="10" fill="#EAF5EF" />
+<text x="763" y="237.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">One or two, whichever reaches the</text><text x="763" y="262.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">depth</text>
+<rect x="24" y="287" width="214" height="74" rx="10" fill="#F5F7FC" />
+<text x="36" y="318.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Two or more</text><text x="36" y="343.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">rescuers</text>
+<rect x="244" y="287" width="340" height="74" rx="10" fill="#E8EAF6" />
+<text x="414" y="331.2" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">30:2</text>
+<rect x="590" y="287" width="346" height="74" rx="10" fill="#EAF5EF" />
+<text x="763" y="331.2" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">15:2</text>
+<rect x="24" y="368" width="214" height="49" rx="10" fill="#F5F7FC" />
+<text x="36" y="399.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Rescue breathing</text>
+<rect x="244" y="368" width="340" height="49" rx="10" fill="#E8EAF6" />
+<text x="414" y="399.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">1 breath every 6 seconds</text>
+<rect x="590" y="368" width="346" height="49" rx="10" fill="#EAF5EF" />
+<text x="763" y="399.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">1 breath every 2 to 3 seconds</text>
+<rect x="24" y="424" width="214" height="74" rx="10" fill="#F5F7FC" />
+<text x="36" y="455.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Pulse under 60,</text><text x="36" y="480.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">poor perfusion</text>
+<rect x="244" y="424" width="340" height="74" rx="10" fill="#E8EAF6" />
+<text x="414" y="468.2" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Keep giving breaths</text>
+<rect x="590" y="424" width="346" height="74" rx="10" fill="#EAF5EF" />
+<text x="763" y="455.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Compressions, if good breaths</text><text x="763" y="480.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">have not corrected it</text>
+<rect x="24" y="505" width="214" height="74" rx="10" fill="#F5F7FC" />
+<text x="36" y="549.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Alone, no phone</text>
+<rect x="244" y="505" width="340" height="74" rx="10" fill="#E8EAF6" />
+<text x="414" y="549.2" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Go for help and the AED first</text>
+<rect x="590" y="505" width="346" height="74" rx="10" fill="#EAF5EF" />
+<text x="763" y="536.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">Collapse seen: go first. Not seen:</text><text x="763" y="561.7" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="middle">about 2 minutes of CPR first</text>
+<g><rect x="24" y="594" width="912" height="220" rx="16" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="480" y="633.6" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">What stays the same</text><circle cx="55" cy="663" r="13" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M49.1 663l4.2 4.5l7.8 -9.1" fill="none" stroke="#FFFFFF" stroke-width="2.86" stroke-linecap="round" stroke-linejoin="round" /><text x="82" y="670.2" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Lower half of the breastbone</text><circle cx="55" cy="702" r="13" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M49.1 702l4.2 4.5l7.8 -9.1" fill="none" stroke="#FFFFFF" stroke-width="2.86" stroke-linecap="round" stroke-linejoin="round" /><text x="82" y="709.2" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">100 to 120 compressions a minute, with full recoil</text><circle cx="55" cy="741" r="13" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M49.1 741l4.2 4.5l7.8 -9.1" fill="none" stroke="#FFFFFF" stroke-width="2.86" stroke-linecap="round" stroke-linejoin="round" /><text x="82" y="748.2" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">Every pause under 10 seconds</text><circle cx="55" cy="780" r="13" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M49.1 780l4.2 4.5l7.8 -9.1" fill="none" stroke="#FFFFFF" stroke-width="2.86" stroke-linecap="round" stroke-linejoin="round" /><text x="82" y="787.2" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#111827" text-anchor="start">30:2 when you are alone</text></g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 501" width="960" height="501" role="img">
+<title>skills-fade-and-refresh</title>
+<rect x="0" y="0" width="960" height="501" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">Why short refreshers work</text></g>
+<path d="M110 81L110 411" fill="none" stroke="#111827" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M110 411L916 411" fill="none" stroke="#111827" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="112" y="101" width="790" height="80" rx="0" fill="#EAF5EF" />
+<text x="122" y="95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#3E9B6B" text-anchor="start">Ready to use</text>
+<path d="M110 121C241.66666666666666 231 439.1666666666667 336 900 373" fill="none" stroke="#C4683A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M110 121Q169.25 135 241.66666666666666 163L241.66666666666666 123Q300.91666666666663 135 373.3333333333333 163L373.3333333333333 123Q432.58333333333337 135 505 163L505 123Q564.25 135 636.6666666666666 163L636.6666666666666 123Q695.9166666666666 135 768.3333333333334 163L768.3333333333334 123Q827.5833333333334 135 900 163" fill="none" stroke="#3E9B6B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="241.7" cy="123" r="8" fill="#D4AF37" stroke="#9c8135" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M241.7 411L241.7 420" fill="none" stroke="#111827" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="373.3" cy="123" r="8" fill="#D4AF37" stroke="#9c8135" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M373.3 411L373.3 420" fill="none" stroke="#111827" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="505" cy="123" r="8" fill="#D4AF37" stroke="#9c8135" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M505 411L505 420" fill="none" stroke="#111827" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="636.7" cy="123" r="8" fill="#D4AF37" stroke="#9c8135" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M636.7 411L636.7 420" fill="none" stroke="#111827" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="768.3" cy="123" r="8" fill="#D4AF37" stroke="#9c8135" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M768.3 411L768.3 420" fill="none" stroke="#111827" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="64" y="231" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#374151" text-anchor="middle">How</text>
+<text x="64" y="253" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#374151" text-anchor="middle">much</text>
+<text x="64" y="275" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#374151" text-anchor="middle">you can</text>
+<text x="64" y="297" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#374151" text-anchor="middle">do</text>
+<text x="505" y="447" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#374151" text-anchor="middle">Months after you finish</text>
+<g><path d="M636.7 201L636.7 131" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M636.7 201L636.7 131" fill="none" stroke="#3E9B6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="636.7" cy="131" r="5" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><g><rect x="600" y="201" width="241.6" height="63" rx="17" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-chip="1"/><text x="720.8" y="227.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">A short refresher every</text><text x="720.8" y="252.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">month</text></g></g>
+<g><path d="M354.9 311L399.7 284" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M354.9 311L399.7 284" fill="none" stroke="#C4683A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="399.7" cy="284" r="5" fill="#C4683A" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><g><rect x="170" y="311" width="198.9" height="63" rx="17" fill="#FBEFE8" stroke="#C4683A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-chip="1"/><text x="269.4" y="337.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">One practice, then</text><text x="269.4" y="362.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">nothing</text></g></g>
+<text x="480" y="481" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="middle">A sketch of the pattern, not measured data</text>
+</svg>

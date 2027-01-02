@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 539" width="960" height="539" role="img">
+<title>sbar-handover-card</title>
+<rect x="0" y="0" width="960" height="539" rx="0" fill="#FFFFFF" />
+<g><text x="480" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#141B5C" text-anchor="middle">SBAR handover card</text></g>
+<rect x="24" y="73" width="912" height="102" rx="16" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 74H40a15 15 0 0 0 -15 15V159a15 15 0 0 0 15 15H100Z" fill="#1E2A8E" />
+<text x="62" y="139" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="118" y="117" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Situation</text>
+<text x="118" y="141.1" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="start">Who, and what is</text><text x="118" y="161.1" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="start">happening now</text>
+<path d="M344 87L344 161" fill="none" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="362" y="131.2" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">&quot;Mrs. Ferreira, 71, in cardiac arrest. CPR in progress.&quot;</text>
+<rect x="24" y="187" width="912" height="102" rx="16" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 188H40a15 15 0 0 0 -15 15V273a15 15 0 0 0 15 15H100Z" fill="#3E9B6B" />
+<text x="62" y="253" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="middle">B</text>
+<text x="118" y="231" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Background</text>
+<text x="118" y="265.1" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="start">What led to this</text>
+<path d="M344 201L344 275" fill="none" stroke="#3E9B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="362" y="231.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">&quot;Admitted for pneumonia. Sedative at 3:00, awake then.</text><text x="362" y="258.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Found at 3:10.&quot;</text>
+<rect x="24" y="301" width="912" height="102" rx="16" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 302H40a15 15 0 0 0 -15 15V387a15 15 0 0 0 15 15H100Z" fill="#D4AF37" />
+<text x="62" y="367" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#141B5C" text-anchor="middle">A</text>
+<text x="118" y="345" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Assessment</text>
+<text x="118" y="369.1" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="start">What you found and did,</text><text x="118" y="389.1" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="start">with times</text>
+<path d="M344 315L344 389" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="362" y="345.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">&quot;Gasping, no pulse. CPR at 3:10. Two shocks, at 3:11 and</text><text x="362" y="372.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">3:13. No pulse so far.&quot;</text>
+<rect x="24" y="415" width="912" height="102" rx="16" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 416H40a15 15 0 0 0 -15 15V501a15 15 0 0 0 15 15H100Z" fill="#C4683A" />
+<text x="62" y="481" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="middle">R</text>
+<text x="118" y="459" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Recommendation</text>
+<text x="118" y="483.1" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="start">What you need or suggest</text><text x="118" y="503.1" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#374151" text-anchor="start">next</text>
+<path d="M344 429L344 503" fill="none" stroke="#C4683A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="362" y="459.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">&quot;Take over the airway and the lead. Next analysis is at</text><text x="362" y="486.7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">3:15.&quot;</text>
+</svg>
