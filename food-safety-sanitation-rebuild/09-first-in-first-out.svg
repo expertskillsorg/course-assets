@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 444" role="img" aria-label="Older stock in front and on top, newer stock behind and below">
+<title>Older stock in front and on top, newer stock behind and below</title>
+<rect width="640" height="444" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">First in, first out</text></g>
+<rect x="20" y="57" width="293" height="300" rx="12" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2" />
+<text x="166.5" y="89" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Shelf, seen from the side</text>
+<path d="M36 237H298" fill="none" stroke="#374151" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<g id="box"><rect x="48" y="169" width="70" height="64" rx="3" fill="#D9B27C" stroke="#B58A52" stroke-width="2.5" /><path d="M48 184.36H118M77.4 169v15.36M88.6 169v15.36" fill="none" stroke="#B58A52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="box"><rect x="128" y="169" width="70" height="64" rx="3" fill="#D9B27C" stroke="#B58A52" stroke-width="2.5" /><path d="M128 184.36H198M157.4 169v15.36M168.6 169v15.36" fill="none" stroke="#B58A52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="box"><rect x="208" y="169" width="70" height="64" rx="3" fill="#D9B27C" stroke="#B58A52" stroke-width="2.5" /><path d="M208 184.36H278M237.4 169v15.36M248.6 169v15.36" fill="none" stroke="#B58A52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="49" y="196" width="68" height="26" rx="4" fill="#fff" stroke="#1E2A8E" stroke-width="2" /><text x="83" y="215" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="middle">May 30</text>
+<rect x="129" y="196" width="68" height="26" rx="4" fill="#fff" stroke="#1E2A8E" stroke-width="2" /><text x="163" y="215" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="middle">May 30</text>
+<rect x="209" y="196" width="68" height="26" rx="4" fill="#fff" stroke="#C4683A" stroke-width="2" /><text x="243" y="215" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#C4683A" text-anchor="middle">May 16</text>
+<path d="M60 131L117.2 131" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M130 131L117.2 138.7L117.2 123.3Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="50" y="117" font-family="Arial, sans-serif" font-size="17" fill="#1E2A8E" text-anchor="start">new goes in at the back</text>
+<path d="M214 261L279.2 261" fill="none" stroke="#C4683A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M292 261L279.2 268.7L279.2 253.3Z" fill="#C4683A" stroke="#C4683A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="292" y="289" font-family="Arial, sans-serif" font-size="17" fill="#C4683A" text-anchor="end">old comes out at the front</text>
+<text x="52" y="333" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">back</text>
+<text x="282" y="333" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="end">front</text>
+<rect x="327" y="57" width="293" height="300" rx="12" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2" />
+<text x="473.5" y="89" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Stack, seen from the front</text>
+<g id="box"><rect x="404" y="127" width="140" height="60" rx="3" fill="#D9B27C" stroke="#B58A52" stroke-width="2.5" /><path d="M404 141.4H544M462.8 127v14.399999999999999M485.2 127v14.399999999999999" fill="none" stroke="#B58A52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="box"><rect x="404" y="191" width="140" height="60" rx="3" fill="#D9B27C" stroke="#B58A52" stroke-width="2.5" /><path d="M404 205.4H544M462.8 191v14.399999999999999M485.2 191v14.399999999999999" fill="none" stroke="#B58A52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="box"><rect x="404" y="255" width="140" height="60" rx="3" fill="#D9B27C" stroke="#B58A52" stroke-width="2.5" /><path d="M404 269.4H544M462.8 255v14.399999999999999M485.2 255v14.399999999999999" fill="none" stroke="#B58A52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="440" y="150" width="68" height="26" rx="4" fill="#fff" stroke="#C4683A" stroke-width="2" /><text x="474" y="169" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#C4683A" text-anchor="middle">May 16</text>
+<rect x="440" y="214" width="68" height="26" rx="4" fill="#fff" stroke="#1E2A8E" stroke-width="2" /><text x="474" y="233" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="middle">May 30</text>
+<rect x="440" y="278" width="68" height="26" rx="4" fill="#fff" stroke="#1E2A8E" stroke-width="2" /><text x="474" y="297" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="middle">May 30</text>
+<path d="M345 319H602" fill="none" stroke="#374151" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="474" y="113" font-family="Arial, sans-serif" font-size="17" fill="#C4683A" text-anchor="middle">old on top</text>
+<text x="474" y="345" font-family="Arial, sans-serif" font-size="17" fill="#1E2A8E" text-anchor="middle">new underneath</text>
+<g id="card"><rect x="20" y="369" width="600" height="55" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><text x="38" y="398.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Shelve new stock second. Move the old stock first.</text></g>
+</svg>

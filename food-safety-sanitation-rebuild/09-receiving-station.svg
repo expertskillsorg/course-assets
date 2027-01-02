@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 536" role="img" aria-label="Receiving area set up before a delivery">
+<title>Receiving area set up before a delivery</title>
+<rect width="640" height="536" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Ready before the 7:00 am truck</text></g>
+<rect x="20" y="55" width="600" height="350" rx="10" fill="#F4F1E8" stroke="#C5CBD8" stroke-width="2" />
+<rect x="20" y="365" width="600" height="40" rx="0" fill="#D9D4C5" />
+<rect x="52" y="95" width="84" height="112" rx="6" fill="#8A6D3B" stroke="#141B5C" stroke-width="2.5" />
+<rect x="59" y="109" width="70" height="90" rx="2" fill="#fff" stroke="#C5CBD8" stroke-width="2" />
+<rect x="78" y="88" width="32" height="14" rx="4" fill="#374151" />
+<text x="94" y="131.1" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="middle">LOG</text>
+<path d="M66 141h56M66 157h56M66 173h56M66 189h56" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="176" y="117" width="26" height="86" rx="6" fill="#CFE0F4" stroke="#141B5C" stroke-width="2.5" />
+<path d="M189 113v70" fill="none" stroke="#8E97A8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="161" y="83" width="56" height="32" rx="7" fill="#141B5C" />
+<rect x="167" y="89" width="44" height="20" rx="3" fill="#F2F7EE" />
+<rect x="44" y="281" width="262" height="12" rx="3" fill="#C9CFDA" stroke="#141B5C" stroke-width="2.5" />
+<path d="M62 293v84M288 293v84" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="62" y="237" width="62" height="44" rx="6" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" />
+<rect x="58" y="227" width="70" height="14" rx="5" fill="#1E2A8E" />
+<path d="M84 227l6 -14l10 6l8 -10l-4 18z" fill="#fff" stroke="#1E2A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="93" y="266.4" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#1E2A8E" text-anchor="middle">WIPES</text>
+<path d="M150 281l14 -46h74l-14 46z" fill="#fff" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M166 247h56M163 258h56M160 269h40" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M250 277l30 -34" fill="none" stroke="#1E2A8E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M248 280l4 -5" fill="none" stroke="#111827" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330 205v150h104" fill="none" stroke="#141B5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M318 205h12" fill="none" stroke="#141B5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="330" y="337" width="108" height="10" rx="2" fill="#374151" />
+<circle cx="350" cy="361" r="11" fill="#141B5C"/>
+<circle cx="420" cy="361" r="11" fill="#141B5C"/>
+<rect x="468" y="95" width="136" height="272" rx="6" fill="#DCEBF7" stroke="#141B5C" stroke-width="4" />
+<path d="M474 165H598" fill="none" stroke="#374151" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M474 235H598" fill="none" stroke="#374151" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M474 305H598" fill="none" stroke="#374151" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<g id="pan"><path d="M495.1 140.8H534.9L532 157H498Z" fill="#9C4326" /><path d="M484 129H546M490 129L498 159H532L540 129" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="pan"><path d="M495.1 280.8H534.9L532 297H498Z" fill="#F2C9B0" /><path d="M484 269H546M490 269L498 299H532L540 269" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="484" y="179" width="106" height="46" rx="5" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="537" y="208" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#3E9B6B" text-anchor="middle">clear</text>
+<circle cx="40" cy="95" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="40" y="102" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="226" cy="99" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="226" y="106" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="46" cy="223" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="46" y="230" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<circle cx="254" cy="235" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="254" y="242" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<circle cx="350" cy="191" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="350" y="198" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<circle cx="456" cy="99" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="456" y="106" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<g id="legend"><circle cx="36" cy="431" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="36" y="437.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text><text x="62" y="436.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Receiving log on the wall</text><circle cx="336" cy="431" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="336" y="437.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text><text x="362" y="436.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Clean, checked thermometer</text><circle cx="36" cy="464" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="36" y="470.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text><text x="62" y="469.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Sanitizer wipes</text><circle cx="336" cy="464" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="336" y="470.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text><text x="362" y="469.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Order sheet and a pen</text><circle cx="36" cy="497" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="36" y="503.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text><text x="62" y="502.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Empty cart, ready to roll</text><circle cx="336" cy="497" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="336" y="503.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text><text x="362" y="502.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Space cleared in the walk-in</text></g>
+</svg>

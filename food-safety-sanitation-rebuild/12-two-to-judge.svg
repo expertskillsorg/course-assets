@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 419" role="img" aria-label="Two practice batches to judge">
+<title>Two practice batches to judge</title>
+<rect width="640" height="419" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Inside or outside?</text></g>
+<rect x="20" y="60" width="293" height="270" rx="12" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2" />
+<text x="166" y="98" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">Mashed potatoes</text>
+<text x="166" y="127.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Cooked, now cooling</text>
+<text x="50" y="200" font-family="Arial, sans-serif" font-size="22" fill="#111827" text-anchor="start">2:15 pm</text>
+<text x="282" y="200" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#C77414" text-anchor="end">135°F</text>
+<text x="50" y="244" font-family="Arial, sans-serif" font-size="22" fill="#111827" text-anchor="start">4:10 pm</text>
+<text x="282" y="244" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#B3322A" text-anchor="end">70°F</text>
+<text x="50" y="288" font-family="Arial, sans-serif" font-size="22" fill="#111827" text-anchor="start">8:05 pm</text>
+<text x="282" y="288" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#2F6FB0" text-anchor="end">41°F</text>
+<rect x="327" y="60" width="293" height="270" rx="12" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2" />
+<text x="473" y="98" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">Salmon salad</text>
+<text x="473" y="127.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">From room-temperature cans</text>
+<text x="357" y="200" font-family="Arial, sans-serif" font-size="22" fill="#111827" text-anchor="start">9:00 am</text>
+<text x="589" y="200" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#B3322A" text-anchor="end">70°F</text>
+<text x="357" y="244" font-family="Arial, sans-serif" font-size="22" fill="#111827" text-anchor="start">12:00 pm</text>
+<text x="589" y="244" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#B3322A" text-anchor="end">48°F</text>
+<text x="357" y="288" font-family="Arial, sans-serif" font-size="22" fill="#111827" text-anchor="start">1:20 pm</text>
+<text x="589" y="288" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#2F6FB0" text-anchor="end">41°F</text>
+
+<g id="card"><rect x="20" y="344" width="600" height="55" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="373.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Choose the rule. Work out the deadlines. Then judge.</text></g>
+</svg>

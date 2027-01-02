@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 510" role="img" aria-label="Priority, priority foundation and core items">
+<title>Priority, priority foundation and core items</title>
+<rect width="640" height="510" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Three classes of finding</text></g>
+<g id="card"><rect x="20" y="60" width="600" height="110" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" /><text x="38" y="91.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Priority item (P)</text><text x="38" y="120.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Directly removes, prevents or reduces a hazard: cooking,</text><text x="38" y="144.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">reheating, cooling, handwashing.</text></g>
+<rect x="20" y="166" width="600" height="42" rx="10" fill="#B3322A" />
+<text x="38" y="194" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">Thursday: the weak bucket</text>
+<g id="card"><rect x="20" y="224" width="600" height="86" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="255.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Priority foundation item (Pf)</text><text x="38" y="284.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Supports a priority item: training, equipment, records, labeling.</text></g>
+<rect x="20" y="306" width="600" height="42" rx="10" fill="#D4AF37" />
+<text x="38" y="334" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Thursday: the undated rice</text>
+<g id="card"><rect x="20" y="364" width="600" height="86" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><text x="38" y="395.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Core item (C)</text><text x="38" y="424.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Everything else: general sanitation, upkeep, the building.</text></g>
+<rect x="20" y="446" width="600" height="42" rx="10" fill="#1E2A8E" />
+<text x="38" y="474" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">Thursday: the mop</text>
+
+</svg>

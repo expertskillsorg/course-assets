@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 651" role="img" aria-label="Areas to scale: 16,000 people sick, about 43 in hospital, 1 death">
+<title>Areas to scale: 16,000 people sick, about 43 in hospital, 1 death</title>
+<rect width="640" height="651" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">CDC estimates for one year, drawn to scale</text></g>
+<rect x="20" y="60" width="380" height="380" rx="0" fill="#C9D0F0" stroke="#1E2A8E" stroke-width="2" />
+<text x="210" y="201.5" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#141B5C" text-anchor="middle">16,000</text><text x="210" y="241.5" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#141B5C" text-anchor="middle">people sick</text>
+<rect x="366.4" y="406.4" width="19.6" height="19.6" rx="0" fill="#D4AF37" stroke="#141B5C" stroke-width="1" />
+<rect x="324" y="423" width="3" height="3" rx="0" fill="#B3322A" />
+<path d="M386 416H424" fill="none" stroke="#141B5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M325 420V466H424" fill="none" stroke="#B3322A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="430" y="384.9" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#6B5410" text-anchor="start">about 43</text><text x="430" y="412.9" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#6B5410" text-anchor="start">in the hospital</text>
+<text x="430" y="466.9" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#B3322A" text-anchor="start">1 death</text>
+<g id="card"><rect x="20" y="492" width="600" height="139" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><text x="38" y="523.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">The full estimates</text><circle cx="43" cy="546" r="4" fill="#1E2A8E"/><text x="56" y="551.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">About 48 million people sick each year</text><circle cx="43" cy="573" r="4" fill="#1E2A8E"/><text x="56" y="578.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">128,000 in the hospital</text><circle cx="43" cy="600" r="4" fill="#1E2A8E"/><text x="56" y="605.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">3,000 deaths</text></g>
+</svg>

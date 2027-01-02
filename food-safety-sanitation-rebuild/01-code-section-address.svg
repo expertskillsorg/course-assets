@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 588" role="img" aria-label="The Food Code 2026 cover and section 3-501.14 taken apart">
+<title>The Food Code 2026 cover and section 3-501.14 taken apart</title>
+<rect width="640" height="588" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">A Code section number works like an address</text></g>
+<rect x="30" y="66" width="168" height="222" rx="4" fill="#141B5C" stroke="#111827" stroke-width="2" />
+<rect x="36" y="66" width="8" height="222" rx="0" fill="#D4AF37" />
+<text x="120" y="132.8" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">FOOD</text><text x="120" y="168.8" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">CODE</text>
+<text x="120" y="212" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#D4AF37" text-anchor="middle">2026</text>
+<text x="120" y="251.6" font-family="Arial, sans-serif" font-size="17" fill="#FFFFFF" text-anchor="middle">FDA model</text><text x="120" y="272.6" font-family="Arial, sans-serif" font-size="17" fill="#FFFFFF" text-anchor="middle">code</text>
+<text x="250" y="170" font-family="Arial, sans-serif" font-size="62" font-weight="700" fill="#1E2A8E" text-anchor="start">3</text>
+<text x="290" y="170" font-family="Arial, sans-serif" font-size="62" font-weight="700" fill="#374151" text-anchor="start">-</text>
+<text x="318" y="170" font-family="Arial, sans-serif" font-size="62" font-weight="700" fill="#C4683A" text-anchor="start">5</text>
+<text x="352" y="170" font-family="Arial, sans-serif" font-size="62" font-weight="700" fill="#3E9B6B" text-anchor="start">01</text>
+<text x="420" y="170" font-family="Arial, sans-serif" font-size="62" font-weight="700" fill="#374151" text-anchor="start">.</text>
+<text x="440" y="170" font-family="Arial, sans-serif" font-size="62" font-weight="700" fill="#8A6D14" text-anchor="start">14</text>
+<text x="250" y="226" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#141B5C" text-anchor="start">Cooling</text>
+<text x="250" y="256" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">the title of this section</text>
+<rect x="20" y="312" width="600" height="56" rx="8" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2.5" />
+<text x="36" y="348" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1E2A8E" text-anchor="start">3</text>
+<text x="174" y="347" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Chapter 3: Food</text>
+<rect x="34" y="378" width="586" height="56" rx="8" fill="#F5F7FC" stroke="#C4683A" stroke-width="2.5" />
+<text x="50" y="414" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#C4683A" text-anchor="start">3-5</text>
+<text x="188" y="413" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Part: limiting the growth of germs</text>
+<rect x="48" y="444" width="572" height="56" rx="8" fill="#F5F7FC" stroke="#3E9B6B" stroke-width="2.5" />
+<text x="64" y="480" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#3E9B6B" text-anchor="start">3-501</text>
+<text x="202" y="479" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Subpart: temperature and time control</text>
+<rect x="62" y="510" width="558" height="56" rx="8" fill="#F5F7FC" stroke="#8A6D14" stroke-width="2.5" />
+<text x="78" y="546" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#8A6D14" text-anchor="start">3-501.14</text>
+<text x="216" y="545" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Section: Cooling</text>
+</svg>

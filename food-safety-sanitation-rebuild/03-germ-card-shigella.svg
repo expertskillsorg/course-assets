@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 550" role="img" aria-label="Germ card for Shigella">
+<title>Germ card for Shigella</title>
+<rect width="640" height="550" fill="#FFFFFF"/>
+<path d="M20 134V28a12 12 0 0 1 12 -12H608a12 12 0 0 1 12 12V134Z" fill="#FBEFE8" />
+<rect x="34" y="30" width="90" height="90" rx="45" fill="#fff" stroke="#C4683A" stroke-width="2.5" />
+<g transform="translate(64 60) rotate(-60) scale(0.95)"><rect x="-16" y="-8" width="32" height="16" rx="8" fill="#C4683A" stroke="#8E4522" stroke-width="2" /></g><g transform="translate(96 68) rotate(-13) scale(0.95)"><rect x="-16" y="-8" width="32" height="16" rx="8" fill="#C4683A" stroke="#8E4522" stroke-width="2" /></g><g transform="translate(76 92) rotate(34) scale(0.95)"><rect x="-16" y="-8" width="32" height="16" rx="8" fill="#C4683A" stroke="#8E4522" stroke-width="2" /></g>
+<text x="140" y="54" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#C4683A" text-anchor="start">Germ card 10</text>
+<text x="140" y="86.4" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#141B5C" text-anchor="start">Shigella</text>
+<g transform="translate(448 36) scale(0.76)"><path d="M50 92q-34 -6 -36 -36q-8 -18 10 -24q2 -18 20 -14q14 -12 24 2q18 2 16 20q10 12 0 24q-4 24 -34 28z" fill="#A7D08C" stroke="#5B8F45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M50 90V34M50 58L32 42M50 66L70 46" fill="none" stroke="#F0F6E4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g transform="translate(530 36) scale(0.76)"><path d="M30 92V62q-14 -12 -18 -24q4 -8 12 2l10 10V18q5 -8 10 0V12q6 -7 11 0v6q6 -6 11 1v8q6 -5 10 2V66q0 10 -8 26z" fill="#EABF9B" stroke="#C48F66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M44 20V46M55 20V46M66 26V48" fill="none" stroke="#C48F66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="22" y="134" width="596" height="104" rx="0" fill="#fff" />
+<text x="38" y="165.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Found in</text>
+<text x="162" y="165.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Raw produce; contaminated drinking water;</text><text x="162" y="191.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">uncooked foods; cooked foods an infected</text><text x="162" y="217.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">worker touched and nobody reheated</text>
+<path d="M20 238H620" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="22" y="238" width="596" height="52" rx="0" fill="#F5F7FC" />
+<text x="38" y="269.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Signs start</text>
+<text x="162" y="269.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">4 to 7 days after contact</text>
+<path d="M20 290H620" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="22" y="290" width="596" height="78" rx="0" fill="#fff" />
+<text x="38" y="321.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Signs</text>
+<text x="162" y="321.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Stomach cramps, fever, diarrhea that may</text><text x="162" y="347.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">contain blood and mucus</text>
+<path d="M20 368H620" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="22" y="368" width="596" height="116" rx="0" fill="#EAF5EF" />
+<text x="38" y="399.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2B7350" text-anchor="start">Stop it</text>
+<circle cx="168" cy="392" r="4.5" fill="#3E9B6B"/>
+<text x="182" y="399.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Wash hands</text>
+<circle cx="168" cy="422" r="4.5" fill="#3E9B6B"/>
+<text x="182" y="429.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">No bare hands on ready-to-eat food</text>
+<circle cx="168" cy="452" r="4.5" fill="#3E9B6B"/>
+<text x="182" y="459.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Stay out of the kitchen when sick</text>
+<path d="M20 484H620" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="22" y="484" width="596" height="44" rx="10" fill="#D4AF37" />
+<path d="M50 519v-24h20l-5 6l5 6h-20" fill="#141B5C" stroke="#141B5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="86" y="511.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Report it: one of the six named diagnoses</text>
+<rect x="20" y="16" width="600" height="514" rx="12" fill="none" stroke="#C4683A" stroke-width="3" />
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 449" role="img" aria-label="Smallest air gap for four water outlet widths">
+<title>Smallest air gap for four water outlet widths</title>
+<rect width="640" height="449" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">How big must the gap be?</text></g>
+<path d="M20 97V67a10 10 0 0 1 10 -10H610a10 10 0 0 1 10 10V97Z" fill="#141B5C" />
+<text x="36" y="84" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">Outlet width</text>
+<text x="166" y="84" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">Twice that</text>
+<text x="310" y="84" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">Smallest gap allowed</text>
+<rect x="20" y="97" width="600" height="76" rx="0" fill="#FFFFFF" />
+<text x="36" y="143" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">3/8 inch</text>
+<text x="166" y="143" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">3/4 inch</text>
+<rect x="310" y="115" width="86" height="40" rx="4" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="3" />
+<text x="410" y="142" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#3E9B6B" text-anchor="start">1 inch</text>
+<rect x="20" y="173" width="600" height="76" rx="0" fill="#F5F7FC" />
+<text x="36" y="219" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">1/2 inch</text>
+<text x="166" y="219" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">1 inch</text>
+<rect x="310" y="191" width="86" height="40" rx="4" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="3" />
+<text x="410" y="218" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#3E9B6B" text-anchor="start">1 inch</text>
+<rect x="20" y="249" width="600" height="76" rx="0" fill="#FFFFFF" />
+<text x="36" y="295" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">3/4 inch</text>
+<text x="166" y="295" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">1 1/2 inches</text>
+<rect x="310" y="267" width="129" height="40" rx="4" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="3" />
+<text x="453" y="294" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#3E9B6B" text-anchor="start">1 1/2 inches</text>
+<rect x="20" y="325" width="600" height="76" rx="0" fill="#F5F7FC" />
+<text x="36" y="371" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">1 inch</text>
+<text x="166" y="371" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">2 inches</text>
+<rect x="310" y="343" width="172" height="40" rx="4" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="3" />
+<text x="496" y="370" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#3E9B6B" text-anchor="start">2 inches</text>
+<path d="M396 101V401" fill="none" stroke="#B3322A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<text x="396" y="423" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#B3322A" text-anchor="middle">1 inch, always the least</text>
+<g id="b"></g>
+</svg>

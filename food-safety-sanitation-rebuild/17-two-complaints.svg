@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 574" role="img" aria-label="Two complaint forms with the same dish circled">
+<title>Two complaint forms with the same dish circled</title>
+<rect width="640" height="574" fill="#FFFFFF"/>
+<rect x="327" y="60" width="293" height="400" rx="10" fill="#FFFDF6" stroke="#D4AF37" stroke-width="2.5" />
+<path d="M327 102V70a10 10 0 0 1 10 -10H610a10 10 0 0 1 10 10V102Z" fill="#141B5C" />
+<text x="343" y="88" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">COMPLAINT: Guest 2</text>
+<rect x="20" y="60" width="293" height="400" rx="10" fill="#FFFDF6" stroke="#D4AF37" stroke-width="2.5" />
+<path d="M20 102V70a10 10 0 0 1 10 -10H303a10 10 0 0 1 10 10V102Z" fill="#141B5C" />
+<text x="36" y="88" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">COMPLAINT: Guest 1</text>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Two forms from the practice cafe</text></g>
+<text x="36" y="126" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Call</text>
+<text x="36" y="154" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Friday, 9:20 am</text>
+
+<path d="M34 164h265" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="36" y="188" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Ate</text>
+<text x="36" y="216" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Thursday, 12:10 pm</text>
+
+<path d="M34 226h265" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="36" y="250" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Food</text>
+<text x="36" y="278" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Chicken salad</text>
+<text x="36" y="316" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">sandwich, iced tea</text>
+<ellipse cx="104" cy="272" rx="82" ry="19" fill="none" stroke="#B3322A" stroke-width="4.5"/>
+<path d="M34 326h265" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="36" y="350" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Symptoms</text>
+<text x="36" y="378" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Cramps, diarrhea</text>
+
+<path d="M34 388h265" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="36" y="412" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Began</text>
+<text x="36" y="440" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">About midnight</text>
+
+<path d="M34 450h265" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="343" y="126" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Call</text>
+<text x="343" y="154" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Friday, 11:45 am</text>
+
+<path d="M341 164h265" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="343" y="188" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Ate</text>
+<text x="343" y="216" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Thursday, 1:00 pm</text>
+
+<path d="M341 226h265" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="343" y="250" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Food</text>
+<text x="343" y="278" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Chicken salad</text>
+<text x="343" y="316" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">plate, soup</text>
+<ellipse cx="411" cy="272" rx="82" ry="19" fill="none" stroke="#B3322A" stroke-width="4.5"/>
+<path d="M341 326h265" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="343" y="350" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Symptoms</text>
+<text x="343" y="378" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Cramps, diarrhea</text>
+
+<path d="M341 388h265" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="343" y="412" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Began</text>
+<text x="343" y="440" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">About 1:00 am</text>
+
+<path d="M341 450h265" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g id="card"><rect x="20" y="474" width="600" height="80" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" /><text x="38" y="504.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Same dish. Staff do not decide if this is an outbreak. They pass on</text><text x="38" y="528.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">every complaint.</text></g>
+</svg>

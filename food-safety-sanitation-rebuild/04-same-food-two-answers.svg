@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 620" role="img" aria-label="Three foods before and after a change">
+<title>Three foods before and after a change</title>
+<rect width="640" height="620" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Same food, two answers</text></g>
+<text x="165" y="70" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#3E9B6B" text-anchor="middle">Not TCS</text>
+<text x="475" y="70" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#B3322A" text-anchor="middle">TCS</text>
+<rect x="20" y="84" width="290" height="164" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<g transform="translate(165 144) scale(1.4)"><path d="M-24 -26V26C-24 36 24 36 24 26V-26Z" fill="#C9CFDA" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="-24" y="-10" width="48" height="28" rx="0" fill="#C4683A" /><ellipse cx="0" cy="-26" rx="24" ry="8" fill="#E9ECF2" stroke="#374151" stroke-width="2.5"/></g>
+<text x="165" y="224.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Tuna, can unopened</text>
+<rect x="330" y="84" width="290" height="164" rx="12" fill="#FDF3F2" stroke="#B3322A" stroke-width="2.5" />
+<g transform="translate(475 156) scale(1.2)"><path d="M-24 -22V30C-24 40 24 40 24 30V-22Z" fill="#C9CFDA" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="-24" y="-6" width="48" height="28" rx="0" fill="#C4683A" /><ellipse cx="0" cy="-22" rx="24" ry="8" fill="#E9ECF2" stroke="#374151" stroke-width="2.5"/><ellipse cx="0" cy="-22" rx="19" ry="5" fill="#E6CFAE" stroke="#A98A62" stroke-width="2"/><path d="M-22 -26C-30 -44 -6 -52 12 -44L22 -24" fill="#E9ECF2" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="475" y="224.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Tuna, can opened</text>
+<rect x="20" y="260" width="290" height="164" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<g transform="translate(165 320) scale(1.4)"><path d="M0 -28C15 -28 20 -2 18 5C15 20 -15 20 -18 5C-20 -2 -15 -28 0 -28Z" fill="#F1DDC4" stroke="#B98E63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M-18 12H18C17 24 8 28 4 28V34H-4V28C-8 28 -17 24 -18 12Z" fill="#DDE2EC" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="165" y="389" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Hard-boiled egg, air-cooled,</text><text x="165" y="412" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">shell whole</text>
+<rect x="330" y="260" width="290" height="164" rx="12" fill="#FDF3F2" stroke="#B3322A" stroke-width="2.5" />
+<g transform="translate(475 320) scale(1.4)"><path d="M0 -22C15 -22 20 4 18 11C15 26 -15 26 -18 11C-20 4 -15 -22 0 -22Z" fill="#FFFFFF" stroke="#AEB6C4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="0" cy="7" r="10" fill="#F4C648" stroke="#D6A226" stroke-width="2"/></g>
+<text x="475" y="400.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">The same egg, peeled</text>
+<rect x="20" y="436" width="290" height="164" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<g transform="translate(165 496) scale(1.4)"><path d="M-26 32V-16L-18 -28H18L26 -16V32Z" fill="#EFE3C8" stroke="#8A6D3B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M-20 -28C-8 -20 8 -20 20 -28" fill="none" stroke="#8A6D3B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><text x="0" y="12" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#6B5224" text-anchor="middle">DRY</text></g>
+<text x="165" y="576.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Rice, dry</text>
+<rect x="330" y="436" width="290" height="164" rx="12" fill="#FDF3F2" stroke="#B3322A" stroke-width="2.5" />
+<g transform="translate(475 496) scale(1.4)"><path d="M-34 2C-30 -20 -10 -26 0 -26C12 -26 30 -18 34 2Z" fill="#FBF7EA" stroke="#C9BE9C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M-38 2H38C36 24 20 32 0 32C-20 32 -36 24 -38 2Z" fill="#DDE2EC" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-14" cy="-8" rx="4" ry="2" fill="#DDD2AE"/><ellipse cx="0" cy="-16" rx="4" ry="2" fill="#DDD2AE"/><ellipse cx="12" cy="-6" rx="4" ry="2" fill="#DDD2AE"/><ellipse cx="-2" cy="-4" rx="4" ry="2" fill="#DDD2AE"/><ellipse cx="20" cy="-8" rx="4" ry="2" fill="#DDD2AE"/></g>
+<text x="475" y="576.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Rice, cooked</text>
+</svg>

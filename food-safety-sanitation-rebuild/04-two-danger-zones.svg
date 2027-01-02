@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 696" role="img" aria-label="Home danger zone beside the Food Code danger zone">
+<title>Home danger zone beside the Food Code danger zone</title>
+<rect width="640" height="696" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Two danger zones, one kitchen rule</text></g>
+<text x="154" y="80.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#374151" text-anchor="middle">Home guidance</text><text x="154" y="104.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#374151" text-anchor="middle">as of early 2027</text>
+<rect x="94" y="130" width="120" height="60" rx="0" fill="#FBE8CF" />
+<rect x="94" y="190" width="120" height="300" rx="0" fill="#D9A7A2" />
+<rect x="94" y="490" width="120" height="60" rx="0" fill="#DCEBF7" />
+<rect x="94" y="130" width="120" height="420" rx="0" fill="none" stroke="#8B93A3" stroke-width="2" />
+<text x="84" y="197" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#374151" text-anchor="end">140°F</text>
+<text x="84" y="497" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#374151" text-anchor="end">40°F</text>
+<text x="154" y="347" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">zone</text>
+<text x="440" y="80.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Food Code 2026</text><text x="440" y="104.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">used at work</text>
+<rect x="380" y="130" width="120" height="75" rx="0" fill="#FBE8CF" />
+<rect x="380" y="205" width="120" height="282" rx="0" fill="#B3322A" />
+<rect x="380" y="487" width="120" height="63" rx="0" fill="#DCEBF7" />
+<rect x="380" y="130" width="120" height="420" rx="0" fill="none" stroke="#141B5C" stroke-width="4" />
+<text x="370" y="212" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="end">135°F</text>
+<text x="370" y="494" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="end">41°F</text>
+<text x="440" y="353" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">zone</text>
+<g id="card"><rect x="20" y="568" width="600" height="108" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="599.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">At work, use 41°F and 135°F</text><text x="38" y="627.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">These are the lines an inspector measures against, unless your local</text><text x="38" y="650.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">code sets others.</text></g>
+</svg>

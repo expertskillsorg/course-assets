@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 960" role="img" aria-label="A grid of fifteen menu items against nine allergens with red crosses where the recipe contains the allergen">
+<title>A grid of fifteen menu items against nine allergens with red crosses where the recipe contains the allergen</title>
+<rect width="640" height="960" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The Copper Ladle allergen matrix</text></g>
+<path d="M20 204V72a10 10 0 0 1 10 -10H610a10 10 0 0 1 10 10V204Z" fill="#141B5C" />
+<text x="32" y="188" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start">Menu item</text>
+<g transform="translate(252 192) rotate(-90)"><text x="0" y="0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start">Milk</text></g>
+<g transform="translate(296 192) rotate(-90)"><text x="0" y="0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start">Eggs</text></g>
+<g transform="translate(340 192) rotate(-90)"><text x="0" y="0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start">Fish</text></g>
+<g transform="translate(384 192) rotate(-90)"><text x="0" y="0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start">Crustaceans</text></g>
+<g transform="translate(428 192) rotate(-90)"><text x="0" y="0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start">Tree nuts</text></g>
+<g transform="translate(472 192) rotate(-90)"><text x="0" y="0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start">Peanuts</text></g>
+<g transform="translate(516 192) rotate(-90)"><text x="0" y="0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start">Wheat</text></g>
+<g transform="translate(560 192) rotate(-90)"><text x="0" y="0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start">Soybeans</text></g>
+<g transform="translate(604 192) rotate(-90)"><text x="0" y="0" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="start">Sesame</text></g>
+<rect x="20" y="204" width="600" height="41" rx="0" fill="#fff" />
+<text x="30" y="231" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Beef and bean chili</text>
+<rect x="20" y="245" width="600" height="41" rx="0" fill="#F5F7FC" />
+<text x="30" y="272" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Grilled chicken plate</text>
+<circle cx="554" cy="265.5" r="13" fill="#B3322A"/>
+<path d="M549 260.5l10 10M559 260.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="598" cy="265.5" r="13" fill="#B3322A"/>
+<path d="M593 260.5l10 10M603 260.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="286" width="600" height="41" rx="0" fill="#fff" />
+<text x="30" y="313" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Cheeseburger</text>
+<circle cx="246" cy="306.5" r="13" fill="#B3322A"/>
+<path d="M241 301.5l10 10M251 301.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="510" cy="306.5" r="13" fill="#B3322A"/>
+<path d="M505 301.5l10 10M515 301.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="598" cy="306.5" r="13" fill="#B3322A"/>
+<path d="M593 301.5l10 10M603 301.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="327" width="600" height="41" rx="0" fill="#F5F7FC" />
+<text x="30" y="354" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Baked salmon</text>
+<circle cx="334" cy="347.5" r="13" fill="#B3322A"/>
+<path d="M329 342.5l10 10M339 342.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="368" width="600" height="41" rx="0" fill="#fff" />
+<text x="30" y="395" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Two-egg breakfast</text>
+<circle cx="246" cy="388.5" r="13" fill="#B3322A"/>
+<path d="M241 383.5l10 10M251 383.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="290" cy="388.5" r="13" fill="#B3322A"/>
+<path d="M285 383.5l10 10M295 383.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="409" width="600" height="41" rx="0" fill="#F5F7FC" />
+<text x="30" y="436" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Scrambled eggs</text>
+<circle cx="246" cy="429.5" r="13" fill="#B3322A"/>
+<path d="M241 424.5l10 10M251 424.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="290" cy="429.5" r="13" fill="#B3322A"/>
+<path d="M285 424.5l10 10M295 424.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="450" width="600" height="41" rx="0" fill="#fff" />
+<text x="30" y="477" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Roast beef sandwich</text>
+<circle cx="510" cy="470.5" r="13" fill="#B3322A"/>
+<path d="M505 465.5l10 10M515 465.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="491" width="600" height="41" rx="0" fill="#F5F7FC" />
+<text x="30" y="518" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Steamed rice</text>
+<rect x="20" y="532" width="600" height="41" rx="0" fill="#fff" />
+<text x="30" y="559" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Baked potato</text>
+<rect x="20" y="573" width="600" height="41" rx="0" fill="#F5F7FC" />
+<text x="30" y="600" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">House salad</text>
+<rect x="20" y="614" width="600" height="41" rx="0" fill="#fff" />
+<text x="30" y="641" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Caesar salad</text>
+<circle cx="246" cy="634.5" r="13" fill="#B3322A"/>
+<path d="M241 629.5l10 10M251 629.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="290" cy="634.5" r="13" fill="#B3322A"/>
+<path d="M285 629.5l10 10M295 629.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="334" cy="634.5" r="13" fill="#B3322A"/>
+<path d="M329 629.5l10 10M339 629.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="655" width="600" height="41" rx="0" fill="#F5F7FC" />
+<text x="30" y="682" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Sesame-ginger slaw</text>
+<circle cx="554" cy="675.5" r="13" fill="#B3322A"/>
+<path d="M549 670.5l10 10M559 670.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="598" cy="675.5" r="13" fill="#B3322A"/>
+<path d="M593 670.5l10 10M603 670.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="696" width="600" height="41" rx="0" fill="#fff" />
+<text x="30" y="723" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Tuna salad sandwich</text>
+<circle cx="290" cy="716.5" r="13" fill="#B3322A"/>
+<path d="M285 711.5l10 10M295 711.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="334" cy="716.5" r="13" fill="#B3322A"/>
+<path d="M329 711.5l10 10M339 711.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="510" cy="716.5" r="13" fill="#B3322A"/>
+<path d="M505 711.5l10 10M515 711.5l-10 10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="737" width="600" height="41" rx="0" fill="#F5F7FC" />
+<text x="30" y="764" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Melon cup</text>
+<rect x="20" y="778" width="600" height="41" rx="0" fill="#fff" />
+<text x="30" y="805" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Steamed mussels</text>
+<path d="M224 204V819" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M268 204V819" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M312 204V819" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M356 204V819" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M400 204V819" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M444 204V819" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M488 204V819" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M532 204V819" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M576 204V819" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M620 204V819" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="62" width="600" height="757" rx="10" fill="none" stroke="#141B5C" stroke-width="2" />
+<g id="card"><rect x="20" y="831" width="600" height="109" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="860.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">A red cross: this allergen is in the recipe.</text><text x="38" y="887.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">An empty box: not in the recipe. It is not a promise about traces.</text><text x="38" y="914.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Mussels are mollusks, so they have no column here.</text></g>
+</svg>

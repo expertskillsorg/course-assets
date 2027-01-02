@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 556" role="img" aria-label="Germ card for botulism">
+<title>Germ card for botulism</title>
+<rect width="640" height="556" fill="#FFFFFF"/>
+<path d="M20 134V28a12 12 0 0 1 12 -12H608a12 12 0 0 1 12 12V134Z" fill="#FBEFE8" />
+<rect x="34" y="30" width="90" height="90" rx="45" fill="#fff" stroke="#C4683A" stroke-width="2.5" />
+<g transform="translate(64 60) rotate(-60) scale(0.95)"><rect x="-16" y="-8" width="32" height="16" rx="8" fill="#C4683A" stroke="#8E4522" stroke-width="2" /></g><g transform="translate(96 68) rotate(-13) scale(0.95)"><rect x="-16" y="-8" width="32" height="16" rx="8" fill="#C4683A" stroke="#8E4522" stroke-width="2" /></g><g transform="translate(76 92) rotate(34) scale(0.95)"><rect x="-16" y="-8" width="32" height="16" rx="8" fill="#C4683A" stroke="#8E4522" stroke-width="2" /></g>
+<text x="140" y="54" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#C4683A" text-anchor="start">Germ card 7</text>
+<text x="140" y="86.4" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#141B5C" text-anchor="start">Clostridium botulinum</text><text x="140" y="116.4" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#141B5C" text-anchor="start">(botulism)</text>
+<g transform="translate(448 36) scale(0.76)"><path d="M26 30V20H74V30q8 6 8 14V84q0 8 -8 8H26q-8 0 -8 -8V44q0 -8 8 -14z" fill="#F6E7A0" stroke="#5B8FAE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="24" y="8" width="52" height="14" rx="3" fill="#374151" /><g transform="rotate(0 34 74)"><path d="M27 79q-1 -11 8 -12q7 5 5 12z" fill="#FFFDF2" stroke="#B9A77A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="rotate(50 50 80)"><path d="M43 85q-1 -11 8 -12q7 5 5 12z" fill="#FFFDF2" stroke="#B9A77A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="rotate(100 64 72)"><path d="M57 77q-1 -11 8 -12q7 5 5 12z" fill="#FFFDF2" stroke="#B9A77A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="rotate(150 44 62)"><path d="M37 67q-1 -11 8 -12q7 5 5 12z" fill="#FFFDF2" stroke="#B9A77A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="rotate(200 60 58)"><path d="M53 63q-1 -11 8 -12q7 5 5 12z" fill="#FFFDF2" stroke="#B9A77A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="rotate(250 34 54)"><path d="M27 59q-1 -11 8 -12q7 5 5 12z" fill="#FFFDF2" stroke="#B9A77A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<g transform="translate(530 36) scale(0.76)"><path d="M20 24V80a30 9 0 0 0 60 0V24" fill="#C9CFDA" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="50" cy="24" rx="30" ry="9" fill="#E6EAF1" stroke="#141B5C" stroke-width="3" /><rect x="20.5" y="38" width="59" height="34" rx="0" fill="#D8503F" /><circle cx="50" cy="55" r="11" fill="#F6D0C8"/></g>
+<rect x="22" y="134" width="596" height="104" rx="0" fill="#fff" />
+<text x="38" y="165.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Found in</text>
+<text x="162" y="165.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Improperly canned or fermented foods;</text><text x="162" y="191.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">chopped garlic in oil; baked potatoes wrapped</text><text x="162" y="217.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">in foil and kept warm</text>
+<path d="M20 238H620" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="22" y="238" width="596" height="52" rx="0" fill="#F5F7FC" />
+<text x="38" y="269.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Signs start</text>
+<text x="162" y="269.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">18 to 36 hours after eating</text>
+<path d="M20 290H620" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="22" y="290" width="596" height="104" rx="0" fill="#fff" />
+<text x="38" y="321.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Signs</text>
+<text x="162" y="321.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Double or blurred vision, drooping eyelids,</text><text x="162" y="347.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">slurred speech, trouble swallowing, muscle</text><text x="162" y="373.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">weakness</text>
+<path d="M20 394H620" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="22" y="394" width="596" height="142" rx="0" fill="#EAF5EF" />
+<text x="38" y="425.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2B7350" text-anchor="start">Stop it</text>
+<circle cx="168" cy="418" r="4.5" fill="#3E9B6B"/>
+<text x="182" y="425.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Use approved sources</text>
+<circle cx="168" cy="448" r="4.5" fill="#3E9B6B"/>
+<text x="182" y="455.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Refuse bulging cans</text>
+<circle cx="168" cy="478" r="4.5" fill="#3E9B6B"/>
+<text x="182" y="485.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Hold hot at 135°F (57°C) or above, or cold at</text><text x="182" y="511.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">41°F (5°C) or below</text>
+<path d="M20 536H620" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="16" width="600" height="520" rx="12" fill="none" stroke="#C4683A" stroke-width="3" />
+</svg>

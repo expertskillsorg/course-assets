@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 558" role="img" aria-label="A clock face with slices from 11 to 3 and 3 to 7, each four hours, with cleaning due by 3:00 pm and 7:00 pm">
+<title>A clock face with slices from 11 to 3 and 3 to 7, each four hours, with cleaning due by 3:00 pm and 7:00 pm</title>
+<rect width="640" height="558" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">A slicer in use without a break</text></g>
+<circle cx="205" cy="262" r="168" fill="#fff" stroke="#141B5C" stroke-width="5"/>
+<path d="M205 262L142.8 154.3A124.32 124.32 0 0 1 329.3 262Z" fill="#A5D3B8" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M205 262L329.3 262A124.32 124.32 0 0 1 142.8 369.7Z" fill="#C9D0EC" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="278.1" y="142.4" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="331.6" y="195.9" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<text x="351.2" y="269" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#B3322A" text-anchor="middle">3</text>
+<text x="331.6" y="342.1" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<text x="278.1" y="395.6" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">5</text>
+<text x="205" y="415.2" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">6</text>
+<text x="131.9" y="395.6" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#B3322A" text-anchor="middle">7</text>
+<text x="78.4" y="342.1" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">8</text>
+<text x="58.8" y="269" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">9</text>
+<text x="78.4" y="195.9" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">10</text>
+<text x="131.9" y="142.4" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#B3322A" text-anchor="middle">11</text>
+<text x="205" y="122.8" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">12</text>
+<text x="242.8" y="203.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">4 hours</text>
+<text x="242.8" y="334.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">4 hours</text>
+<circle cx="205" cy="262" r="7" fill="#141B5C"/>
+<g id="card"><rect x="396" y="92" width="224" height="100" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><text x="414" y="130.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">11:00 am</text><text x="414" y="159" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">First slice</text></g>
+<g id="card"><rect x="396" y="208" width="224" height="100" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" /><text x="414" y="246.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">By 3:00 pm</text><text x="414" y="275" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Clean and sanitize</text></g>
+<g id="card"><rect x="396" y="324" width="224" height="108" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" /><text x="414" y="355.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">By 7:00 pm</text><text x="414" y="383.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Clean and sanitize</text><text x="414" y="406.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">again</text></g>
+<g id="card"><rect x="20" y="452" width="600" height="86" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="483.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Sooner if anything contaminates it</text><text x="38" y="512.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">A cough at 1:15 pm: clean it at 1:15 pm. Then by 5:15 pm.</text></g>
+</svg>

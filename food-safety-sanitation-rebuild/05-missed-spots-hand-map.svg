@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="A hand and wrist with four often missed areas shaded: thumb, fingertips and nails, between fingers, wrist">
+<title>A hand and wrist with four often missed areas shaded: thumb, fingertips and nails, between fingers, wrist</title>
+<rect width="640" height="480" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The spots people miss</text></g>
+<g transform="translate(150 66) rotate(0) scale(3.1 3.1)"><path d="M30 88L26 120H72L68 88z" fill="#EABF9B" stroke="#C48F66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M30 92V62q-14 -12 -18 -24q4 -8 12 2l10 10V18q5 -8 10 0V12q6 -7 11 0v6q6 -6 11 1v8q6 -5 10 2V66q0 10 -8 26z" fill="#EABF9B" stroke="#C48F66" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M44 20V46M55 20V46M66 26V48" fill="none" stroke="#C48F66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="31.5" y="82" width="35" height="14" rx="0" fill="#EABF9B" /></g>
+<circle cx="212" cy="208.6" r="30" fill="#C4683A" fill-opacity="0.55" stroke="#C4683A" stroke-width="3"/>
+<circle cx="305" cy="100.1" r="15" fill="#C4683A" fill-opacity="0.55" stroke="#C4683A" stroke-width="3"/>
+<circle cx="272.4" cy="118.7" r="15" fill="#C4683A" fill-opacity="0.55" stroke="#C4683A" stroke-width="3"/>
+<circle cx="339.1" cy="112.5" r="15" fill="#C4683A" fill-opacity="0.55" stroke="#C4683A" stroke-width="3"/>
+<circle cx="373.2" cy="140.4" r="15" fill="#C4683A" fill-opacity="0.55" stroke="#C4683A" stroke-width="3"/>
+<circle cx="286.4" cy="202.4" r="11" fill="#C4683A" fill-opacity="0.55" stroke="#C4683A" stroke-width="3"/>
+<circle cx="320.5" cy="202.4" r="11" fill="#C4683A" fill-opacity="0.55" stroke="#C4683A" stroke-width="3"/>
+<circle cx="354.6" cy="208.6" r="11" fill="#C4683A" fill-opacity="0.55" stroke="#C4683A" stroke-width="3"/>
+<ellipse cx="301.9" cy="372.90000000000003" rx="70" ry="24" fill="#C4683A" fill-opacity="0.45" stroke="#C4683A" stroke-width="3" />
+<path d="M184 208.6L120 208" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M387.20000000000005 140.4L440 112" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M364.6 208.6L440 232" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M369.9 372.90000000000003L440 372" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="40" cy="184" r="17" fill="#C4683A" stroke="#FFFFFF" stroke-width="2"/><text x="40" y="191" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="24" y="224.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Thumbs</text>
+<circle cx="458" cy="112" r="17" fill="#C4683A" stroke="#FFFFFF" stroke-width="2"/><text x="458" y="119" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="482" y="119.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Fingertips and</text><text x="482" y="143.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">under the nails</text>
+<circle cx="458" cy="232" r="17" fill="#C4683A" stroke="#FFFFFF" stroke-width="2"/><text x="458" y="239" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="482" y="239.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Between the</text><text x="482" y="263.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">fingers</text>
+<circle cx="458" cy="372" r="17" fill="#C4683A" stroke="#FFFFFF" stroke-width="2"/><text x="458" y="379" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="482" y="379.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Wrists and</text><text x="482" y="403.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">bare forearms</text>
+</svg>

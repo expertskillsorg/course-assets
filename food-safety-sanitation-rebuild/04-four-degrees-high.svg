@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 576" role="img" aria-label="True temperatures behind three readings that are four degrees high">
+<title>True temperatures behind three readings that are four degrees high</title>
+<rect width="640" height="576" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">What a thermometer 4°F too high does</text></g>
+<rect x="20" y="62" width="600" height="156" rx="14" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" />
+<text x="40" y="94" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Burger</text>
+<text x="140" y="126" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">display says</text>
+<text x="140" y="166" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#141B5C" text-anchor="middle">155°F</text>
+<path d="M226 154L287.2 154" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M300 154L287.2 161.7L287.2 146.3Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="263" y="142" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">- 4</text>
+<text x="390" y="126" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">food is really</text>
+<text x="390" y="166" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#C77414" text-anchor="middle">151°F</text>
+<text x="40" y="200" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">Looks finished. It is not: 4 degrees short.</text>
+<rect x="20" y="232" width="600" height="156" rx="14" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" />
+<text x="40" y="264" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Hot holding</text>
+<text x="140" y="296" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">display says</text>
+<text x="140" y="336" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#141B5C" text-anchor="middle">135°F</text>
+<path d="M226 324L287.2 324" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M300 324L287.2 331.7L287.2 316.3Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="263" y="312" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">- 4</text>
+<text x="390" y="296" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">food is really</text>
+<text x="390" y="336" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#B3322A" text-anchor="middle">131°F</text>
+<text x="40" y="370" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">Looks hot enough. It is in the danger zone.</text>
+<rect x="20" y="402" width="600" height="156" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" />
+<text x="40" y="434" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Cold holding</text>
+<text x="140" y="466" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">display says</text>
+<text x="140" y="506" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#141B5C" text-anchor="middle">45°F</text>
+<path d="M226 494L287.2 494" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M300 494L287.2 501.7L287.2 486.3Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="263" y="482" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">- 4</text>
+<text x="390" y="466" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">food is really</text>
+<text x="390" y="506" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#2F6FB0" text-anchor="middle">41°F</text>
+<text x="40" y="540" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">Looks too warm. It is inside the limit.</text>
+</svg>

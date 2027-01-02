@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 472" role="img" aria-label="Critical limit line at 165 degrees with two readings">
+<title>Critical limit line at 165 degrees with two readings</title>
+<rect width="640" height="472" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">One line, two answers</text></g>
+<rect x="30" y="70" width="34" height="380" rx="17" fill="#FFFFFF" stroke="#141B5C" stroke-width="3" />
+<path d="M64 440.0h14" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 395.0h8" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 350.0h8" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 305.0h8" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 260.0h14" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 215.0h8" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 170.0h8" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 125.0h8" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M64 80.0h14" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="84" y="446" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">145°</text>
+<text x="84" y="86" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">185°</text>
+<path d="M30 260H620" fill="none" stroke="#141B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="616" y="248" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="end">Critical limit: 165°F</text>
+<circle cx="47" cy="233" r="8" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="47" cy="296" r="8" fill="#B3322A" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="150" y="70" width="470" height="132" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" />
+<text x="170" y="100" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">11:40 am: inside</text>
+<path d="M176 156q-4 -30 36 -32q54 -6 68 22q8 20 -20 27q-52 12 -74 6q-10 -6 -10 -23Z" fill="#E3A566" stroke="#C4683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M198 139l12 26M222 136l12 29M246 136l10 25" fill="none" stroke="#9C5A2C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="300" y="122" width="124" height="62" rx="14" fill="#141B5C" /><rect x="310" y="132" width="104" height="42" rx="6" fill="#F2F7EE" /><text x="362" y="164" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#C77414" text-anchor="middle">168°F</text>
+<text x="446" y="160" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Ready to serve</text>
+<rect x="150" y="294" width="470" height="140" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" />
+<text x="170" y="324" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Practice breast: outside</text>
+<path d="M176 382q-4 -30 36 -32q54 -6 68 22q8 20 -20 27q-52 12 -74 6q-10 -6 -10 -23Z" fill="#E3A566" stroke="#C4683A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M198 365l12 26M222 362l12 29M246 362l10 25" fill="none" stroke="#9C5A2C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="300" y="348" width="124" height="62" rx="14" fill="#141B5C" /><rect x="310" y="358" width="104" height="42" rx="6" fill="#F2F7EE" /><text x="362" y="390" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#C77414" text-anchor="middle">161°F</text>
+<text x="446" y="363.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Keep cooking, then</text><text x="446" y="386.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">check the same</text><text x="446" y="409.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">piece again</text>
+<path d="M56 233.0L150 170" fill="none" stroke="#3E9B6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M56 296.0L150 344" fill="none" stroke="#B3322A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+</svg>

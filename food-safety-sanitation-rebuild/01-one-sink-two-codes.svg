@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 648" role="img" aria-label="The hand sink water temperature in the model code and in older local codes">
+<title>The hand sink water temperature in the model code and in older local codes</title>
+<rect width="640" height="648" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">One sink, two codes</text></g>
+<rect x="20" y="64" width="292" height="436" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" />
+<text x="166" y="96" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">The 2026 model code</text>
+<rect x="84" y="116" width="164" height="84" rx="16" fill="#141B5C" />
+<rect x="96" y="128" width="140" height="60" rx="6" fill="#F2F7EE" />
+<text x="166" y="173" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#141B5C" text-anchor="middle">85°F</text>
+<path d="M90 250H154q18 0 18 18v10" fill="none" stroke="#374151" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M166 286v56M178 286v56" fill="none" stroke="#6FB3DE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M66 344H266l-18 62H84Z" fill="#EEF0F4" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="166" y="460.8" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="middle">at least, at the hand sink</text>
+<rect x="328" y="64" width="292" height="436" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" />
+<text x="474" y="96" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">Many older local codes</text>
+<rect x="392" y="116" width="164" height="84" rx="16" fill="#141B5C" />
+<rect x="404" y="128" width="140" height="60" rx="6" fill="#F2F7EE" />
+<text x="474" y="173" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#141B5C" text-anchor="middle">100°F</text>
+<path d="M398 250H462q18 0 18 18v10" fill="none" stroke="#374151" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M474 286v56M486 286v56" fill="none" stroke="#6FB3DE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M374 344H574l-18 62H392Z" fill="#EEF0F4" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="474" y="448.8" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="middle">at the hand sink (as of early</text><text x="474" y="472.8" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="middle">2027; check yours)</text>
+<g id="card"><rect x="20" y="516" width="600" height="112" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" /><text x="38" y="547.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">The rule for the whole course</text><text x="38" y="577.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Learn the model. Check your local code. Follow your person in</text><text x="38" y="602.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">charge.</text></g>
+</svg>

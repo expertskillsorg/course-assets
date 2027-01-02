@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 645" role="img" aria-label="A degreaser label with seven numbered parts from common name to maker">
+<title>A degreaser label with seven numbered parts from common name to maker</title>
+<rect width="640" height="645" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The parts of a chemical label</text></g>
+<rect x="130" y="64" width="490" height="496" rx="10" fill="#fff" stroke="#141B5C" stroke-width="4" />
+<circle cx="60" cy="91" r="21" fill="#1E2A8E"/>
+<text x="60" y="99" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<path d="M84 91H126" fill="none" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="98.9" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">KITCHEN DEGREASER</text>
+<path d="M130 118H620" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="60" cy="172" r="21" fill="#1E2A8E"/>
+<text x="60" y="180" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<path d="M84 172H126" fill="none" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M375 126l46 46l-46 46l-46 -46z" fill="#fff" stroke="#B3322A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M348 187h56" fill="none" stroke="#111827" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M361 152l14 -7M377 142l14 8" fill="none" stroke="#111827" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M367 163.95q4.95 6.050000000000001 4.95 8.8a4.95 4.95 0 0 1 -9.9 0q0 -2.75 4.95 -8.8z" fill="#111827" />
+<path d="M388 163.95q4.95 6.050000000000001 4.95 8.8a4.95 4.95 0 0 1 -9.9 0q0 -2.75 4.95 -8.8z" fill="#111827" />
+<rect x="132" y="226" width="486" height="58" rx="0" fill="#FAEAE8" />
+<path d="M130 226H620" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="60" cy="255" r="21" fill="#1E2A8E"/>
+<text x="60" y="263" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<path d="M84 255H126" fill="none" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="264.7" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#B3322A" text-anchor="middle">DANGER</text>
+<path d="M130 284H620" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="60" cy="315" r="21" fill="#1E2A8E"/>
+<text x="60" y="323" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<path d="M84 315H126" fill="none" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="321.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Causes severe skin burns and eye damage.</text>
+<path d="M130 346H620" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="60" cy="386" r="21" fill="#1E2A8E"/>
+<text x="60" y="394" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<path d="M84 386H126" fill="none" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="381" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Wear gloves and eye protection. Dilute as directed.</text><text x="375" y="404" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Never mix with other products.</text>
+<path d="M130 426H620" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="60" cy="466" r="21" fill="#1E2A8E"/>
+<text x="60" y="474" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<path d="M84 466H126" fill="none" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="461" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">FIRST AID. In eyes: rinse with water for several</text><text x="375" y="484" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">minutes. Call poison control.</text>
+<path d="M130 506H620" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="60" cy="533" r="21" fill="#1E2A8E"/>
+<text x="60" y="541" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<path d="M84 533H126" fill="none" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="539.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Maker’s name, address and phone number</text>
+<g id="note"><text x="320" y="591.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">1 common name, 2 pictogram, 3 signal word, 4 hazard statement,</text></g>
+<g id="note"><text x="320" y="617.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="middle">5 how to use it safely, 6 first aid, 7 who made it</text></g>
+</svg>

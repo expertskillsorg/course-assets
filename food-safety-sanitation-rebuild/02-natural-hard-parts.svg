@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" role="img" aria-label="A bone, a mussel shell, eggshell and a fruit pit">
+<title>A bone, a mussel shell, eggshell and a fruit pit</title>
+<rect width="640" height="450" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Hard parts that belong to the food</text></g>
+<rect x="20" y="62" width="293" height="180" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" />
+<g transform="translate(118 72) scale(0.96)"><g transform="rotate(-25 50 50)"><path d="M26 44h48q-2 -14 9 -14q11 2 6 14q12 3 9 13q-5 9 -14 3q0 0 -10 0H26q-10 0 -10 0q-9 6 -14 -3q-3 -10 9 -13q-5 -12 6 -14q11 0 9 14z" fill="#FBF4E2" stroke="#A98F5E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<text x="166" y="194" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">Bone</text>
+<text x="166" y="222" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Salmon fillets, chicken</text>
+<rect x="327" y="62" width="293" height="180" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" />
+<g transform="translate(425 72) scale(0.96)"><path d="M10 60Q18 22 58 18Q92 22 90 46Q72 84 30 80Q12 78 10 60z" fill="#3F4A68" stroke="#1F2740" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M22 62q10 -28 42 -34M30 70q20 -22 52 -28" fill="none" stroke="#7C89AE" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="473" y="194" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">Shell</text>
+<text x="473" y="222" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Mussels: loose or broken bits</text>
+<rect x="20" y="256" width="293" height="180" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" />
+<g transform="translate(118 266) scale(0.96)"><path d="M14 52q4 -36 36 -40q32 4 36 40l-10 -8l-10 10l-10 -10l-10 10l-10 -10l-10 10z" fill="#F6E7D2" stroke="#B98658" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M30 76l14 -8l6 12zM60 72l16 2l-10 12z" fill="#F6E7D2" stroke="#B98658" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="166" y="388" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">Eggshell</text>
+<text x="166" y="416" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Cracked eggs</text>
+<rect x="327" y="256" width="293" height="180" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" />
+<g transform="translate(425 266) scale(0.96)"><ellipse cx="50" cy="52" rx="24" ry="34" fill="#A56B3D" stroke="#6B3F1E" stroke-width="3" transform="rotate(20 50 52)"/><path d="M42 32q-6 20 4 42M56 30q6 20 0 42" fill="none" stroke="#6B3F1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="473" y="388" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">Pit</text>
+<text x="473" y="416" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Olives, cherries, dates</text>
+</svg>

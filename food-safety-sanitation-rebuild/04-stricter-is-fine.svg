@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 494" role="img" aria-label="Stricter house figures pass and looser ones fail">
+<title>Stricter house figures pass and looser ones fail</title>
+<rect width="640" height="494" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">When the house figure is stricter</text></g>
+<rect x="20" y="62" width="600" height="128" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<text x="40" y="94" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Burger</text>
+<text x="40" y="126" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">Code: 155°F for 17 seconds</text>
+<text x="40" y="156.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">House cooks to 160°F</text>
+<g transform="rotate(-8 515 126)"><rect x="428" y="96" width="174" height="60" rx="8" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="5" /><text x="515" y="121.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2C7350" text-anchor="middle">STRICTER</text><text x="515" y="144.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2C7350" text-anchor="middle">IS FINE</text></g>
+<rect x="20" y="204" width="600" height="128" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<text x="40" y="236" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Cold holding</text>
+<text x="40" y="268" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">Code: 41°F or below</text>
+<text x="40" y="298.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">House sets 40°F or below</text>
+<g transform="rotate(-8 515 268)"><rect x="428" y="238" width="174" height="60" rx="8" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="5" /><text x="515" y="263.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2C7350" text-anchor="middle">STRICTER</text><text x="515" y="286.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2C7350" text-anchor="middle">IS FINE</text></g>
+<rect x="20" y="346" width="600" height="128" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<text x="40" y="378" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Burger</text>
+<text x="40" y="410" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">Code: 155°F for 17 seconds</text>
+<text x="40" y="440.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">House &quot;always used&quot; 150°F, pulled at</text><text x="40" y="464.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">once</text>
+<g transform="rotate(-8 515 410)"><rect x="428" y="380" width="174" height="60" rx="8" fill="#FFFFFF" stroke="#B3322A" stroke-width="5" /><text x="515" y="405.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#B3322A" text-anchor="middle">LOOSER</text><text x="515" y="428.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#B3322A" text-anchor="middle">IS NOT</text></g>
+</svg>

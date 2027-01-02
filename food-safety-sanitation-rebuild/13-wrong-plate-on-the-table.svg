@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 568" role="img" aria-label="Four steps when an allergen mistake reaches the table, and a red box that says call 911 first for a severe reaction">
+<title>Four steps when an allergen mistake reaches the table, and a red box that says call 911 first for a severe reaction</title>
+<rect width="640" height="568" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The wrong plate is already on the table</text></g>
+<rect x="20" y="58" width="600" height="106" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<circle cx="52" cy="111" r="17" fill="#B3322A" stroke="#FFFFFF" stroke-width="2"/><text x="52" y="118" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="92" y="91" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Take it away</text>
+<text x="92" y="118.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">“Please stop eating. This has butter in it, and it should</text><text x="92" y="142.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">not be on your table.”</text>
+<rect x="20" y="176" width="600" height="82" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" />
+<circle cx="52" cy="217" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="52" y="224" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="92" y="209" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Ask</text>
+<text x="92" y="236.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">“Have you eaten any of it? How do you feel?”</text>
+<rect x="20" y="270" width="600" height="82" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" />
+<circle cx="52" cy="311" r="17" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="52" y="318" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="92" y="303" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Get the person in charge</text>
+<text x="92" y="330.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">At once. Send someone, so the guest is not left alone.</text>
+<rect x="20" y="364" width="600" height="82" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" />
+<circle cx="52" cy="405" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="52" y="412" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="92" y="397" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Watch</text>
+<text x="92" y="424.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Hives, swelling, vomiting, wheezing, trouble breathing.</text>
+<path d="M52 131L52 181.2" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M52 194L44.3 181.2L59.7 181.2Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52 237L52 275.2" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M52 288L44.3 275.2L59.7 275.2Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52 331L52 369.2" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M52 382L44.3 369.2L59.7 369.2Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<g id="card"><rect x="20" y="462" width="600" height="86" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" /><text x="38" y="493.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Severe, or you are not sure? Call 911 first.</text><text x="38" y="522.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Everything else on this page waits.</text></g>
+</svg>

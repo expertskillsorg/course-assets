@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 578" role="img" aria-label="Cooling curves for shallow pans and a whole pot with real log readings">
+<title>Cooling curves for shallow pans and a whole pot with real log readings</title>
+<rect width="640" height="578" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Hours since 135°F</text></g>
+<rect x="80" y="86.5" width="492" height="310.2" rx="0" fill="#FDF1EF" />
+<rect x="80" y="396.7" width="492" height="36.3" rx="0" fill="#DCEBF7" />
+<path d="M80 86.5H572" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="70" y="92.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="end">135°</text>
+<path d="M80 202H572" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="70" y="208" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="end">100°</text>
+<path d="M80 301H572" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="70" y="307" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="end">70°</text>
+<path d="M80 396.7H572" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text x="70" y="402.7" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="end">41°</text>
+<path d="M80 433v8" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="80" y="463" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">0</text>
+<path d="M162 433v8" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="162" y="463" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">1</text>
+<path d="M244 433v8" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="244" y="463" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">2</text>
+<path d="M326 433v8" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="326" y="463" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">3</text>
+<path d="M408 433v8" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="408" y="463" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">4</text>
+<path d="M490 433v8" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="490" y="463" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">5</text>
+<path d="M572 433v8" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="572" y="463" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">6</text>
+<path d="M80 76.6V433H580" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="326" y="487" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">hours</text>
+<path d="M80.0 86.5L162.0 215.2L230.3 307.6L380.7 367.0L517.3 400.0" fill="none" stroke="#3E9B6B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="80" cy="86.5" r="7" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/><circle cx="162" cy="215.2" r="7" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/><circle cx="230.3" cy="307.6" r="7" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/><circle cx="380.7" cy="367" r="7" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/><circle cx="517.3" cy="400" r="7" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M80.0 86.5L162.0 142.6L244.0 208.6" fill="none" stroke="#B3322A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="80" cy="86.5" r="7" fill="#B3322A" stroke="#FFFFFF" stroke-width="2"/><circle cx="162" cy="142.6" r="7" fill="#B3322A" stroke="#FFFFFF" stroke-width="2"/><circle cx="244" cy="208.6" r="7" fill="#B3322A" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M244 301v-34" fill="none" stroke="#B3322A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M244 267h62v24h-62Z" fill="#B3322A" />
+<text x="275" y="285" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">70°F</text>
+<path d="M572 396.7v-34" fill="none" stroke="#2F6FB0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M572 362.7h-62v24h62Z" fill="#2F6FB0" />
+<text x="541" y="380.7" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">41°F</text>
+<text x="170" y="132.6" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#B3322A" text-anchor="start">118°</text>
+<text x="256" y="210.6" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#B3322A" text-anchor="start">98°F: thrown out</text>
+<text x="154" y="239.2" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#3E9B6B" text-anchor="end">96°</text>
+<text x="220.3" y="327.6" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#3E9B6B" text-anchor="end">68°</text>
+<text x="380.7" y="351" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#3E9B6B" text-anchor="middle">50°</text>
+<text x="511.3" y="426" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#3E9B6B" text-anchor="middle">40°</text>
+<g id="card"><rect x="20" y="503" width="293" height="55" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" /><text x="38" y="532.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Lower line: chili in shallow pans</text></g>
+<g id="card"><rect x="327" y="503" width="293" height="55" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" /><text x="345" y="532.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Upper line: soup, whole pot</text></g>
+</svg>

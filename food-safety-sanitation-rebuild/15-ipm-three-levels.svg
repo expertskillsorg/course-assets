@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 421" role="img" aria-label="Three levels: prevent at the base, monitor, then control at the top">
+<title>Three levels: prevent at the base, monitor, then control at the top</title>
+<rect width="640" height="421" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Prevention first, chemicals last</text></g>
+<rect x="164" y="57" width="312" height="96" rx="10" fill="#FBEFE8" stroke="#C4683A" stroke-width="3" />
+<circle cx="196" cy="105" r="19" fill="#C4683A" stroke="#FFFFFF" stroke-width="2"/><text x="196" y="112.8" font-family="Arial, sans-serif" font-size="21.849999999999998" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="226" y="97" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Control, last and least</text>
+<text x="226" y="122.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">By the pest operator</text>
+<rect x="84.8" y="161" width="470.4" height="100" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3" />
+<circle cx="116.8" cy="211" r="19" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="116.8" y="218.8" font-family="Arial, sans-serif" font-size="21.849999999999998" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<text x="146.8" y="203" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Monitor</text>
+<text x="146.8" y="228.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Look for signs, check traps</text>
+<rect x="20" y="269" width="600" height="124" rx="10" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="3" />
+<circle cx="52" cy="331" r="19" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/><text x="52" y="338.8" font-family="Arial, sans-serif" font-size="21.849999999999998" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="82" y="323" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Prevent</text>
+<text x="82" y="348.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Shut out entry, food and shelter. Every shift</text>
+<g id="b"></g>
+</svg>

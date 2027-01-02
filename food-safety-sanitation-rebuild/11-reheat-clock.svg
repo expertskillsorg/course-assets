@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 592" role="img" aria-label="Chili from 39 degrees at 9:30 to 168 degrees at 10:20, inside two hours">
+<title>Chili from 39 degrees at 9:30 to 168 degrees at 10:20, inside two hours</title>
+<rect width="640" height="592" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Wednesday’s chili, back to 165°F</text></g>
+<rect x="90" y="87" width="480" height="330" rx="0" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" />
+<rect x="90" y="194.2" width="480" height="155.1" rx="0" fill="#F9DEDB" />
+<text x="560" y="277.8" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#B3322A" text-anchor="end">danger zone</text>
+<path d="M90 144.75H570" fill="none" stroke="#C77414" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<text x="560" y="132.8" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#C77414" text-anchor="end">target: 165°F for 15 seconds</text>
+<text x="82" y="355.4" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="end">41°</text>
+<text x="82" y="200.2" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="end">135°</text>
+<text x="82" y="150.8" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="end">165°</text>
+<path d="M90 352.65L290 139.8" fill="none" stroke="#141B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 10"/>
+<circle cx="90" cy="352.6" r="10" fill="#2F6FB0" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="290" cy="139.8" r="10" fill="#C77414" stroke="#FFFFFF" stroke-width="2"/>
+<text x="108" y="372.6" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#2F6FB0" text-anchor="start">39°F</text>
+<text x="274" y="129.8" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#C77414" text-anchor="end">168°F</text>
+<path d="M90 417v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="90" y="449" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">9:30 am</text>
+<path d="M330 417v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="330" y="449" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">10:30 am</text>
+<path d="M570 417v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="570" y="449" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">11:30 am</text>
+<path d="M290 153.8V417" fill="none" stroke="#141B5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<rect x="90" y="473" width="200" height="36" rx="6" fill="#3E9B6B" />
+<text x="190" y="498" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">50 min used</text>
+<rect x="290" y="473" width="280" height="36" rx="6" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5" />
+<text x="430" y="498" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">70 min to spare</text>
+<text x="330" y="535" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">10:20 am is inside the 2-hour band</text>
+<g id="note"><text x="320" y="564.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Only the two dots are readings. The dotted line just joins them.</text></g>
+</svg>

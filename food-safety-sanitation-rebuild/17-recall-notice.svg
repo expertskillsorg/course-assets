@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 554" role="img" aria-label="Practice recall notice with five marked parts">
+<title>Practice recall notice with five marked parts</title>
+<rect width="640" height="554" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">What a recall notice tells you</text></g>
+<rect x="70" y="60" width="550" height="470" rx="8" fill="#FFFDF6" stroke="#374151" stroke-width="2.5" />
+<path d="M70 114V68a8 8 0 0 1 8 -8H612a8 8 0 0 1 8 8V114Z" fill="#B3322A" />
+<text x="90" y="96" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">URGENT: PRODUCT RECALL</text>
+<text x="604" y="95" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="end">Practice</text>
+<circle cx="40" cy="160" r="17" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="40" y="167" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<path d="M58 160H84" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="166" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="start">Product</text>
+<text x="220" y="166.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Frozen diced green peppers</text>
+<path d="M88 195H602" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="40" cy="237" r="17" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="40" y="244" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<path d="M58 237H84" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="243" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="start">Size</text>
+<text x="220" y="243.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">5 lb bag</text>
+<path d="M88 272H602" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="40" cy="314" r="17" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="40" y="321" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<path d="M58 314H84" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="320" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="start">Lot code</text>
+<text x="220" y="320.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">26318 C. All other lots are not affected.</text>
+<path d="M88 349H602" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="40" cy="391" r="17" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="40" y="398" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<path d="M58 391H84" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="397" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="start">Reason</text>
+<text x="220" y="397.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Possible Listeria</text>
+<path d="M88 426H602" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="40" cy="468" r="17" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="40" y="475" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#141B5C" text-anchor="middle">5</text>
+<path d="M58 468H84" fill="none" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="474" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="start">What to do</text>
+<text x="220" y="474.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Stop using it. Hold it apart. Return it to</text><text x="220" y="499.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">the supplier.</text>
+
+
+</svg>

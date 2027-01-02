@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 524" role="img" aria-label="A rack of plates lowered by long handles into water at 171 degrees with a 30 second timer">
+<title>A rack of plates lowered by long handles into water at 171 degrees with a 30 second timer</title>
+<rect width="640" height="524" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Sanitizing with hot water, by hand</text></g>
+<rect x="20" y="62" width="600" height="340" rx="12" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2.5" />
+<rect x="60" y="176" width="320" height="200" rx="8" fill="#EEF0F4" stroke="#374151" stroke-width="4" />
+<rect x="66" y="214" width="308" height="156" rx="5" fill="#F7D9B4" />
+<path d="M76 214q12 -8 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0" fill="none" stroke="#C77414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="120" cy="292" rx="15" ry="50" fill="#fff" stroke="#374151" stroke-width="3" />
+<ellipse cx="172" cy="292" rx="15" ry="50" fill="#fff" stroke="#374151" stroke-width="3" />
+<ellipse cx="224" cy="292" rx="15" ry="50" fill="#fff" stroke="#374151" stroke-width="3" />
+<ellipse cx="276" cy="292" rx="15" ry="50" fill="#fff" stroke="#374151" stroke-width="3" />
+<ellipse cx="328" cy="292" rx="15" ry="50" fill="#fff" stroke="#374151" stroke-width="3" />
+<path d="M92 352H350M92 352V268M350 352V268M92 300H350" fill="none" stroke="#141B5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M104 268V112q0 -10 10 -10h20M338 268V112q0 -10 -10 -10h-20" fill="none" stroke="#141B5C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="128" y="94" width="60" height="16" rx="8" fill="#1E2A8E" />
+<rect x="252" y="94" width="60" height="16" rx="8" fill="#1E2A8E" />
+<path d="M150 168q-9 -10 0 -20t0 -20" fill="none" stroke="#D9A36A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M222 168q-9 -10 0 -20t0 -20" fill="none" stroke="#D9A36A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M292 168q-9 -10 0 -20t0 -20" fill="none" stroke="#D9A36A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M221 92L221 134" fill="none" stroke="#1E2A8E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><path d="M221 150L211.4 134L230.6 134Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="508" y="108" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="middle">Water, at least</text>
+<g transform="translate(430 120) scale(1.5)"><rect x="0" y="0" width="104" height="46" rx="10" fill="#141B5C" /><rect x="7" y="7" width="90" height="32" rx="5" fill="#F2F7EE" /><text x="52" y="32" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#1E2A8E" text-anchor="middle">171°F</text></g>
+<text x="508" y="232" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="middle">Under, at least</text>
+<rect x="501" y="245" width="14" height="14" rx="3" fill="#374151" /><circle cx="508" cy="314" r="54" fill="#fff" stroke="#141B5C" stroke-width="4"/><path d="M508 314V268.6A45.4 45.4 0 0 1 508 359.4Z" fill="#C9D0EC" /><circle cx="508" cy="314" r="27" fill="#fff"/><text x="508" y="321.6" font-family="Arial, sans-serif" font-size="25.919999999999998" font-weight="700" fill="#1E2A8E" text-anchor="middle">30</text><text x="508" y="334.5" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">sec</text>
+<g id="card"><rect x="20" y="418" width="600" height="86" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" /><text x="38" y="449.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">This water scalds</text><text x="38" y="478.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Use the rack by its long handles. Never reach in.</text></g>
+</svg>

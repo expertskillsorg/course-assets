@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 530" role="img" aria-label="Germ card for Clostridium perfringens">
+<title>Germ card for Clostridium perfringens</title>
+<rect width="640" height="530" fill="#FFFFFF"/>
+<path d="M20 134V28a12 12 0 0 1 12 -12H608a12 12 0 0 1 12 12V134Z" fill="#FBEFE8" />
+<rect x="34" y="30" width="90" height="90" rx="45" fill="#fff" stroke="#C4683A" stroke-width="2.5" />
+<g transform="translate(64 60) rotate(-60) scale(0.95)"><rect x="-16" y="-8" width="32" height="16" rx="8" fill="#C4683A" stroke="#8E4522" stroke-width="2" /></g><g transform="translate(96 68) rotate(-13) scale(0.95)"><rect x="-16" y="-8" width="32" height="16" rx="8" fill="#C4683A" stroke="#8E4522" stroke-width="2" /></g><g transform="translate(76 92) rotate(34) scale(0.95)"><rect x="-16" y="-8" width="32" height="16" rx="8" fill="#C4683A" stroke="#8E4522" stroke-width="2" /></g>
+<text x="140" y="54" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#C4683A" text-anchor="start">Germ card 5</text>
+<text x="140" y="86.4" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#141B5C" text-anchor="start">Clostridium perfringens</text>
+<g transform="translate(448 36) scale(0.76)"><rect x="18" y="34" width="64" height="54" rx="5" fill="#9AA3B5" stroke="#141B5C" stroke-width="3" /><path d="M10 34H90M18 48H6v14h12M82 48h12v14H82" fill="none" stroke="#141B5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="50" cy="34" rx="32" ry="7" fill="#9C4326" stroke="#141B5C" stroke-width="2.5" /></g>
+<g transform="translate(530 36) scale(0.76)"><path d="M12 40q4 40 40 40q28 0 30 -36l12 -10q-10 -6 -20 4q-26 8 -62 2z" fill="#F4F6FA" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M14 42q30 8 62 -2q-4 12 -14 12q-30 4 -48 -10z" fill="#A8693A" /><path d="M12 44q-12 6 -2 22q6 6 14 2" fill="none" stroke="#141B5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><rect x="36" y="80" width="30" height="7" rx="3" fill="#F4F6FA" stroke="#141B5C" stroke-width="2.5" /></g>
+<rect x="22" y="134" width="596" height="104" rx="0" fill="#fff" />
+<text x="38" y="165.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Found in</text>
+<text x="162" y="165.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Meat, poultry, gravies and other foods cooked</text><text x="162" y="191.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">in large batches and held at an unsafe</text><text x="162" y="217.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">temperature</text>
+<path d="M20 238H620" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="22" y="238" width="596" height="52" rx="0" fill="#F5F7FC" />
+<text x="38" y="269.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Signs start</text>
+<text x="162" y="269.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">6 to 24 hours after eating</text>
+<path d="M20 290H620" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="22" y="290" width="596" height="104" rx="0" fill="#fff" />
+<text x="38" y="321.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Signs</text>
+<text x="162" y="321.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Diarrhea and stomach cramps, usually less</text><text x="162" y="347.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">than 24 hours; vomiting and fever are</text><text x="162" y="373.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">uncommon</text>
+<path d="M20 394H620" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="22" y="394" width="596" height="116" rx="0" fill="#EAF5EF" />
+<text x="38" y="425.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2B7350" text-anchor="start">Stop it</text>
+<circle cx="168" cy="418" r="4.5" fill="#3E9B6B"/>
+<text x="182" y="425.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Cool food fast</text>
+<circle cx="168" cy="448" r="4.5" fill="#3E9B6B"/>
+<text x="182" y="455.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Hold hot food at 135°F (57°C) or above</text>
+<circle cx="168" cy="478" r="4.5" fill="#3E9B6B"/>
+<text x="182" y="485.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Reheat to 165°F (74°C) for 15 seconds</text>
+<path d="M20 510H620" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="16" width="600" height="494" rx="12" fill="none" stroke="#C4683A" stroke-width="3" />
+</svg>

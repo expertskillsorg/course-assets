@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 308" role="img" aria-label="A strip from June 4 to September 2, ninety days">
+<title>A strip from June 4 to September 2, ninety days</title>
+<rect width="640" height="308" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Ninety days, counted from the last mussel</text></g>
+<rect x="56" y="131" width="152.5" height="52" rx="0" fill="#E8EAF6" stroke="#C5CBD8" stroke-width="2" />
+<text x="132.3" y="164" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">June</text>
+<rect x="208.5" y="131" width="181.9" height="52" rx="0" fill="#FBF6E3" stroke="#C5CBD8" stroke-width="2" />
+<text x="299.5" y="164" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">July</text>
+<rect x="390.4" y="131" width="181.9" height="52" rx="0" fill="#E8EAF6" stroke="#C5CBD8" stroke-width="2" />
+<text x="481.3" y="164" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">August</text>
+<rect x="572.3" y="131" width="11.7" height="52" rx="0" fill="#D4AF37" />
+<path d="M56 119V193M584 119V193" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="26" y="85" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="start">June 4</text>
+<text x="26" y="108" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">last one served</text>
+<text x="614" y="85" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="end">September 2</text>
+<text x="614" y="108" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">90 days later</text>
+<text x="320" y="215" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">26 + 31 + 31 + 2 = 90 days</text>
+<g id="card"><rect x="20" y="233" width="600" height="55" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><text x="38" y="262.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">File tags in date order, so the one you need is easy to find.</text></g>
+</svg>

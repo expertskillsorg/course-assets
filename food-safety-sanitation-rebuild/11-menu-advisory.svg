@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 643" role="img" aria-label="Sample menu with disclosure and reminder marked">
+<title>Sample menu with disclosure and reminder marked</title>
+<rect width="640" height="643" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">A sample menu with its advisory</text></g>
+<rect x="20" y="55" width="600" height="469" rx="10" fill="#FFFDF6" stroke="#D4AF37" stroke-width="3" />
+<text x="320" y="99" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">A sample grill house</text>
+<text x="50" y="159" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="start">Hamburger</text>
+<text x="158.1" y="161" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#B3322A" text-anchor="start">*</text>
+<text x="171.1" y="159" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="start"> (can be cooked to order)</text>
+<text x="50" y="197" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="start">Oysters on the half shell</text>
+<text x="279.5" y="199" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#B3322A" text-anchor="start">*</text>
+<text x="292.5" y="197" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="start"> (raw)</text>
+<text x="50" y="235" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="start">Eggs</text>
+<text x="100.3" y="237" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#B3322A" text-anchor="start">*</text>
+<text x="113.3" y="235" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="start"> (can be cooked to order)</text>
+<text x="50" y="273" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="start">Roast chicken plate</text>
+<text x="50" y="311" font-family="Arial, sans-serif" font-size="21" fill="#111827" text-anchor="start">Vegetable soup</text>
+<path d="M50 335H590" fill="none" stroke="#C5CBD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="38" y="343" width="480" height="64" rx="8" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" />
+<text x="50" y="367.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">* These items are served raw or undercooked, or may</text><text x="50" y="390.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">contain raw or undercooked ingredients.</text>
+<rect x="38" y="415" width="480" height="87" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" />
+<text x="50" y="439.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Consuming raw or undercooked meats, poultry,</text><text x="50" y="462.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">seafood, shellfish, or eggs may increase your risk of</text><text x="50" y="485.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">foodborne illness.</text>
+<circle cx="560" cy="375" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="560" y="382" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<path d="M540 375L531.6 375" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M522 375L531.6 369.2L531.6 380.8Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="560" cy="458.5" r="17" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/><text x="560" y="465.5" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<path d="M540 458.5L531.6 458.5" fill="none" stroke="#3E9B6B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M522 458.5L531.6 452.7L531.6 464.3Z" fill="#3E9B6B" stroke="#3E9B6B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="560" cy="191" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="560" y="198" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<path d="M540 191L429.6 191" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M420 191L429.6 185.2L429.6 196.8Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<g id="card"><rect x="20" y="538" width="292" height="85" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><circle cx="52" cy="580.5" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="52" y="587.5" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text><text x="84" y="569.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Disclosure</text><text x="84" y="597.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Items, in sample words</text></g>
+<g id="card"><rect x="328" y="538" width="292" height="85" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" /><circle cx="360" cy="580.5" r="17" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/><text x="360" y="587.5" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text><text x="392" y="569.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Reminder</text><text x="392" y="597.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">What the risk is</text></g>
+</svg>

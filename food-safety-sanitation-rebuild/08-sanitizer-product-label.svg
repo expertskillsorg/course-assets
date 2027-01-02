@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 552" role="img" aria-label="An invented quat sanitizer label with three numbered lines: dilution, strength of 200 to 400 ppm and contact time of 30 seconds">
+<title>An invented quat sanitizer label with three numbered lines: dilution, strength of 200 to 400 ppm and contact time of 30 seconds</title>
+<rect width="640" height="552" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Three lines to find on a sanitizer label</text></g>
+<rect x="20" y="62" width="600" height="470" rx="12" fill="#FFFDF6" stroke="#141B5C" stroke-width="3" />
+<path d="M21.5 115.5V74.5a11 11 0 0 1 11 -11H607.5a11 11 0 0 1 11 11V115.5Z" fill="#1E2A8E" />
+<text x="320" y="97" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#fff" text-anchor="middle">QUAT SANITIZER</text>
+<text x="40" y="146" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">For surfaces and utensils that touch food</text>
+<text x="40" y="174" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">EPA Reg. No. (the maker’s number)</text>
+<rect x="34" y="194" width="572" height="80" rx="9" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3" />
+<circle cx="64" cy="234" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="64" y="241" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="96" y="222" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="start">DILUTION</text>
+<text x="96" y="245.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Mix with water by the table on the back.</text>
+<rect x="34" y="284" width="572" height="80" rx="9" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3" />
+<circle cx="64" cy="324" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="64" y="331" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="96" y="312" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="start">STRENGTH</text>
+<text x="96" y="335.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Use at 200 to 400 ppm. Check with a quat test strip.</text>
+<rect x="34" y="374" width="572" height="80" rx="9" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3" />
+<circle cx="64" cy="414" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="64" y="421" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="96" y="402" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="start">CONTACT TIME</text>
+<text x="96" y="425.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Keep the surface wet for at least 30 seconds. Air dry.</text>
+<text x="40" y="490" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#B3322A" text-anchor="start">Never mix with other products.</text>
+<text x="40" y="516" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">First aid: see the side panel.</text>
+</svg>

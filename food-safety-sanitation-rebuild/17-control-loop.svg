@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" role="img" aria-label="Four parts of managerial control in a circle">
+<title>Four parts of managerial control in a circle</title>
+<rect width="640" height="560" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The four parts of control</text></g>
+<rect x="20" y="64" width="262" height="196" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="3" />
+<circle cx="48" cy="94" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="48" y="101" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="74" y="101" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Procedure</text>
+<text x="36" y="141.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">What should happen</text><text x="36" y="164.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Hot food at 135°F or above,</text><text x="36" y="187.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">checked every 2 hours</text><text x="36" y="210.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">(house policy)</text>
+<rect x="358" y="64" width="262" height="196" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="3" />
+<circle cx="386" cy="94" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="386" y="101" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="412" y="101" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Training</text>
+<text x="374" y="141.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">People can do it</text><text x="374" y="164.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Marcus can probe a pan and</text><text x="374" y="187.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">knows the limit</text>
+<rect x="358" y="340" width="262" height="196" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3" />
+<circle cx="386" cy="370" r="17" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="386" y="377" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="412" y="377" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Monitoring</text>
+<text x="374" y="417.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Somebody looks</text><text x="374" y="440.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">3:00 pm: the chili reads</text><text x="374" y="463.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">131°F</text>
+<rect x="20" y="340" width="262" height="196" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="3" />
+<circle cx="48" cy="370" r="17" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/><text x="48" y="377" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="74" y="377" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Corrective action</text>
+<text x="36" y="417.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">The fix, written down</text><text x="36" y="440.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Reheat to 165°F, turn the</text><text x="36" y="463.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">well up, log it</text><text x="36" y="486.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">(house policy)</text>
+<path d="M286 162L334.8 162" fill="none" stroke="#1E2A8E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M354 162L334.8 173.5L334.8 150.5Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M489 264L489 316.8" fill="none" stroke="#1E2A8E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M489 336L477.5 316.8L500.5 316.8Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M354 438L305.2 438" fill="none" stroke="#1E2A8E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M286 438L305.2 426.5L305.2 449.5Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M151 336L151 283.2" fill="none" stroke="#1E2A8E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M151 264L162.5 283.2L139.5 283.2Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="320" y="295" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">What you learn</text><text x="320" y="318" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">changes the page</text>
+
+</svg>

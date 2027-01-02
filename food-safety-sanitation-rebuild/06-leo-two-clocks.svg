@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 740.8" role="img" aria-label="Timeline from Thursday 4:00 am to Saturday 2:00 pm with the 24 hour and 48 hour return points">
+<title>Timeline from Thursday 4:00 am to Saturday 2:00 pm with the 24 hour and 48 hour return points</title>
+<rect width="640" height="740.8" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Leo’s two clocks</text></g>
+<rect x="20" y="92" width="64" height="192" rx="0" fill="#E8EAF6" stroke="#C5CBD8" stroke-width="1.5" />
+<text x="52" y="195" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Thu</text>
+<rect x="20" y="284" width="64" height="230.4" rx="0" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5" />
+<text x="52" y="406.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Fri</text>
+<rect x="20" y="514.4" width="64" height="153.6" rx="0" fill="#E8EAF6" stroke="#C5CBD8" stroke-width="1.5" />
+<text x="52" y="598.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Sat</text>
+<rect x="104" y="92" width="40" height="96" rx="6" fill="#B3322A" />
+<rect x="104" y="188" width="40" height="230.4" rx="6" fill="#D4AF37" />
+<rect x="104" y="418.4" width="40" height="230.4" rx="6" fill="#E9D58C" stroke="#D4AF37" stroke-width="2" />
+<path d="M98 92H178" fill="none" stroke="#B3322A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="178" y="68" width="442" height="72" rx="10" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<text x="192" y="96" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Thursday 4:00 am</text>
+<text x="192" y="122.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Vomiting starts.</text>
+<path d="M98 188H178" fill="none" stroke="#B3322A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="178" y="164" width="442" height="72" rx="10" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<text x="192" y="192" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Thursday 2:00 pm</text>
+<text x="192" y="218.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Last episode. Both clocks start here.</text>
+<path d="M98 418.4H178" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="178" y="394.4" width="442" height="96" rx="10" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" />
+<text x="192" y="422.4" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Friday 2:00 pm</text>
+<text x="192" y="448.7" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">24 hours with no symptoms: the earliest return</text><text x="192" y="472.7" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">under the model code.</text>
+<path d="M98 648.8H178" fill="none" stroke="#D4AF37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="178" y="624.8" width="442" height="96" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" />
+<text x="192" y="652.8" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Saturday 2:00 pm</text>
+<text x="192" y="679.1" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">48 hours with no symptoms: the earliest return</text><text x="192" y="703.1" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">under the Copper Ladle’s house policy.</text>
+<text x="192" y="293.6" font-family="Arial, sans-serif" font-size="19" fill="#374151" text-anchor="start">24 hours, no symptoms</text>
+<text x="192" y="543.2" font-family="Arial, sans-serif" font-size="19" fill="#374151" text-anchor="start">24 hours more</text>
+</svg>

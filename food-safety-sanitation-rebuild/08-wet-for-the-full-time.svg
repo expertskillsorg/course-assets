@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 416" role="img" aria-label="A surface left wet for 10 seconds beside one wiped dry after 3 seconds">
+<title>A surface left wet for 10 seconds beside one wiped dry after 3 seconds</title>
+<rect width="640" height="416" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Contact time means time spent wet</text></g>
+<rect x="20" y="62" width="293" height="336" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<circle cx="48" cy="90" r="13.2" fill="#3E9B6B"/><path d="M42 90.6l4.32 4.56l7.919999999999999 -9.12" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="97" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Left wet</text>
+<rect x="34" y="114" width="265" height="200" rx="8" fill="#fff" stroke="#C5CBD8" stroke-width="1.5" />
+<rect x="159" y="127" width="14" height="14" rx="3" fill="#374151" /><circle cx="166" cy="190" r="48" fill="#fff" stroke="#141B5C" stroke-width="4"/><path d="M166 190V149.7A40.3 40.3 0 0 1 200.9 169.8Z" fill="#C9D0EC" /><circle cx="166" cy="190" r="24" fill="#fff"/><text x="166" y="196.7" font-family="Arial, sans-serif" font-size="23.04" font-weight="700" fill="#1E2A8E" text-anchor="middle">10</text><text x="166" y="208.2" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">sec</text>
+<rect x="50" y="272" width="233" height="12" rx="5" fill="#F0D679" stroke="#C9A93C" stroke-width="1.5" />
+<rect x="44" y="284" width="245" height="14" rx="2" fill="#C9CFDA" stroke="#374151" stroke-width="2" />
+<text x="166" y="348.8" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="middle">Wet for 10 seconds or</text><text x="166" y="372.8" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="middle">more. The time counts.</text>
+<rect x="327" y="62" width="293" height="336" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<circle cx="355" cy="90" r="13.2" fill="#B3322A"/><path d="M350.2 85.2l9.6 9.6M359.8 85.2l-9.6 9.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="379" y="97" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Wiped dry</text>
+<rect x="341" y="114" width="265" height="200" rx="8" fill="#fff" stroke="#C5CBD8" stroke-width="1.5" />
+<rect x="466" y="127" width="14" height="14" rx="3" fill="#374151" /><circle cx="473" cy="190" r="48" fill="#fff" stroke="#141B5C" stroke-width="4"/><path d="M473 190V149.7A40.3 40.3 0 0 1 485.5 151.7Z" fill="#F3C4BF" /><circle cx="473" cy="190" r="24" fill="#fff"/><text x="473" y="196.7" font-family="Arial, sans-serif" font-size="23.04" font-weight="700" fill="#B3322A" text-anchor="middle">3</text><text x="473" y="208.2" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">sec</text>
+<rect x="357" y="274" width="60" height="10" rx="5" fill="#F0D679" stroke="#C9A93C" stroke-width="1.5" /><g transform="translate(411 226) scale(0.76)"><path d="M12 74q-2 -34 22 -34h34q24 0 20 34q-20 8 -38 0t-38 0z" fill="#BFD9EA" stroke="#5B8FAE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M30 46q6 14 0 24M54 44q-4 14 4 24M70 48q4 10 0 20" fill="none" stroke="#5B8FAE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="351" y="284" width="245" height="14" rx="2" fill="#C9CFDA" stroke="#374151" stroke-width="2" />
+<text x="473" y="348.8" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="middle">Dry after 3 seconds.</text><text x="473" y="372.8" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="middle">The time stopped there.</text>
+</svg>

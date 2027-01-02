@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 490" role="img" aria-label="Planned time control compared with food found warm">
+<title>Planned time control compared with food found warm</title>
+<rect width="640" height="490" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">A plan, or a rescue?</text></g>
+<rect x="20" y="60" width="293" height="410" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" />
+<circle cx="48" cy="88" r="15.4" fill="#3E9B6B"/><path d="M41 88.7l5.04 5.319999999999999l9.239999999999998 -10.639999999999999" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="176" y="96" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">Planned</text>
+<rect x="48" y="122" width="82" height="100" rx="5" fill="#FFFDF6" stroke="#D4AF37" stroke-width="2.5" />
+<path d="M60 146h58" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M60 164h58" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M60 182h58" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M60 200h58" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="242" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">written first</text>
+<g id="pill"><rect x="186.4" y="132" width="79.2" height="36" rx="18" fill="#FFFFFF" stroke="#2F6FB0" stroke-width="2" /><text x="226" y="157.7" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#2F6FB0" text-anchor="middle">40°F</text></g>
+<g id="pan"><path d="M167.6 209.6H284.4L282 234H170Z" fill="#F2C24B" /><path d="M156 188H296M162 188L170 236H282L290 188" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="72" y="262" width="190" height="70" rx="7" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="3" /><text x="167" y="291" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">Out 11:00 am</text><text x="167" y="318" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#B3322A" text-anchor="middle">Discard 3:00 pm</text>
+<circle cx="50" cy="376" r="9.9" fill="#3E9B6B"/><path d="M45.5 376.45l3.24 3.42l5.9399999999999995 -6.84" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="382" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Procedure on file</text>
+<circle cx="50" cy="408" r="9.9" fill="#3E9B6B"/><path d="M45.5 408.45l3.24 3.42l5.9399999999999995 -6.84" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="414" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Start temperature known</text>
+<circle cx="50" cy="440" r="9.9" fill="#3E9B6B"/><path d="M45.5 440.45l3.24 3.42l5.9399999999999995 -6.84" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="446" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Marked as it left the cooler</text>
+<rect x="327" y="60" width="293" height="410" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" />
+<circle cx="355" cy="88" r="15.4" fill="#B3322A"/><path d="M349.4 82.4l11.2 11.2M360.6 82.4l-11.2 11.2" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="483" y="96" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">Found warm</text>
+<rect x="383" y="122" width="112" height="150" rx="8" fill="#E5E8EE" stroke="#141B5C" stroke-width="4" />
+<path d="M383 172H495M481 142v18M481 186v26" fill="none" stroke="#141B5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="435" y="246" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#B3322A" text-anchor="middle">off</text>
+<g id="pill"><rect x="517.4" y="132" width="79.2" height="36" rx="18" fill="#FFFFFF" stroke="#B3322A" stroke-width="2" /><text x="557" y="157.7" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#B3322A" text-anchor="middle">52°F</text></g>
+<g id="pan"><path d="M512.6 226.8H599.4L597 250H515Z" fill="#D8503F" /><path d="M501 206H611M507 206L515 252H597L605 206" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="473" y="301.2" font-family="Arial, sans-serif" font-size="20" font-style="italic" fill="#111827" text-anchor="middle">“Let’s call it time control.”</text>
+<circle cx="357" cy="376" r="9.9" fill="#B3322A"/><path d="M353.4 372.4l7.2 7.2M360.6 372.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="382" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">No procedure</text>
+<circle cx="357" cy="408" r="9.9" fill="#B3322A"/><path d="M353.4 404.4l7.2 7.2M360.6 404.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="414" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Start time unknown</text>
+<circle cx="357" cy="440" r="9.9" fill="#B3322A"/><path d="M353.4 436.4l7.2 7.2M360.6 436.4l-7.2 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="446" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Marked after the fact</text>
+
+</svg>

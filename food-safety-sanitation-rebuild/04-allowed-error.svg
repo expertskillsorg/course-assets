@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 485" role="img" aria-label="Allowed error for food, air and water thermometers">
+<title>Allowed error for food, air and water thermometers</title>
+<rect width="640" height="485" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">How far off is allowed?</text></g>
+<g id="note"><text x="320" y="67.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Both are in ice water, where the true number is 32°F (0°C).</text></g>
+<text x="20" y="118" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Food thermometer</text>
+<text x="620" y="118" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2C7350" text-anchor="end">plus or minus 2°F</text>
+<rect x="44" y="134" width="552" height="46" rx="0" fill="#F9DEDB" />
+<rect x="228" y="134" width="184" height="46" rx="0" fill="#BFE0CD" stroke="#3E9B6B" stroke-width="3" />
+<path d="M44 180v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="44" y="212" font-family="Arial, sans-serif" font-size="19" fill="#374151" text-anchor="middle">26°</text>
+<path d="M136 180v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="136" y="212" font-family="Arial, sans-serif" font-size="19" fill="#374151" text-anchor="middle">28°</text>
+<path d="M228 180v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="228" y="212" font-family="Arial, sans-serif" font-size="19" fill="#2C7350" text-anchor="middle">30°</text>
+<path d="M320 180v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="320" y="212" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#2C7350" text-anchor="middle">32°</text>
+<path d="M412 180v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="412" y="212" font-family="Arial, sans-serif" font-size="19" fill="#2C7350" text-anchor="middle">34°</text>
+<path d="M504 180v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="504" y="212" font-family="Arial, sans-serif" font-size="19" fill="#374151" text-anchor="middle">36°</text>
+<path d="M596 180v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="596" y="212" font-family="Arial, sans-serif" font-size="19" fill="#374151" text-anchor="middle">38°</text>
+<path d="M320 128V186" fill="none" stroke="#141B5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M504 138l12 19l-12 19l-12 -19Z" fill="#B3322A" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="522" y="163" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#B3322A" text-anchor="start">36° fails</text>
+<text x="20" y="262" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Air or water thermometer</text>
+<text x="620" y="262" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2C7350" text-anchor="end">plus or minus 3°F</text>
+<rect x="44" y="278" width="552" height="46" rx="0" fill="#F9DEDB" />
+<rect x="182" y="278" width="276" height="46" rx="0" fill="#BFE0CD" stroke="#3E9B6B" stroke-width="3" />
+<path d="M44 324v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="44" y="356" font-family="Arial, sans-serif" font-size="19" fill="#374151" text-anchor="middle">26°</text>
+<path d="M136 324v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="136" y="356" font-family="Arial, sans-serif" font-size="19" fill="#374151" text-anchor="middle">28°</text>
+<path d="M228 324v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="228" y="356" font-family="Arial, sans-serif" font-size="19" fill="#2C7350" text-anchor="middle">30°</text>
+<path d="M320 324v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="320" y="356" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#2C7350" text-anchor="middle">32°</text>
+<path d="M412 324v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="412" y="356" font-family="Arial, sans-serif" font-size="19" fill="#2C7350" text-anchor="middle">34°</text>
+<path d="M504 324v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="504" y="356" font-family="Arial, sans-serif" font-size="19" fill="#374151" text-anchor="middle">36°</text>
+<path d="M596 324v10" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="596" y="356" font-family="Arial, sans-serif" font-size="19" fill="#374151" text-anchor="middle">38°</text>
+<path d="M320 272V330" fill="none" stroke="#141B5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+<g id="card"><rect x="20" y="380" width="600" height="85" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="411.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Off by more than that?</text><text x="38" y="439.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Adjust it or stop using it. Lesson 4.5 shows how.</text></g>
+</svg>

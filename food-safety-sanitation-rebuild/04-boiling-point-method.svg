@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 492" role="img" aria-label="Boiling point method with an altitude caution">
+<title>Boiling point method with an altitude caution</title>
+<rect width="640" height="492" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The boiling point method</text></g>
+<ellipse cx="210" cy="468" rx="130" ry="12" fill="#C77414"/>
+<g id="pot"><rect x="90" y="274" width="240" height="176" rx="4" fill="#CFE6F5" /><path d="M85 250H335M90 250V444q0 6 6 6H324q6 0 6 -6V250" fill="none" stroke="#374151" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M90 276h-16v20h16M330 276h16v20h-16" fill="none" stroke="#374151" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<circle cx="120" cy="420" r="7" fill="#FFFFFF" stroke="#8FBAD6" stroke-width="2"/>
+<circle cx="150" cy="380" r="9" fill="#FFFFFF" stroke="#8FBAD6" stroke-width="2"/>
+<circle cx="180" cy="430" r="11" fill="#FFFFFF" stroke="#8FBAD6" stroke-width="2"/>
+<circle cx="250" cy="410" r="7" fill="#FFFFFF" stroke="#8FBAD6" stroke-width="2"/>
+<circle cx="290" cy="370" r="9" fill="#FFFFFF" stroke="#8FBAD6" stroke-width="2"/>
+<circle cx="300" cy="430" r="11" fill="#FFFFFF" stroke="#8FBAD6" stroke-width="2"/>
+<circle cx="130" cy="330" r="7" fill="#FFFFFF" stroke="#8FBAD6" stroke-width="2"/>
+<circle cx="270" cy="320" r="9" fill="#FFFFFF" stroke="#8FBAD6" stroke-width="2"/>
+<circle cx="165" cy="310" r="11" fill="#FFFFFF" stroke="#8FBAD6" stroke-width="2"/>
+<path d="M100 276q18 -14 36 0t36 0t36 0t36 0t36 0t36 0" fill="none" stroke="#6FB3DE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M110 236q-12 -18 0 -34q12 -16 0 -34" fill="none" stroke="#C5CBD8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M300 236q-12 -18 0 -34q12 -16 0 -34" fill="none" stroke="#C5CBD8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M205.5 172V376L210 386L214.5 376V172Z" fill="#C9CFDA" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="205" y="170" width="10" height="14" rx="2" fill="#8E97A8" />
+<rect x="148" y="110" width="124" height="62" rx="14" fill="#141B5C" />
+<rect x="158" y="120" width="104" height="42" rx="6" fill="#F2F7EE" />
+<text x="210" y="152" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#374151" text-anchor="middle">212°F</text>
+<circle cx="210" cy="378" r="13" fill="none" stroke="#3E9B6B" stroke-width="3.5"/>
+<text x="372" y="92" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Full rolling boil</text>
+<text x="372" y="115.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">big bubbles that do not stop</text><text x="372" y="138.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">when stirred</text>
+<text x="372" y="176" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">About 30 seconds</text>
+<text x="372" y="199.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">tip clear of the sides and the</text><text x="372" y="222.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">bottom</text>
+<text x="372" y="260" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Reads 212°F (100°C)</text>
+<text x="372" y="283.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">at sea level</text>
+<rect x="366" y="322" width="254" height="138" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3" />
+<path d="M384 374V342" fill="none" stroke="#141B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M386 342h50l-12 14l12 14h-50Z" fill="#C4683A" stroke="#8A4423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="448" y="364" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">High altitude?</text>
+<text x="386" y="397.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Water boils below 212°F.</text><text x="386" y="420.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Use ice water instead.</text>
+</svg>

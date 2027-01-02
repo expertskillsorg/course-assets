@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 529" role="img" aria-label="Cooking destroys living bacteria but spores and some toxins can remain">
+<title>Cooking destroys living bacteria but spores and some toxins can remain</title>
+<rect width="640" height="529" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">What cooking destroys, and what it can leave</text></g>
+<rect x="20" y="61" width="600" height="140" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<rect x="34" y="73" width="172" height="116" rx="8" fill="#fff" stroke="#C5CBD8" stroke-width="2" />
+<g transform="translate(20 79)"><g transform="translate(100 52) rotate(-15) scale(2)"><rect x="-16" y="-8" width="32" height="16" rx="8" fill="#C9CCD4" stroke="#8E4522" stroke-width="2" /></g><path d="M82 34l36 36M118 34l-36 36" fill="none" stroke="#B3322A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<circle cx="244" cy="95" r="13.2" fill="#3E9B6B"/><path d="M238 95.6l4.32 4.56l7.919999999999999 -9.12" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="268" y="102" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Living bacteria</text>
+<text x="230" y="134.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Destroyed when the center reaches the right</text><text x="230" y="157.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">temperature.</text>
+<rect x="20" y="215" width="600" height="140" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<rect x="34" y="227" width="172" height="116" rx="8" fill="#fff" stroke="#C5CBD8" stroke-width="2" />
+<g transform="translate(20 233)"><circle cx="100" cy="52" r="34" fill="#8A6D3B" stroke="#5C4520" stroke-width="3"/><circle cx="100" cy="52" r="24" fill="#D9C08A" stroke="#5C4520" stroke-width="2"/><g transform="translate(100 52) rotate(20) scale(1)"><rect x="-16" y="-8" width="32" height="16" rx="8" fill="#C4683A" stroke="#8E4522" stroke-width="2" /></g></g>
+<circle cx="244" cy="249" r="13.2" fill="#B3322A"/><path d="M239.2 244.2l9.6 9.6M248.8 244.2l-9.6 9.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="268" y="256" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Spores</text>
+<text x="230" y="288.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">A hard shell some bacteria make. It can live</text><text x="230" y="311.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">through cooking and wake up if the food stays</text><text x="230" y="334.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">warm afterward.</text>
+<rect x="20" y="369" width="600" height="140" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<rect x="34" y="381" width="172" height="116" rx="8" fill="#fff" stroke="#C5CBD8" stroke-width="2" />
+<g transform="translate(20 387)"><g transform="translate(62 12) scale(0.78)"><path d="M50 10q26 34 26 52a26 26 0 0 1 -52 0q0 -18 26 -52z" fill="#F2D7E2" stroke="#9B2F5F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M41 55l18 18M59 55l-18 18" fill="none" stroke="#9B2F5F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<circle cx="244" cy="403" r="13.2" fill="#B3322A"/><path d="M239.2 398.2l9.6 9.6M248.8 398.2l-9.6 9.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="268" y="410" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Toxins</text>
+<text x="230" y="442.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Poisons already made in the food. Many</text><text x="230" y="465.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">survive cooking, so the food must be thrown</text><text x="230" y="488.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">out.</text>
+</svg>

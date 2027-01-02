@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 419" role="img" aria-label="Loose cover, no cover and tight wrap compared for cooling food">
+<title>Loose cover, no cover and tight wrap compared for cooling food</title>
+<rect width="640" height="419" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The cover while food is cooling</text></g>
+<rect x="20" y="60" width="190" height="270" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" />
+<circle cx="48" cy="88" r="14.3" fill="#3E9B6B"/><path d="M41.5 88.65l4.680000000000001 4.9399999999999995l8.58 -9.879999999999999" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<g id="pan"><path d="M54.8 207.8H175.2L172 238H58Z" fill="#9C4326" /><path d="M44 190H186M50 190L58 240H172L180 190" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M41 184L181 162" fill="none" stroke="#374151" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M167 154q-7 -9 0 -18t0 -18" fill="none" stroke="#9AA3B5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M185 164q-7 -9 0 -18t0 -18" fill="none" stroke="#9AA3B5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="115" y="283.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Loosely covered,</text><text x="115" y="308.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">with a gap</text>
+<rect x="225" y="60" width="190" height="270" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" />
+<circle cx="253" cy="88" r="14.3" fill="#3E9B6B"/><path d="M246.5 88.65l4.680000000000001 4.9399999999999995l8.58 -9.879999999999999" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<g id="pan"><path d="M259.8 207.8H380.2L377 238H263Z" fill="#9C4326" /><path d="M249 190H391M255 190L263 240H377L385 190" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M290 180q-7 -9 0 -18t0 -18" fill="none" stroke="#9AA3B5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 180q-7 -9 0 -18t0 -18" fill="none" stroke="#9AA3B5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M350 180q-7 -9 0 -18t0 -18" fill="none" stroke="#9AA3B5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="320" y="283.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Uncovered,</text><text x="320" y="308.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">nothing above</text>
+<rect x="430" y="60" width="190" height="270" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" />
+<circle cx="458" cy="88" r="14.3" fill="#B3322A"/><path d="M452.8 82.8l10.4 10.4M463.2 82.8l-10.4 10.4" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<g id="pan"><path d="M464.8 207.8H585.2L582 238H468Z" fill="#9C4326" /><path d="M454 190H596M460 190L468 240H582L590 190" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M449 202V184H601V202" fill="none" stroke="#7FB6DD" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="495" cy="198" r="4" fill="#8FBAD6"/><circle cx="525" cy="198" r="4" fill="#8FBAD6"/><circle cx="555" cy="198" r="4" fill="#8FBAD6"/>
+<text x="525" y="283.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Wrapped tight</text>
+
+<g id="card"><rect x="20" y="344" width="600" height="55" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><text x="38" y="373.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">At 41°F or below: cover all of them properly and label them.</text></g>
+</svg>

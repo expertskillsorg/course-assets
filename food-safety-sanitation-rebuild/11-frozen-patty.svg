@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 405" role="img" aria-label="A patty cooked from frozen with a cold core">
+<title>A patty cooked from frozen with a cold core</title>
+<rect width="640" height="405" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">A patty cooked from frozen, cut open</text></g>
+<rect x="50" y="77" width="420" height="140" rx="56" fill="#4E2418" stroke="#2E130B" stroke-width="3" />
+<rect x="66" y="93" width="388" height="108" rx="44" fill="#9A5B43" />
+<ellipse cx="260" cy="147" rx="130" ry="30" fill="#CFE2F2" stroke="#8FBAD6" stroke-width="2.5"/>
+<circle cx="260" cy="147" r="16" fill="none" stroke="#3E9B6B" stroke-width="4"/>
+<path d="M193 139h14M200 132v14M195 134l10 10M205 134l-10 10" fill="none" stroke="#6FA3C8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M223 159h14M230 152v14M225 154l10 10M235 154l-10 10" fill="none" stroke="#6FA3C8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M293 137h14M300 130v14M295 132l10 10M305 132l-10 10" fill="none" stroke="#6FA3C8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M318 157h14M325 150v14M320 152l10 10M330 152l-10 10" fill="none" stroke="#6FA3C8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M440 87L488 81" fill="none" stroke="#141B5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="496" y="87" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Dark crust</text>
+<path d="M430 147L488 147" fill="none" stroke="#141B5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="496" y="153" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Cooked band</text>
+<path d="M360 161L488 213" fill="none" stroke="#141B5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="496" y="219" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Cold core</text>
+<text x="260" y="253" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#2B7A51" text-anchor="middle">The probe tip belongs here, in the core</text>
+<g id="card"><rect x="20" y="277" width="600" height="108" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="308.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Same minimum: 155°F for 17 seconds</text><text x="38" y="336.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Starting frozen changes how long it takes. It does not change the</text><text x="38" y="359.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">number.</text></g>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 739" role="img" aria-label="Weekly self-inspection checklist by risk factor">
+<title>Weekly self-inspection checklist by risk factor</title>
+<rect width="640" height="739" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Weekly self-inspection</text></g>
+<rect x="20" y="60" width="600" height="34" rx="6" fill="#1E2A8E" />
+<text x="34" y="84" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">Unsafe sources</text>
+<text x="530" y="83" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">P</text>
+<text x="561" y="83" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">Pf</text>
+<text x="594" y="83" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">C</text>
+<rect x="32" y="103" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#374151" stroke-width="2.5" />
+<text x="66" y="119.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Deliveries logged, refusals written down</text>
+<circle cx="530" cy="114" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="561" cy="114" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="594" cy="114" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<rect x="32" y="135" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#374151" stroke-width="2.5" />
+<text x="66" y="151.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">No food without a label</text>
+<circle cx="530" cy="146" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="561" cy="146" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="594" cy="146" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<rect x="20" y="172" width="600" height="34" rx="6" fill="#1E2A8E" />
+<text x="34" y="196" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">Inadequate cooking</text>
+<text x="530" y="195" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">P</text>
+<text x="561" y="195" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">Pf</text>
+<text x="594" y="195" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">C</text>
+<rect x="32" y="215" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#374151" stroke-width="2.5" />
+<text x="66" y="231.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Thermometer checked in ice water</text>
+<circle cx="530" cy="226" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="561" cy="226" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="594" cy="226" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<rect x="32" y="247" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#374151" stroke-width="2.5" />
+<text x="66" y="263.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">The cooking log has real numbers</text>
+<circle cx="530" cy="258" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="561" cy="258" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="594" cy="258" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<rect x="20" y="284" width="600" height="34" rx="6" fill="#1E2A8E" />
+<text x="34" y="308" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">Improper holding temperatures</text>
+<text x="530" y="307" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">P</text>
+<text x="561" y="307" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">Pf</text>
+<text x="594" y="307" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">C</text>
+<rect x="32" y="327" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#374151" stroke-width="2.5" />
+<text x="66" y="343.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">3 foods probed: hot 135°F or above, cold 41°F or</text><text x="66" y="366.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">below</text>
+<circle cx="530" cy="338" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="561" cy="338" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="594" cy="338" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<rect x="32" y="382" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#374151" stroke-width="2.5" />
+<text x="66" y="398.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Every date mark there, and inside 7 days</text>
+<circle cx="530" cy="393" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="561" cy="393" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="594" cy="393" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<rect x="20" y="419" width="600" height="34" rx="6" fill="#1E2A8E" />
+<text x="34" y="443" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">Contaminated equipment</text>
+<text x="530" y="442" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">P</text>
+<text x="561" y="442" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">Pf</text>
+<text x="594" y="442" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">C</text>
+<rect x="32" y="462" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#374151" stroke-width="2.5" />
+<text x="66" y="478.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Every sanitizer tested with a strip</text>
+<circle cx="530" cy="473" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="561" cy="473" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="594" cy="473" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<rect x="32" y="494" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#374151" stroke-width="2.5" />
+<text x="66" y="510.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Slicer and can opener clean behind the blade</text>
+<circle cx="530" cy="505" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="561" cy="505" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="594" cy="505" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<rect x="20" y="531" width="600" height="34" rx="6" fill="#1E2A8E" />
+<text x="34" y="555" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">Poor personal hygiene</text>
+<text x="530" y="554" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">P</text>
+<text x="561" y="554" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">Pf</text>
+<text x="594" y="554" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">C</text>
+<rect x="32" y="574" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#374151" stroke-width="2.5" />
+<text x="66" y="590.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Every hand sink: soap, towels, warm water</text>
+<circle cx="530" cy="585" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="561" cy="585" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="594" cy="585" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<rect x="32" y="606" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#374151" stroke-width="2.5" />
+<text x="66" y="622.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Everyone can name the five symptoms to report</text>
+<circle cx="530" cy="617" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="561" cy="617" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="594" cy="617" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<rect x="20" y="643" width="600" height="34" rx="6" fill="#374151" />
+<text x="34" y="667" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">The building</text>
+<text x="530" y="666" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">P</text>
+<text x="561" y="666" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">Pf</text>
+<text x="594" y="666" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#F2DE9B" text-anchor="middle">C</text>
+<rect x="32" y="686" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#374151" stroke-width="2.5" />
+<text x="66" y="702.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Mops hung, doors shut, permit posted</text>
+<circle cx="530" cy="697" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="561" cy="697" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+<circle cx="594" cy="697" r="8" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+
+</svg>

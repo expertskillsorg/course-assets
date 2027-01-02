@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1004" role="img" aria-label="Probe placement in six foods">
+<title>Probe placement in six foods</title>
+<rect width="640" height="1004" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Probe placement in six foods</text></g>
+<rect x="20" y="60" width="294" height="300" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<circle cx="44" cy="84" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="44" y="90.2" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<rect x="41" y="176" width="130" height="40" rx="17" fill="#8A4A32" stroke="#5A2C1C" stroke-width="2.5" />
+<g id="probe" transform="translate(205 171) scale(0.8)"><rect x="-14" y="26" width="14" height="10" rx="0" fill="#8E97A8" /><path d="M-14 28H-114L-126 31L-114 34H-14Z" fill="#C9CFDA" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="0" y="0" width="124" height="62" rx="14" fill="#141B5C" /><rect x="10" y="10" width="104" height="42" rx="6" fill="#F2F7EE" /><text x="62" y="42" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#C77414" text-anchor="middle">158°F</text></g>
+<circle cx="105" cy="196" r="10" fill="none" stroke="#3E9B6B" stroke-width="3.5"/>
+<text x="167" y="298" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Burger</text>
+<text x="167" y="334.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">from the side, to the center</text>
+<rect x="326" y="60" width="294" height="300" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<circle cx="350" cy="84" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="350" y="90.2" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<path d="M377 256C373 210 423 198 463 202C513 206 533 236 577 246C573 260 413 266 377 256Z" fill="#E3A673" stroke="#8A5A30" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<g id="probe" transform="translate(381 94) scale(0.75)"><rect x="57" y="62" width="10" height="14" rx="0" fill="#8E97A8" /><path d="M59 76V176L62 188L65 176V76Z" fill="#C9CFDA" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="0" y="0" width="124" height="62" rx="14" fill="#141B5C" /><rect x="10" y="10" width="104" height="42" rx="6" fill="#F2F7EE" /><text x="62" y="42" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#C77414" text-anchor="middle">168°F</text></g>
+<circle cx="427.5" cy="233" r="10" fill="none" stroke="#3E9B6B" stroke-width="3.5"/>
+<text x="473" y="298" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Chicken breast</text>
+<text x="473" y="334.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">thickest part, tip in the middle</text>
+<rect x="20" y="372" width="294" height="300" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<circle cx="44" cy="396" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="44" y="402.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<ellipse cx="167" cy="536" rx="104" ry="42" fill="#9C5A44" stroke="#6B3526" stroke-width="3"/>
+<g id="probe" transform="translate(119 392) scale(0.78)"><rect x="57" y="62" width="10" height="14" rx="0" fill="#8E97A8" /><path d="M59 76V176L62 188L65 176V76Z" fill="#C9CFDA" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="0" y="0" width="124" height="62" rx="14" fill="#141B5C" /><rect x="10" y="10" width="104" height="42" rx="6" fill="#F2F7EE" /><text x="62" y="42" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#C77414" text-anchor="middle">145°F</text></g>
+<circle cx="167" cy="536" r="10" fill="none" stroke="#3E9B6B" stroke-width="3.5"/>
+<circle cx="109" cy="536" r="9" fill="none" stroke="#3E9B6B" stroke-width="3"/><circle cx="109" cy="536" r="3" fill="#3E9B6B"/>
+<circle cx="225" cy="536" r="9" fill="none" stroke="#3E9B6B" stroke-width="3"/><circle cx="225" cy="536" r="3" fill="#3E9B6B"/>
+<text x="167" y="610" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Whole roast</text>
+<text x="167" y="646.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">thickest part, several spots</text>
+<rect x="326" y="372" width="294" height="300" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<circle cx="350" cy="396" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="350" y="402.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<g id="pot"><rect x="407" y="500" width="132" height="84" rx="4" fill="#9C4326" /><path d="M402 484H544M407 484V578q0 6 6 6H533q6 0 6 -6V484" fill="none" stroke="#374151" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M407 510h-16v20h16M539 510h16v20h-16" fill="none" stroke="#374151" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="probe" transform="translate(425 392) scale(0.78)"><rect x="57" y="62" width="10" height="14" rx="0" fill="#8E97A8" /><path d="M59 76V176L62 188L65 176V76Z" fill="#C9CFDA" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="0" y="0" width="124" height="62" rx="14" fill="#141B5C" /><rect x="10" y="10" width="104" height="42" rx="6" fill="#F2F7EE" /><text x="62" y="42" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#C77414" text-anchor="middle">190°F</text></g>
+<circle cx="473" cy="537" r="10" fill="none" stroke="#3E9B6B" stroke-width="3.5"/>
+<path d="M427 548q20 22 46 22t46 -22" fill="none" stroke="#F3D9CC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M523 540l1 14l-12 -6Z" fill="#F3D9CC" stroke="#F3D9CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="473" y="610" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Pot of soup or chili</text>
+<text x="473" y="646.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">stir first, then the middle</text>
+<rect x="20" y="684" width="294" height="300" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<circle cx="44" cy="708" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="44" y="714.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<g id="pan"><path d="M65.6 827.9H268.4L264 882H70Z" fill="#F4EFE0" /><path d="M56 814H278M62 814L70 884H264L272 814" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="probe" transform="translate(119 704) scale(0.78)"><rect x="57" y="62" width="10" height="14" rx="0" fill="#8E97A8" /><path d="M59 76V176L62 188L65 176V76Z" fill="#C9CFDA" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="0" y="0" width="124" height="62" rx="14" fill="#141B5C" /><rect x="10" y="10" width="104" height="42" rx="6" fill="#F2F7EE" /><text x="62" y="42" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#C77414" text-anchor="middle">180°F</text></g>
+<circle cx="167" cy="849" r="10" fill="none" stroke="#3E9B6B" stroke-width="3.5"/>
+<circle cx="245" cy="854" r="9" fill="none" stroke="#3E9B6B" stroke-width="3"/><circle cx="245" cy="854" r="3" fill="#3E9B6B"/>
+<text x="167" y="922" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Pan of rice</text>
+<text x="167" y="958.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">center of the pan, and a corner</text>
+<rect x="326" y="684" width="294" height="300" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<circle cx="350" cy="708" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="350" y="714.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<rect x="353" y="772" width="130" height="38" rx="10" fill="#F0B9B0" stroke="#A8594C" stroke-width="2.5" />
+<rect x="353" y="822" width="130" height="38" rx="10" fill="#F0B9B0" stroke="#A8594C" stroke-width="2.5" />
+<text x="418" y="797" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">pack</text>
+<text x="418" y="847" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">pack</text>
+<g id="probe" transform="translate(511 791) scale(0.8)"><rect x="-14" y="26" width="14" height="10" rx="0" fill="#8E97A8" /><path d="M-14 28H-114L-126 31L-114 34H-14Z" fill="#C9CFDA" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="0" y="0" width="124" height="62" rx="14" fill="#141B5C" /><rect x="10" y="10" width="104" height="42" rx="6" fill="#F2F7EE" /><text x="62" y="42" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#B3322A" text-anchor="middle">47°F</text></g>
+<circle cx="411" cy="816" r="9" fill="none" stroke="#3E9B6B" stroke-width="3.5"/>
+<text x="473" y="922" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Sealed packages</text>
+<text x="473" y="958.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">between two packs</text>
+</svg>

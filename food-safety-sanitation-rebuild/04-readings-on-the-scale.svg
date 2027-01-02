@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 730" role="img" aria-label="Four readings placed on the danger zone scale">
+<title>Four readings placed on the danger zone scale</title>
+<rect width="640" height="730" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Four Thursday readings on the scale</text></g>
+<g id="scale"><rect x="132" y="545.6" width="34" height="104.4" rx="0" fill="#DCEBF7" /><rect x="132" y="306.4" width="34" height="239.3" rx="0" fill="#F9DEDB" /><rect x="132" y="90" width="34" height="216.4" rx="0" fill="#FBE8CF" /><rect x="40" y="78" width="30" height="584" rx="15" fill="#FFFFFF" stroke="#141B5C" stroke-width="3" /><circle cx="55" cy="674" r="24" fill="#C5CBD8" stroke="#141B5C" stroke-width="3"/><path d="M70 545.6H82" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="86" y="551.6" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">41°</text><path d="M70 306.4H82" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="86" y="312.4" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">135°</text></g>
+<path d="M180 222.4L236 150" fill="none" stroke="#C77414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="166" cy="222.4" r="7" fill="#C77414" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="236" y="104" width="384" height="92" rx="12" fill="#FFFFFF" stroke="#C77414" stroke-width="2.5" />
+<text x="252" y="159" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#C77414" text-anchor="start">168°F</text>
+<text x="344" y="130.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Grilled chicken, 11:40 am</text>
+<text x="344" y="153.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Above the 165°F it must reach</text>
+<path d="M180 316.5L236 290" fill="none" stroke="#B3322A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="166" cy="316.5" r="7" fill="#B3322A" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="236" y="244" width="384" height="92" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<text x="252" y="299" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#B3322A" text-anchor="start">131°F</text>
+<text x="344" y="270.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Chili, steam table, 3:00 pm</text>
+<text x="344" y="293.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Meant to be hot: 4 degrees too</text><text x="344" y="316.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">low</text>
+<path d="M180 538L236 470" fill="none" stroke="#B3322A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="166" cy="538" r="7" fill="#B3322A" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="236" y="424" width="384" height="92" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<text x="252" y="479" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#B3322A" text-anchor="start">44°F</text>
+<text x="344" y="450.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Cut romaine, 10:30 am</text>
+<text x="344" y="473.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Meant to be cold: 3 degrees too</text><text x="344" y="496.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">warm</text>
+<path d="M180 553.3L236 600" fill="none" stroke="#2F6FB0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="166" cy="553.3" r="7" fill="#2F6FB0" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="236" y="554" width="384" height="92" rx="12" fill="#FFFFFF" stroke="#2F6FB0" stroke-width="2.5" />
+<text x="252" y="609" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#2F6FB0" text-anchor="start">38°F</text>
+<text x="344" y="580.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Walk-in air, 6:30 am</text>
+<text x="344" y="603.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Cold side: inside</text>
+</svg>

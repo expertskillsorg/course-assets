@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 478" role="img" aria-label="Six touch points with the handles marked red: cooler door, oven knobs, light switch, drawer pulls, cart handle, faucet handles">
+<title>Six touch points with the handles marked red: cooler door, oven knobs, light switch, drawer pulls, cart handle, faucet handles</title>
+<rect width="640" height="478" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Small things that many hands touch</text></g>
+<rect x="20" y="62" width="190" height="168" rx="12" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2" />
+<g transform="translate(62 74) scale(1.06)"><rect x="20" y="8" width="60" height="84" rx="4" fill="#DCEBF7" stroke="#141B5C" stroke-width="3" /><rect x="66" y="34" width="8" height="34" rx="4" fill="#B3322A" /></g>
+<text x="115" y="212" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Cooler door</text>
+<rect x="225" y="62" width="190" height="168" rx="12" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2" />
+<g transform="translate(267 74) scale(1.06)"><rect x="10" y="24" width="80" height="52" rx="5" fill="#C9CFDA" stroke="#141B5C" stroke-width="3" /><circle cx="32" cy="50" r="13" fill="#B3322A"/><circle cx="68" cy="50" r="13" fill="#B3322A"/><path d="M32 50v-10M68 50l8 -6" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="320" y="212" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Oven knobs</text>
+<rect x="430" y="62" width="190" height="168" rx="12" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2" />
+<g transform="translate(472 74) scale(1.06)"><rect x="28" y="14" width="44" height="72" rx="5" fill="#fff" stroke="#141B5C" stroke-width="3" /><rect x="42" y="34" width="16" height="32" rx="3" fill="#B3322A" /></g>
+<text x="525" y="212" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Light switch</text>
+<rect x="20" y="244" width="190" height="168" rx="12" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2" />
+<g transform="translate(62 256) scale(1.06)"><rect x="10" y="18" width="80" height="64" rx="4" fill="#D5DAE4" stroke="#141B5C" stroke-width="3" /><path d="M10 50H90" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="34" y="30" width="32" height="8" rx="4" fill="#B3322A" /><rect x="34" y="62" width="32" height="8" rx="4" fill="#B3322A" /></g>
+<text x="115" y="394" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Drawer pulls</text>
+<rect x="225" y="244" width="190" height="168" rx="12" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2" />
+<g transform="translate(267 256) scale(1.06)"><path d="M24 30V82H84V44M24 56H84" fill="none" stroke="#141B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><path d="M8 26h20" fill="none" stroke="#B3322A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><circle cx="32" cy="90" r="6" fill="#374151"/><circle cx="76" cy="90" r="6" fill="#374151"/></g>
+<text x="320" y="394" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Cart handle</text>
+<rect x="430" y="244" width="190" height="168" rx="12" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2" />
+<g transform="translate(472 256) scale(1.06)"><path d="M14 88H86M50 86V40q0 -16 16 -16h6q10 0 10 14" fill="none" stroke="#374151" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 62h16M60 62h16" fill="none" stroke="#B3322A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="525" y="394" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Faucet handles</text>
+<g id="note"><text x="320" y="450.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#B3322A" text-anchor="middle">Red marks where hands land.</text></g>
+</svg>

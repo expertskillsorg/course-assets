@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 929" role="img" aria-label="Copper Ladle menu items on their cooking steps">
+<title>Copper Ladle menu items on their cooking steps</title>
+<rect width="640" height="929" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The Copper Ladle menu, on the chart</text></g>
+<rect x="20" y="55" width="600" height="150" rx="12" fill="#F3C48A" stroke="#C77414" stroke-width="2" />
+<text x="34" y="125" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#8A4A08" text-anchor="start">165°F</text>
+<text x="34" y="154.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">instantaneous</text>
+<circle cx="280" cy="105" r="38" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<g transform="translate(280 104) scale(0.76)"><path d="M-36 4C-38 -20 -12 -28 8 -24C32 -20 40 -4 34 12C28 28 -2 30 -18 24C-30 20 -35 14 -36 4Z" fill="#F4B9A4" stroke="#BB6B55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M-22 -6Q-8 -18 12 -12" fill="none" stroke="#FBE0D6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="280" y="166.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Grilled chicken breast</text>
+<rect x="20" y="213" width="600" height="150" rx="12" fill="#F7D7AC" stroke="#C77414" stroke-width="2" />
+<text x="34" y="283" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#8A4A08" text-anchor="start">155°F</text>
+<text x="34" y="312.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">for 17 seconds</text>
+<circle cx="248" cy="263" r="38" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<g transform="translate(248 263) scale(0.8)"><rect x="-36" y="-16" width="72" height="34" rx="14.28" fill="#5E2E1E" stroke="#3A1A10" stroke-width="2.5" /><rect x="-27" y="-7" width="54" height="16" rx="6.4" fill="#8A4A33" /></g>
+<text x="248" y="324.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Cheeseburger</text>
+<circle cx="394" cy="263" r="38" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<g transform="translate(394 259) scale(0.75)"><path d="M-34 2C-30 -16 -10 -20 0 -20C12 -20 30 -14 34 2Z" fill="#8A4A2E" stroke="#5E2F1B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M-38 2H38C36 24 20 32 0 32C-20 32 -36 24 -38 2Z" fill="#DDE2EC" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-18" cy="-6" rx="6" ry="4" fill="#B9714E"/><ellipse cx="-4" cy="-12" rx="6" ry="4" fill="#B9714E"/><ellipse cx="10" cy="-6" rx="6" ry="4" fill="#B9714E"/><ellipse cx="22" cy="-6" rx="6" ry="4" fill="#B9714E"/><ellipse cx="0" cy="-3" rx="6" ry="4" fill="#B9714E"/></g>
+<text x="394" y="324.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Beef and bean</text><text x="394" y="347.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">chili</text>
+<circle cx="540" cy="263" r="38" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<g transform="translate(540 262) scale(0.76)"><path d="M-17 -22C-2 -22 3 4 1 11C-2 26 -32 26 -35 11C-37 4 -32 -22 -17 -22Z" fill="#F1DDC4" stroke="#B98E63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M18 -20C33 -20 38 6 36 13C33 28 3 28 0 13C-2 6 3 -20 18 -20Z" fill="#F7EBDB" stroke="#B98E63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="540" y="324.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Scrambled</text><text x="540" y="347.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">eggs, held hot</text>
+<rect x="20" y="371" width="600" height="150" rx="12" fill="#FBE8CF" stroke="#C77414" stroke-width="2" />
+<text x="34" y="441" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#8A4A08" text-anchor="start">145°F</text>
+<text x="34" y="470.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">for 15 seconds</text>
+<circle cx="248" cy="421" r="38" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<g transform="translate(248 420) scale(0.76)"><path d="M-40 14C-30 -18 20 -26 40 -8C40 8 30 20 10 22Z" fill="#F29A78" stroke="#B85F3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M-16 14L-8 -12M2 18L12 -16M20 16L28 -12" fill="none" stroke="#FBD8C8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="248" y="482.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Baked salmon</text>
+<circle cx="394" cy="421" r="38" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<g transform="translate(394 420) scale(0.76)"><path d="M-34 20C-36 -6 -14 -26 2 -22C6 -4 -8 18 -34 20Z" fill="#3F4A66" stroke="#1F2638" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M36 24C12 26 -4 8 2 -8C20 -10 36 4 36 24Z" fill="#55617F" stroke="#1F2638" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M-26 12C-22 -2 -12 -12 -4 -14M28 16C20 8 12 2 8 0" fill="none" stroke="#93A0BC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="394" y="482.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Steamed</text><text x="394" y="505.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">mussels</text>
+<circle cx="540" cy="421" r="38" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<g transform="translate(540 420) scale(0.76)"><path d="M-17 -22C-2 -22 3 4 1 11C-2 26 -32 26 -35 11C-37 4 -32 -22 -17 -22Z" fill="#F1DDC4" stroke="#B98E63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M18 -20C33 -20 38 6 36 13C33 28 3 28 0 13C-2 6 3 -20 18 -20Z" fill="#F7EBDB" stroke="#B98E63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="540" y="482.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Two-egg plate</text>
+<rect x="20" y="529" width="600" height="150" rx="12" fill="#FDF4E6" stroke="#C77414" stroke-width="2" />
+<text x="34" y="599" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#8A4A08" text-anchor="start">135°F</text>
+<text x="34" y="628.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">or above</text>
+<circle cx="248" cy="579" r="38" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<g transform="translate(248 578) scale(0.76)"><path d="M-34 2C-30 -20 -10 -26 0 -26C12 -26 30 -18 34 2Z" fill="#FBF7EA" stroke="#C9BE9C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M-38 2H38C36 24 20 32 0 32C-20 32 -36 24 -38 2Z" fill="#DDE2EC" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="-14" cy="-8" rx="4" ry="2" fill="#DDD2AE"/><ellipse cx="0" cy="-16" rx="4" ry="2" fill="#DDD2AE"/><ellipse cx="12" cy="-6" rx="4" ry="2" fill="#DDD2AE"/><ellipse cx="-2" cy="-4" rx="4" ry="2" fill="#DDD2AE"/><ellipse cx="20" cy="-8" rx="4" ry="2" fill="#DDD2AE"/></g>
+<text x="248" y="640.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Steamed rice</text>
+<circle cx="394" cy="579" r="38" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<g transform="translate(394 578) scale(0.76)"><ellipse cx="0" cy="4" rx="38" ry="24" fill="#B58250" stroke="#7A5229" stroke-width="2.5"/><path d="M-24 -2C-10 -14 12 -14 24 -2C12 10 -10 10 -24 -2Z" fill="#FBEBB5" stroke="#D9B65A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="394" y="640.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Baked potato</text>
+<rect x="20" y="699" width="600" height="150" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" />
+<text x="34" y="769" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#8A4A08" text-anchor="start">145°F</text>
+<text x="34" y="798.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">for 4 minutes</text>
+<circle cx="280" cy="749" r="38" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2"/>
+<g transform="translate(280 748) scale(0.76)"><path d="M-38 22C-40 2 -22 -4 -18 -14C-10 -26 12 -26 18 -14C24 -4 40 4 38 22Z" fill="#C25A52" stroke="#8A322C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M-26 8q4 -6 8 0q3 5 6 0" fill="none" stroke="#F0B3AC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M-10 -8q4 -6 8 0q3 5 6 0" fill="none" stroke="#F0B3AC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M6 6q4 -6 8 0q3 5 6 0" fill="none" stroke="#F0B3AC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M-12 12q4 -6 8 0q3 5 6 0" fill="none" stroke="#F0B3AC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M16 14q4 -6 8 0q3 5 6 0" fill="none" stroke="#F0B3AC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="280" y="810.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Beef roast, by the roast</text><text x="280" y="833.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">chart</text>
+<g id="note"><text x="20" y="878.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">Salads, slaw, melon and tuna salad are never cooked. Cold is their</text><text x="20" y="901.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">control.</text></g>
+</svg>

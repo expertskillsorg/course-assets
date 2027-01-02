@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 490" role="img" aria-label="A spray bottle marked glass cleaner beside an unmarked bottle with a question mark">
+<title>A spray bottle marked glass cleaner beside an unmarked bottle with a question mark</title>
+<rect width="640" height="490" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Two spray bottles</text></g>
+<rect x="20" y="60" width="293" height="410" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<circle cx="46" cy="88" r="13.2" fill="#3E9B6B"/><path d="M40 88.6l4.32 4.56l7.919999999999999 -9.12" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="95" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#3E9B6B" text-anchor="start">Use it</text>
+<g transform="translate(46 104) scale(2.3)"><path d="M34 40h28v8q10 4 10 16v28q0 4 -4 4H28q-4 0 -4 -4V64q0 -12 10 -16z" fill="#CFE0F4" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M38 40V26h-16l-6 -10h40q12 0 12 14l-6 10" fill="#C4683A" stroke="#8E4522" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M26 27q-4 10 4 14" fill="none" stroke="#8E4522" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="107" y="244" width="98" height="56" rx="3" fill="#fff" stroke="#141B5C" stroke-width="2" />
+<text x="156" y="267.6" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">GLASS</text><text x="156" y="288.6" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">CLEANER</text>
+<path d="M207 272H228" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="232" y="265.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">common</text><text x="232" y="288.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">name</text>
+<text x="166" y="407" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Marked with what is in it,</text><text x="166" y="430" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">and easy to read.</text>
+<rect x="327" y="60" width="293" height="410" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<circle cx="353" cy="88" r="13.2" fill="#B3322A"/><path d="M348.2 83.2l9.6 9.6M357.8 83.2l-9.6 9.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="95" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#B3322A" text-anchor="start">Do not use</text>
+<g transform="translate(372 104) scale(2.3)"><path d="M34 40h28v8q10 4 10 16v28q0 4 -4 4H28q-4 0 -4 -4V64q0 -12 10 -16z" fill="#EDF0E0" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M38 40V26h-16l-6 -10h40q12 0 12 14l-6 10" fill="#C4683A" stroke="#8E4522" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M26 27q-4 10 4 14" fill="none" stroke="#8E4522" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="472" y="292" font-family="Arial, sans-serif" font-size="62" font-weight="700" fill="#B3322A" text-anchor="middle">?</text>
+<text x="473" y="407" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Never sniffed, never tried,</text><text x="473" y="430" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">never guessed at.</text>
+</svg>

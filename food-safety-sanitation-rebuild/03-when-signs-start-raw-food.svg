@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" role="img" aria-label="Onset ranges for Salmonella, Campylobacter and E. coli">
+<title>Onset ranges for Salmonella, Campylobacter and E. coli</title>
+<rect width="640" height="460" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">When do the signs start?</text></g>
+<path d="M74 72V384" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="74" y="410" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Meal</text>
+<path d="M148.28571428571428 72V384" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="148.3" y="410" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<path d="M222.57142857142856 72V384" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="222.6" y="410" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<path d="M296.85714285714283 72V384" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="296.9" y="410" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<path d="M371.1428571428571 72V384" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="371.1" y="410" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<path d="M445.42857142857144 72V384" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="445.4" y="410" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">5</text>
+<path d="M519.7142857142857 72V384" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="519.7" y="410" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">6</text>
+<path d="M594 72V384" fill="none" stroke="#C5CBD8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="594" y="410" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">7</text>
+<text x="334" y="438" font-family="Arial, sans-serif" font-size="19" fill="#374151" text-anchor="middle">Days after eating</text>
+<rect x="24" y="74" width="296.5" height="28" rx="0" fill="#fff" />
+<text x="28" y="96" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Salmonella: 6 hours to 6 days</text>
+<rect x="92.6" y="110" width="427.1" height="36" rx="8" fill="#C4683A" />
+<rect x="24" y="178" width="274.9" height="28" rx="0" fill="#fff" />
+<text x="28" y="200" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Campylobacter: 2 to 5 days</text>
+<rect x="222.6" y="214" width="222.9" height="36" rx="8" fill="#1E2A8E" />
+<rect x="24" y="282" width="403.4" height="28" rx="0" fill="#fff" />
+<text x="28" y="304" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Shiga toxin-producing E. coli: 3 to 4 days</text>
+<rect x="296.9" y="318" width="74.3" height="36" rx="8" fill="#D4AF37" />
+</svg>

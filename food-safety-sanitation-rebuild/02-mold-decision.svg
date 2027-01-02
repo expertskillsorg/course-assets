@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 412" role="img" aria-label="Moldy bread is thrown out while blue-veined cheese is used">
+<title>Moldy bread is thrown out while blue-veined cheese is used</title>
+<rect width="640" height="412" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Mold: throw it out, with one exception</text></g>
+<rect x="20" y="62" width="293" height="330" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<g transform="translate(106 72) scale(1.2)"><path d="M12 78V40q0 -22 20 -22h36q20 0 20 22v38z" fill="#F1DCB0" stroke="#7A4E22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="36" cy="44" r="12" fill="#7FA58B" stroke="#4F7860" stroke-width="2"/><circle cx="34" cy="44" r="4.8" fill="#B9D0BE"/><circle cx="60" cy="60" r="15" fill="#7FA58B" stroke="#4F7860" stroke-width="2"/><circle cx="58" cy="60" r="6" fill="#B9D0BE"/><circle cx="70" cy="36" r="8" fill="#7FA58B" stroke="#4F7860" stroke-width="2"/><circle cx="68" cy="36" r="3.2" fill="#B9D0BE"/></g>
+<text x="166" y="214.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Mold that should not be</text><text x="166" y="239.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">there</text>
+<text x="166" y="277" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Bread, fruit, sauce, sliced</text><text x="166" y="300" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">cheese, leftovers</text>
+<rect x="32" y="328" width="269" height="50" rx="8" fill="#fff" stroke="#B3322A" stroke-width="2" />
+<circle cx="54" cy="353" r="13.2" fill="#B3322A"/><path d="M49.2 348.2l9.6 9.6M58.8 348.2l-9.6 9.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="74" y="359" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">Throw out the whole item</text>
+<rect x="327" y="62" width="293" height="330" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<g transform="translate(413 72) scale(1.2)"><path d="M8 70L62 24q28 2 30 30v22H8z" fill="#FAF3DC" stroke="#B39A55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M8 70H92" fill="none" stroke="#B39A55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="40" cy="58" r="5" fill="#6F9CA8"/><circle cx="62" cy="46" r="6" fill="#6F9CA8"/><circle cx="78" cy="60" r="5" fill="#6F9CA8"/><circle cx="56" cy="62" r="3" fill="#6F9CA8"/></g>
+<text x="473" y="227.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Mold that is part of the food</text>
+<text x="473" y="277" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Certain cheeses, such as a</text><text x="473" y="300" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">blue-veined cheese</text>
+<rect x="339" y="328" width="269" height="50" rx="8" fill="#fff" stroke="#3E9B6B" stroke-width="2" />
+<circle cx="361" cy="353" r="13.2" fill="#3E9B6B"/><path d="M355 353.6l4.32 4.56l7.919999999999999 -9.12" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="381" y="359" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">Use it as normal</text>
+</svg>

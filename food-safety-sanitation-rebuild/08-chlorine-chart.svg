@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 623" role="img" aria-label="Three bands: 100 ppm from 55 degrees, 50 to 99 ppm from 75 or 100 degrees depending on pH, 25 to 49 ppm from 120 degrees">
+<title>Three bands: 100 ppm from 55 degrees, 50 to 99 ppm from 75 or 100 degrees depending on pH, 25 to 49 ppm from 120 degrees</title>
+<rect width="640" height="623" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Chlorine: how strong, how warm</text></g>
+<text x="20" y="86" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Strength</text>
+<text x="606" y="86" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#3E9B6B" text-anchor="end">Green bar: water warm enough</text>
+<rect x="20" y="104" width="600" height="112" rx="8" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5" />
+<text x="82" y="154.6" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">100</text><text x="82" y="180.6" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">ppm</text>
+<path d="M207 108V212" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M264 108V212" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M321 108V212" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M378 108V212" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M435 108V212" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M492 108V212" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M549 108V212" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="178.5" y="137" width="427.5" height="46" rx="6" fill="#A5D3B8" stroke="#3E9B6B" stroke-width="2.5" />
+<text x="392.3" y="166.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">any water from 55°F up</text>
+<rect x="20" y="226" width="600" height="112" rx="8" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5" />
+<text x="82" y="276.6" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">50 to 99</text><text x="82" y="302.6" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">ppm</text>
+<path d="M207 230V334" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M264 230V334" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M321 230V334" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M378 230V334" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M435 230V334" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M492 230V334" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M549 230V334" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="292.5" y="238" width="313.5" height="40" rx="6" fill="#A5D3B8" stroke="#3E9B6B" stroke-width="2.5" />
+<text x="449.3" y="264.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">pH 8 or less: from 75°F</text>
+<rect x="435" y="286" width="171" height="40" rx="6" fill="#BFE0CC" stroke="#3E9B6B" stroke-width="2.5" />
+<text x="427" y="312" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="end">pH 10 or less: from 100°F</text>
+<rect x="20" y="348" width="600" height="112" rx="8" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="1.5" />
+<text x="82" y="398.6" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">25 to 49</text><text x="82" y="424.6" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">ppm</text>
+<path d="M207 352V456" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M264 352V456" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M321 352V456" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M378 352V456" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M435 352V456" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M492 352V456" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M549 352V456" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="549" y="381" width="57" height="46" rx="6" fill="#A5D3B8" stroke="#3E9B6B" stroke-width="2.5" />
+<text x="541" y="410" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="end">pH 10 or less: from 120°F</text>
+<path d="M150 474H606" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M178.5 474v9" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="178.5" y="504" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="middle">55°F</text>
+<path d="M292.5 474v9" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="292.5" y="504" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="middle">75°F</text>
+<path d="M435 474v9" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="435" y="504" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="middle">100°F</text>
+<path d="M549 474v9" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="549" y="504" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="middle">120°F</text>
+<text x="378" y="532" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Water temperature, at least</text>
+<g id="card"><rect x="20" y="550" width="600" height="53" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="581.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Cooler water needs a stronger solution</text></g>
+</svg>

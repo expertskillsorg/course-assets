@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 561" role="img" aria-label="Four pairs of temperature and time for ground meat">
+<title>Four pairs of temperature and time for ground meat</title>
+<rect width="640" height="561" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Ground meat: four equal pairs</text></g>
+<rect x="20" y="55" width="600" height="82" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="40" y="108" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#C77414" text-anchor="start">145°F</text>
+<text x="162" y="90" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">3 minutes</text>
+<rect x="162" y="103" width="430" height="18" rx="9" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5" />
+<rect x="162" y="103" width="430" height="18" rx="9" fill="#C77414" />
+<rect x="20" y="149" width="600" height="82" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="40" y="202" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#C77414" text-anchor="start">150°F</text>
+<text x="162" y="184" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">1 minute</text>
+<rect x="162" y="197" width="430" height="18" rx="9" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5" />
+<rect x="162" y="197" width="143.3" height="18" rx="9" fill="#C77414" />
+<rect x="20" y="243" width="600" height="82" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="4" />
+<text x="40" y="296" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#C77414" text-anchor="start">155°F</text>
+<text x="162" y="278" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">17 seconds</text>
+<rect x="162" y="291" width="430" height="18" rx="9" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5" />
+<rect x="162" y="291" width="40.6" height="18" rx="9" fill="#C77414" />
+<g id="pill"><rect x="439.7" y="254" width="140.7" height="32" rx="16" fill="#FFFFFF" stroke="#D4AF37" stroke-width="2" /><text x="510" y="276.3" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#8A6D14" text-anchor="middle">learn this one</text></g>
+<rect x="20" y="337" width="600" height="82" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="40" y="390" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#C77414" text-anchor="start">158°F</text>
+<text x="162" y="372" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">instantaneous</text>
+<rect x="162" y="385" width="430" height="18" rx="9" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="1.5" />
+<path d="M165 383v22" fill="none" stroke="#C77414" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<g id="note"><text x="20" y="446.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">The bars show the time at each temperature, drawn to scale.</text></g>
+<g id="card"><rect x="20" y="463" width="600" height="78" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" /><text x="38" y="492.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Keep each pair together. Never take the temperature from one row</text><text x="38" y="515.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">and the time from another.</text></g>
+</svg>

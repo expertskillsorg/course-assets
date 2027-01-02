@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 601" role="img" aria-label="Six kinds of records for investigators">
+<title>Six kinds of records for investigators</title>
+<rect width="640" height="601" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">What goes on the table</text></g>
+<rect x="30" y="72" width="283" height="132" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="25" y="67" width="283" height="132" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="20" y="62" width="283" height="132" rx="6" fill="#FFFDF6" stroke="#1E2A8E" stroke-width="3" />
+<rect x="20" y="62" width="14" height="132" rx="3" fill="#1E2A8E" />
+<text x="48" y="95.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Menu and recipes</text>
+<text x="48" y="126.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">What was in the dish?</text>
+<rect x="337" y="72" width="283" height="132" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="332" y="67" width="283" height="132" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="327" y="62" width="283" height="132" rx="6" fill="#FFFDF6" stroke="#7B4FA3" stroke-width="3" />
+<rect x="327" y="62" width="14" height="132" rx="3" fill="#7B4FA3" />
+<text x="355" y="95.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Complaint forms</text>
+<text x="355" y="126.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Who ate it, when, and what</text><text x="355" y="149.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">happened?</text>
+<rect x="30" y="226" width="283" height="132" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="25" y="221" width="283" height="132" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="20" y="216" width="283" height="132" rx="6" fill="#FFFDF6" stroke="#C77414" stroke-width="3" />
+<rect x="20" y="216" width="14" height="132" rx="3" fill="#C77414" />
+<text x="48" y="249.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Cooking, cooling and</text><text x="48" y="274.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">holding logs</text>
+<text x="48" y="305.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Was the food at the right</text><text x="48" y="328.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">temperature?</text>
+<rect x="337" y="226" width="283" height="132" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="332" y="221" width="283" height="132" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="327" y="216" width="283" height="132" rx="6" fill="#FFFDF6" stroke="#3E9B6B" stroke-width="3" />
+<rect x="327" y="216" width="14" height="132" rx="3" fill="#3E9B6B" />
+<text x="355" y="249.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Receiving logs, invoices</text>
+<text x="355" y="280.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Where did it come from, and</text><text x="355" y="303.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">which lots?</text>
+<rect x="30" y="380" width="283" height="132" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="25" y="375" width="283" height="132" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="20" y="370" width="283" height="132" rx="6" fill="#FFFDF6" stroke="#C4683A" stroke-width="3" />
+<rect x="20" y="370" width="14" height="132" rx="3" fill="#C4683A" />
+<text x="48" y="403.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Illness log</text>
+<text x="48" y="434.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Was anybody on the team</text><text x="48" y="457.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">sick?</text>
+<rect x="337" y="380" width="283" height="132" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="332" y="375" width="283" height="132" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="327" y="370" width="283" height="132" rx="6" fill="#FFFDF6" stroke="#2F7D8C" stroke-width="3" />
+<rect x="327" y="370" width="14" height="132" rx="3" fill="#2F7D8C" />
+<text x="355" y="403.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Staff schedule</text>
+<text x="355" y="434.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Who made it, and who</text><text x="355" y="457.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">served it?</text>
+<g id="card"><rect x="20" y="528" width="600" height="53" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="559.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">As they are, not tidied.</text></g>
+</svg>

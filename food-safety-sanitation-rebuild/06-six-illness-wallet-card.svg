@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" role="img" aria-label="A wallet card listing the six illnesses a food employee reports by name, with a line for a phone number">
+<title>A wallet card listing the six illnesses a food employee reports by name, with a line for a phone number</title>
+<rect width="640" height="540" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">A card for your wallet</text></g>
+<rect x="28" y="68" width="592" height="452" rx="20" fill="#C5CBD8" />
+<rect x="20" y="60" width="592" height="452" rx="20" fill="#fff" stroke="#141B5C" stroke-width="3.5" />
+<path d="M21.5 123.5V79.5a18 18 0 0 1 18 -18H592.5a18 18 0 0 1 18 18V123.5Z" fill="#141B5C" />
+<text x="316" y="101" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">TELL THE PERSON IN CHARGE</text>
+<text x="44" y="158" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#1E2A8E" text-anchor="start">If a doctor names one of these six:</text>
+<circle cx="62" cy="192" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="62" y="198.2" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="90" y="200" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Norovirus</text>
+<text x="592" y="199" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="end">nor-oh-VY-rus</text>
+<path d="M44 213H592" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="62" cy="234" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="62" y="240.2" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="90" y="242" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Hepatitis A</text>
+<text x="592" y="241" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="end">hep-uh-TY-tis A</text>
+<path d="M44 255H592" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="62" cy="276" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="62" y="282.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="90" y="284" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Shigella</text>
+<text x="592" y="283" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="end">shih-GEL-uh</text>
+<path d="M44 297H592" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="62" cy="318" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="62" y="324.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="90" y="326" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Shiga toxin-producing E. coli</text>
+<text x="592" y="325" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="end">also written STEC</text>
+<path d="M44 339H592" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="62" cy="360" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="62" y="366.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="90" y="368" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Typhoid fever</text>
+<text x="592" y="367" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="end">TY-foyd</text>
+<path d="M44 381H592" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="62" cy="402" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="62" y="408.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="90" y="410" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Salmonella</text>
+<text x="592" y="409" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="end">sal-muh-NEL-uh</text>
+<rect x="36" y="432" width="560" height="66" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" />
+<text x="316" y="458.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Number to call before my shift:</text><text x="316" y="485.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">_______________________</text>
+</svg>

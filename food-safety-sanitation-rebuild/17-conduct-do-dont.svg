@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 562" role="img" aria-label="Conduct during an inspection">
+<title>Conduct during an inspection</title>
+<rect width="640" height="562" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">During an inspection</text></g>
+<rect x="20" y="60" width="600" height="234" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<text x="38" y="93" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Do</text>
+<circle cx="48" cy="121" r="10.4" fill="#3E9B6B"/><path d="M43.25 121.475l3.42 3.61l6.27 -7.22" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="126.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Greet the inspector and fetch the person in charge</text>
+<circle cx="48" cy="157" r="10.4" fill="#3E9B6B"/><path d="M43.25 157.475l3.42 3.61l6.27 -7.22" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="162.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Keep working, safely, at your normal pace</text>
+<circle cx="48" cy="193" r="10.4" fill="#3E9B6B"/><path d="M43.25 193.475l3.42 3.61l6.27 -7.22" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="198.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Answer honestly. Say so if you don’t know</text>
+<circle cx="48" cy="229" r="10.4" fill="#3E9B6B"/><path d="M43.25 229.475l3.42 3.61l6.27 -7.22" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="234.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Show what the inspector asks to see</text>
+<circle cx="48" cy="265" r="10.4" fill="#3E9B6B"/><path d="M43.25 265.475l3.42 3.61l6.27 -7.22" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="270.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Correct what can be corrected now</text>
+<rect x="20" y="308" width="600" height="234" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<text x="38" y="341" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Never</text>
+<circle cx="48" cy="369" r="10.4" fill="#B3322A"/><path d="M44.2 365.2l7.6 7.6M51.8 365.2l-7.6 7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="374.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Hide, move or throw away anything to avoid a finding</text>
+<circle cx="48" cy="405" r="10.4" fill="#B3322A"/><path d="M44.2 401.2l7.6 7.6M51.8 401.2l-7.6 7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="410.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Change a log</text>
+<circle cx="48" cy="441" r="10.4" fill="#B3322A"/><path d="M44.2 437.2l7.6 7.6M51.8 437.2l-7.6 7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="446.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Argue, or follow with excuses</text>
+<circle cx="48" cy="477" r="10.4" fill="#B3322A"/><path d="M44.2 473.2l7.6 7.6M51.8 473.2l-7.6 7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="482.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Offer food, a gift or a favor</text>
+<circle cx="48" cy="513" r="10.4" fill="#B3322A"/><path d="M44.2 509.2l7.6 7.6M51.8 509.2l-7.6 7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="72" y="518.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Send people home to avoid questions</text>
+
+</svg>

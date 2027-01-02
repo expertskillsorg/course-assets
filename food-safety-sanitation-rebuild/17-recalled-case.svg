@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 553" role="img" aria-label="Recalled case tagged on its own shelf in the walk-in">
+<title>Recalled case tagged on its own shelf in the walk-in</title>
+<rect width="640" height="553" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">A place apart, in the walk-in</text></g>
+<rect x="20" y="64" width="600" height="400" rx="8" fill="#F4F9FD" stroke="#141B5C" stroke-width="4" />
+<text x="150" y="96" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#3E9B6B" text-anchor="middle">Good food</text>
+<path d="M36 214H264" fill="none" stroke="#374151" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<g id="pan"><path d="M57.1 187H134.9L132 206H60Z" fill="#E6CFAE" /><path d="M46 174H146M52 174L60 208H132L140 174" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="pan"><path d="M165.1 187H242.9L240 206H168Z" fill="#F3A765" /><path d="M154 174H254M160 174L168 208H240L248 174" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M36 324H264" fill="none" stroke="#374151" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<g id="pan"><path d="M57.1 297H134.9L132 316H60Z" fill="#F09A7A" /><path d="M46 284H146M52 284L60 318H132L140 284" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="pan"><path d="M165.1 297H242.9L240 316H168Z" fill="#A5433C" /><path d="M154 284H254M160 284L168 318H240L248 284" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M36 434H264" fill="none" stroke="#374151" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<g id="pan"><path d="M57.1 407H134.9L132 426H60Z" fill="#A5433C" /><path d="M46 394H146M52 394L60 428H132L140 394" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="pan"><path d="M165.1 407H242.9L240 426H168Z" fill="#F2C9B0" /><path d="M154 394H254M160 394L168 428H240L248 394" fill="none" stroke="#374151" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<path d="M40 124V456M260 124V456" fill="none" stroke="#374151" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="380" y="84" width="150" height="44" rx="6" fill="#B3322A" />
+<text x="455" y="114" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">HOLD</text>
+<path d="M310 404H600" fill="none" stroke="#374151" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M316 148V456M594 148V456" fill="none" stroke="#374151" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="338" y="300" width="234" height="100" rx="4" fill="#D9B98C" stroke="#9A7746" stroke-width="2.5" /><rect x="448" y="300" width="14" height="100" rx="0" fill="#EAD7B8" />
+<rect x="350" y="168" width="210" height="158" rx="8" fill="#FFFFFF" stroke="#B3322A" stroke-width="4" />
+<circle cx="455" cy="182" r="6" fill="#374151"/>
+<text x="455" y="208.6" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#B3322A" text-anchor="middle">RECALLED:</text><text x="455" y="234.6" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#B3322A" text-anchor="middle">DO NOT USE</text>
+<text x="455" y="276.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="middle">Lot 26318 C</text><text x="455" y="301.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="middle">Tuesday. PN</text>
+<g id="card"><rect x="20" y="478" width="600" height="55" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="507.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Dry goods: the returns shelf by the back door, marked the same way.</text></g>
+</svg>

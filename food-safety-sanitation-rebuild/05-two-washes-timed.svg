@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 457" role="img" aria-label="Bars comparing a 21 second wash with a 7 second wash">
+<title>Bars comparing a 21 second wash with a 7 second wash</title>
+<rect width="640" height="457" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Two washes against the clock</text></g>
+<circle cx="34" cy="86" r="13.2" fill="#3E9B6B"/><path d="M28 86.6l4.32 4.56l7.919999999999999 -9.12" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="56" y="93" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#3E9B6B" text-anchor="start">A full wash: 21 seconds</text>
+<rect x="44" y="114" width="48" height="54" rx="0" fill="#6FB3DE" stroke="#fff" stroke-width="2" />
+<rect x="92" y="114" width="48" height="54" rx="0" fill="#8796B5" stroke="#fff" stroke-width="2" />
+<rect x="140" y="114" width="288" height="54" rx="0" fill="#3E9B6B" stroke="#fff" stroke-width="2" />
+<text x="284" y="147.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">Scrub 12</text>
+<rect x="428" y="114" width="120" height="54" rx="0" fill="#3E7FA8" stroke="#fff" stroke-width="2" />
+<text x="488" y="147.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">Rinse 5</text>
+<circle cx="34" cy="250" r="13.2" fill="#B3322A"/><path d="M29.2 245.2l9.6 9.6M38.8 245.2l-9.6 9.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="56" y="257" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#B3322A" text-anchor="start">Sam’s first wash: 7 seconds</text>
+<rect x="44" y="278" width="24" height="54" rx="0" fill="#6FB3DE" stroke="#fff" stroke-width="2" />
+<rect x="68" y="278" width="24" height="54" rx="0" fill="#8796B5" stroke="#fff" stroke-width="2" />
+<rect x="92" y="278" width="72" height="54" rx="0" fill="#C4683A" stroke="#fff" stroke-width="2" />
+<text x="128" y="300" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">Scrub</text><text x="128" y="323" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<rect x="164" y="278" width="48" height="54" rx="0" fill="#3E7FA8" stroke="#fff" stroke-width="2" />
+<path d="M524 104V352" fill="none" stroke="#141B5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 9"/>
+<text x="524" y="370.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">20 seconds</text><text x="524" y="394.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">at least</text>
+<text x="44" y="192" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">wet 2, soap 2, scrub 12, rinse 5</text>
+<text x="222" y="307" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">wet 1, soap 1, scrub 3, rinse 2</text>
+<g id="note"><text x="20" y="429.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">Each block is drawn to scale. Drying comes after.</text></g>
+</svg>

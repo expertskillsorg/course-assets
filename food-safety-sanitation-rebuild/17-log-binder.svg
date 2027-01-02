@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 696" role="img" aria-label="Log binder with eight tabs">
+<title>Log binder with eight tabs</title>
+<rect width="640" height="696" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The Copper Ladle log binder</text></g>
+<rect x="20" y="64" width="560" height="520" rx="14" fill="#1E2A8E" stroke="#141B5C" stroke-width="4" />
+<rect x="64" y="78" width="500" height="492" rx="6" fill="#FFFDF6" stroke="#C5CBD8" stroke-width="2" />
+<circle cx="46" cy="136.8" r="13" fill="#F5F7FC" stroke="#141B5C" stroke-width="3"/>
+<path d="M46 136.8h34" fill="none" stroke="#8E97A8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="46" cy="324" r="13" fill="#F5F7FC" stroke="#141B5C" stroke-width="3"/>
+<path d="M46 324h34" fill="none" stroke="#8E97A8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="46" cy="511.2" r="13" fill="#F5F7FC" stroke="#141B5C" stroke-width="3"/>
+<path d="M46 511.2h34" fill="none" stroke="#8E97A8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 146H540" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="104" y="116" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Receiving</text>
+<text x="104" y="138" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">every delivery line</text>
+<path d="M560 92h48q10 0 10 10v32q0 10 -10 10h-48Z" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="589" y="123" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<path d="M100 204H540" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="104" y="174" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Cooler and freezer</text>
+<text x="104" y="196" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">four checks a day</text>
+<path d="M560 150h48q10 0 10 10v32q0 10 -10 10h-48Z" fill="#2F6FB0" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="589" y="181" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<path d="M100 262H540" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="104" y="232" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Cooking</text>
+<text x="104" y="254" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">reheating sheet behind it</text>
+<path d="M560 208h48q10 0 10 10v32q0 10 -10 10h-48Z" fill="#B3322A" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="589" y="239" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<path d="M100 320H540" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="104" y="290" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Hot and cold holding</text>
+<text x="104" y="312" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">food on the line</text>
+<path d="M560 266h48q10 0 10 10v32q0 10 -10 10h-48Z" fill="#C77414" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="589" y="297" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<path d="M100 378H540" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="104" y="348" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Cooling</text>
+<text x="104" y="370" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">one sheet per batch</text>
+<path d="M560 324h48q10 0 10 10v32q0 10 -10 10h-48Z" fill="#2F7D8C" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="589" y="355" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<path d="M100 436H540" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="104" y="406" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Sanitizer</text>
+<text x="104" y="428" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">dish machine sheet behind it</text>
+<path d="M560 382h48q10 0 10 10v32q0 10 -10 10h-48Z" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="589" y="413" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<path d="M100 494H540" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="104" y="464" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Illness</text>
+<text x="104" y="486" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">a card: see the person in charge</text>
+<path d="M560 440h48q10 0 10 10v32q0 10 -10 10h-48Z" fill="#C4683A" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="589" y="471" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+<path d="M100 552H540" fill="none" stroke="#C5CBD8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="104" y="522" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Complaints</text>
+<text x="104" y="544" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">every call, one form each</text>
+<path d="M560 498h48q10 0 10 10v32q0 10 -10 10h-48Z" fill="#7B4FA3" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="589" y="529" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
+<g id="card"><rect x="20" y="598" width="600" height="78" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="627.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Working sheets hang where the work is done. Full sheets move in</text><text x="38" y="650.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">here.</text></g>
+</svg>

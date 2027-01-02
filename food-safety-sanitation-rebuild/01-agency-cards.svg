@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 672" role="img" aria-label="Four agency cards with what each does and does not do">
+<title>Four agency cards with what each does and does not do</title>
+<rect width="640" height="672" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Four federal agencies, and what each one does</text></g>
+<rect x="20" y="61" width="292" height="232" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5" />
+<path d="M21 107V73a11 11 0 0 1 11 -11H300a11 11 0 0 1 11 11V107Z" fill="#141B5C" />
+<text x="36" y="89.1" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="start">FDA</text>
+<circle cx="46" cy="125" r="11" fill="#3E9B6B"/><path d="M41 125.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="130.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Publishes the Food Code</text><text x="66" y="154.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">and regulates most foods.</text>
+<circle cx="46" cy="185" r="11" fill="#B3322A"/><path d="M42 181l8 8M50 181l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="190.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Does not inspect your</text><text x="66" y="214.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">restaurant.</text>
+<rect x="328" y="61" width="292" height="232" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5" />
+<path d="M329 134V73a11 11 0 0 1 11 -11H608a11 11 0 0 1 11 11V134Z" fill="#141B5C" />
+<text x="344" y="89.1" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="start">Agriculture department,</text><text x="344" y="116.1" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="start">inspection service</text>
+<circle cx="354" cy="152" r="11" fill="#3E9B6B"/><path d="M349 152.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="374" y="157.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Covers meat, poultry and</text><text x="374" y="181.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">processed egg products.</text>
+<circle cx="354" cy="212" r="11" fill="#B3322A"/><path d="M350 208l8 8M358 208l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="374" y="217.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Does not write the Food</text><text x="374" y="241.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Code.</text>
+<rect x="20" y="307" width="292" height="200" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5" />
+<path d="M21 353V319a11 11 0 0 1 11 -11H300a11 11 0 0 1 11 11V353Z" fill="#141B5C" />
+<text x="36" y="335.1" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="start">CDC</text>
+<circle cx="46" cy="371" r="11" fill="#3E9B6B"/><path d="M41 371.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="376.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Tracks illness and</text><text x="66" y="400.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">investigates outbreaks.</text>
+<circle cx="46" cy="431" r="11" fill="#B3322A"/><path d="M42 427l8 8M50 427l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="436.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Does not license kitchens.</text>
+<rect x="328" y="307" width="292" height="200" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5" />
+<path d="M329 353V319a11 11 0 0 1 11 -11H608a11 11 0 0 1 11 11V353Z" fill="#141B5C" />
+<text x="344" y="335.1" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="start">EPA</text>
+<circle cx="354" cy="371" r="11" fill="#3E9B6B"/><path d="M349 371.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="374" y="376.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Registers sanitizers and</text><text x="374" y="400.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">disinfectants.</text>
+<circle cx="354" cy="431" r="11" fill="#B3322A"/><path d="M350 427l8 8M358 427l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="374" y="436.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Does not test your bucket.</text><text x="374" y="460.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">You do.</text>
+<g id="card"><rect x="20" y="521" width="600" height="131" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="552.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">And one for you, the worker</text><text x="38" y="580.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">The workplace safety agency (OSHA) covers worker safety and</text><text x="38" y="603.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">chemical hazard information. Food gloves and handwashing are food</text><text x="38" y="626.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">code matters.</text></g>
+</svg>

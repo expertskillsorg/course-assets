@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 515" role="img" aria-label="One deep pot compared with two shallow pots">
+<title>One deep pot compared with two shallow pots</title>
+<rect width="640" height="515" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The same chili, divided</text></g>
+<rect x="20" y="55" width="244" height="350" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" />
+<rect x="276" y="55" width="344" height="350" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" />
+<text x="142" y="87" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">One deep pot</text>
+<text x="448" y="87" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Two wide, shallow pots</text>
+<g id="pot"><rect x="82" y="141" width="120" height="144" rx="4" fill="#9C4326" /><path d="M77 125H207M82 125V279q0 6 6 6H196q6 0 6 -6V125" fill="none" stroke="#374151" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M82 151h-16v20h16M202 151h16v20h-16" fill="none" stroke="#374151" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<ellipse cx="142" cy="195" rx="38" ry="50" fill="#8FB6D6" stroke="#2F6FB0" stroke-width="2.5"/>
+<text x="142" y="201" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">cold</text>
+<path d="M92 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M116 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M140 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M164 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M188 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g id="pot"><rect x="310" y="221" width="112" height="64" rx="4" fill="#9C4326" /><path d="M305 205H427M310 205V279q0 6 6 6H416q6 0 6 -6V205" fill="none" stroke="#374151" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M310 231h-16v20h16M422 231h16v20h-16" fill="none" stroke="#374151" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<ellipse cx="366" cy="255" rx="17" ry="8" fill="#8FB6D6" stroke="#2F6FB0" stroke-width="2.5"/>
+<path d="M334 239q32 -22 62 -4" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M388 229L395.6 235.6" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M404 243L391.1 240.7L400 230.6Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M344 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M368 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M392 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M416 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<g id="pot"><rect x="474" y="221" width="112" height="64" rx="4" fill="#9C4326" /><path d="M469 205H591M474 205V279q0 6 6 6H580q6 0 6 -6V205" fill="none" stroke="#374151" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M474 231h-16v20h16M586 231h16v20h-16" fill="none" stroke="#374151" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<ellipse cx="530" cy="255" rx="17" ry="8" fill="#8FB6D6" stroke="#2F6FB0" stroke-width="2.5"/>
+<path d="M498 239q32 -22 62 -4" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M552 229L559.6 235.6" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M568 243L555.1 240.7L564 230.6Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M484 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M508 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M532 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M556 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M580 313q-8 -9 0 -18q8 9 0 18Z" fill="#F0A93B" stroke="#C4683A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="142" y="354" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#B3322A" text-anchor="middle">A big cold core, heated</text><text x="142" y="377" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#B3322A" text-anchor="middle">last</text>
+<text x="448" y="354" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#2B7A51" text-anchor="middle">Thin food, a small cold core, and</text><text x="448" y="377" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#2B7A51" text-anchor="middle">stirring</text>
+<g id="card"><rect x="20" y="417" width="600" height="78" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><text x="38" y="446.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Halfway through the 2 hours and still lukewarm? Divide it and raise</text><text x="38" y="469.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">the heat.</text></g>
+</svg>

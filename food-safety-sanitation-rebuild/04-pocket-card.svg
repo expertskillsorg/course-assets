@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 679" role="img" aria-label="Pocket card of nine key temperatures">
+<title>Pocket card of nine key temperatures</title>
+<rect width="640" height="679" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Pocket card: nine to know by heart</text></g>
+<rect x="50" y="71" width="540" height="282" rx="0" fill="#FBE8CF" />
+<rect x="50" y="71" width="540" height="38" rx="0" fill="#C77414" />
+<text x="70" y="97" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">HOT</text>
+<text x="70" y="145" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#C77414" text-anchor="start">180°F (82°C)</text>
+<text x="256" y="145" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">dish machine final rinse</text>
+<text x="70" y="191" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#C77414" text-anchor="start">165°F (74°C)</text>
+<text x="256" y="191" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">poultry</text>
+<text x="70" y="237" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#C77414" text-anchor="start">155°F (68°C)</text>
+<text x="256" y="237" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">ground meat</text>
+<text x="70" y="283" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#C77414" text-anchor="start">145°F (63°C)</text>
+<text x="256" y="283" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">fish, whole cuts</text>
+<text x="70" y="329" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#C77414" text-anchor="start">135°F (57°C)</text>
+<text x="256" y="329" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">hold hot, or above</text>
+<rect x="50" y="353" width="540" height="98" rx="0" fill="#F9DEDB" />
+<rect x="50" y="353" width="540" height="38" rx="0" fill="#B3322A" />
+<text x="70" y="379" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">DANGER ZONE: 41°F to 135°F</text>
+<text x="70" y="427" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#B3322A" text-anchor="start">70°F (21°C)</text>
+<text x="256" y="427" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">first cooling mark</text>
+<rect x="50" y="451" width="540" height="144" rx="0" fill="#DCEBF7" />
+<rect x="50" y="451" width="540" height="38" rx="0" fill="#2F6FB0" />
+<text x="70" y="477" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">COLD</text>
+<text x="70" y="525" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#2F6FB0" text-anchor="start">41°F (5°C)</text>
+<text x="256" y="525" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">hold cold, or below</text>
+<text x="70" y="571" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#2F6FB0" text-anchor="start">32°F (0°C)</text>
+<text x="256" y="571" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">ice water check</text>
+<rect x="50" y="595" width="540" height="62" rx="0" fill="#FBF6E3" />
+<text x="70" y="633" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#8A6D14" text-anchor="start">45°F (7°C)</text>
+<text x="256" y="632" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">air for shell eggs, or less</text>
+<rect x="50" y="71" width="540" height="586" rx="6" fill="none" stroke="#141B5C" stroke-width="4" />
+</svg>

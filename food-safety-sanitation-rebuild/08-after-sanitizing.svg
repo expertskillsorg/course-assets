@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 368" role="img" aria-label="Rinsing and towel drying marked wrong, plates drying in a rack marked right">
+<title>Rinsing and towel drying marked wrong, plates drying in a rack marked right</title>
+<rect width="640" height="368" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">After the sanitizer: hands off</text></g>
+<rect x="20" y="62" width="190" height="288" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<circle cx="44" cy="88" r="13.2" fill="#B3322A"/><path d="M39.2 83.2l9.6 9.6M48.8 83.2l-9.6 9.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="95" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Rinsing it</text>
+<rect x="32" y="112" width="166" height="158" rx="8" fill="#fff" stroke="#C5CBD8" stroke-width="1.5" />
+<path d="M53 126h44q12 0 12 12v10" fill="none" stroke="#374151" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="121" cy="224" rx="44" ry="44" fill="#fff" stroke="#141B5C" stroke-width="3" /><ellipse cx="121" cy="224" rx="28" ry="28" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" /><path d="M105 152v46M113 152v52" fill="none" stroke="#6FB3DE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="115" y="305" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">The sanitizer is</text><text x="115" y="328" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">washed off early.</text>
+<rect x="225" y="62" width="190" height="288" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<circle cx="249" cy="88" r="13.2" fill="#B3322A"/><path d="M244.2 83.2l9.6 9.6M253.8 83.2l-9.6 9.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="271" y="95" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Towel drying</text>
+<rect x="237" y="112" width="166" height="158" rx="8" fill="#fff" stroke="#C5CBD8" stroke-width="1.5" />
+<ellipse cx="320" cy="206" rx="44" ry="44" fill="#fff" stroke="#141B5C" stroke-width="3" /><ellipse cx="320" cy="206" rx="28" ry="28" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" /><g transform="translate(300 168) scale(0.92)"><path d="M12 74q-2 -34 22 -34h34q24 0 20 34q-20 8 -38 0t-38 0z" fill="#BFD9EA" stroke="#5B8FAE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M30 46q6 14 0 24M54 44q-4 14 4 24M70 48q4 10 0 20" fill="none" stroke="#5B8FAE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="320" y="305" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">A cloth can put</text><text x="320" y="328" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">germs back on.</text>
+<rect x="430" y="62" width="190" height="288" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<circle cx="454" cy="88" r="13.2" fill="#3E9B6B"/><path d="M448 88.6l4.32 4.56l7.919999999999999 -9.12" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="476" y="95" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Air drying</text>
+<rect x="442" y="112" width="166" height="158" rx="8" fill="#fff" stroke="#C5CBD8" stroke-width="1.5" />
+<g transform="translate(459 128) scale(1.32)"><ellipse cx="26" cy="40" rx="9" ry="28" fill="#fff" stroke="#374151" stroke-width="2.5" /><ellipse cx="44" cy="40" rx="9" ry="28" fill="#fff" stroke="#374151" stroke-width="2.5" /><ellipse cx="62" cy="40" rx="9" ry="28" fill="#fff" stroke="#374151" stroke-width="2.5" /><ellipse cx="80" cy="40" rx="9" ry="28" fill="#fff" stroke="#374151" stroke-width="2.5" /><path d="M10 72H92M14 72v10M88 72v10" fill="none" stroke="#374151" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><path d="M18 52v20M35 52v20M53 52v20M71 52v20M88 52v20" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="525" y="305" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Nothing touches it</text><text x="525" y="328" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">until it is dry.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 972" role="img" aria-label="Fourteen key temperatures on one thermometer">
+<title>Fourteen key temperatures on one thermometer</title>
+<rect width="640" height="972" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The course thermometer</text></g>
+<rect x="64" y="751.3" width="34" height="154.7" rx="0" fill="#DCEBF7" />
+<rect x="64" y="396.7" width="34" height="354.6" rx="0" fill="#F9DEDB" />
+<rect x="64" y="76" width="34" height="320.7" rx="0" fill="#FBE8CF" />
+<rect x="34" y="64" width="30" height="854" rx="15" fill="#FFFFFF" stroke="#141B5C" stroke-width="3" />
+<rect x="43" y="751.3" width="12" height="154.7" rx="0" fill="#2F6FB0" />
+<rect x="43" y="396.7" width="12" height="354.6" rx="0" fill="#B3322A" />
+<rect x="43" y="76" width="12" height="320.7" rx="0" fill="#C77414" />
+<circle cx="49" cy="932" r="24" fill="#2F6FB0" stroke="#141B5C" stroke-width="3"/>
+<path d="M64 106.2H98L142 88H152" fill="none" stroke="#C77414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="95" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#C77414" text-anchor="start">212°F (100°C)</text>
+<text x="322" y="94.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Water boils (at sea level)</text>
+<path d="M64 226.9H98L142 151.8H152" fill="none" stroke="#C77414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="158.8" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#C77414" text-anchor="start">180°F (82°C)</text>
+<text x="322" y="146.8" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Final rinse, most hot-water dish</text><text x="322" y="169.8" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">machines</text>
+<path d="M64 260.9H98L142 215.7H152" fill="none" stroke="#C77414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="222.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#C77414" text-anchor="start">171°F (77°C)</text>
+<text x="322" y="210.7" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Hot water sanitizing by hand, at</text><text x="322" y="233.7" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">least 30 seconds</text>
+<path d="M64 283.5H98L142 279.5H152" fill="none" stroke="#C77414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="286.5" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#C77414" text-anchor="start">165°F (74°C)</text>
+<text x="322" y="286" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Cook: poultry, stuffed food</text>
+<path d="M64 321.2H98L142 343.4H152" fill="none" stroke="#C77414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="350.4" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#C77414" text-anchor="start">155°F (68°C)</text>
+<text x="322" y="349.9" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Cook: ground meat, eggs held hot</text>
+<path d="M64 359H98L142 407.2H152" fill="none" stroke="#C77414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="414.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#C77414" text-anchor="start">145°F (63°C)</text>
+<text x="322" y="413.7" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Cook: fish, whole cuts, eggs to order</text>
+<path d="M64 396.7H98L142 471.1H152" fill="none" stroke="#C77414" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="478.1" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#C77414" text-anchor="start">135°F (57°C)</text>
+<text x="322" y="477.6" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Hot holding, or above</text>
+<path d="M64 491H98L142 534.9H152" fill="none" stroke="#B3322A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="541.9" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#B3322A" text-anchor="start">110°F (43°C)</text>
+<text x="322" y="529.9" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Wash water, three-compartment</text><text x="322" y="552.9" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">sink</text>
+<path d="M64 585.3H98L142 598.8H152" fill="none" stroke="#B3322A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="605.8" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#B3322A" text-anchor="start">85°F (29.4°C)</text>
+<text x="322" y="605.2" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Hand sink water, at least</text>
+<path d="M64 641.9H98L142 662.6H152" fill="none" stroke="#B3322A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="669.6" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#B3322A" text-anchor="start">70°F (21°C)</text>
+<text x="322" y="657.6" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Cooling, first mark; thawing water</text><text x="322" y="680.6" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">limit</text>
+<path d="M64 736.2H98L142 726.5H152" fill="none" stroke="#B3322A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="733.5" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#B3322A" text-anchor="start">45°F (7°C)</text>
+<text x="322" y="732.9" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Air for shell eggs, or less</text>
+<path d="M64 751.3H98L142 790.3H152" fill="none" stroke="#2F6FB0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="797.3" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2F6FB0" text-anchor="start">41°F (5°C)</text>
+<text x="322" y="796.8" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Cold holding and receiving, or below</text>
+<path d="M64 785.3H98L142 854.2H152" fill="none" stroke="#2F6FB0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="861.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2F6FB0" text-anchor="start">32°F (0°C)</text>
+<text x="322" y="860.6" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Water freezes; thermometer check</text>
+<path d="M64 906H98L142 918H152" fill="none" stroke="#2F6FB0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="160" y="925" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2F6FB0" text-anchor="start">0°F</text>
+<text x="322" y="913" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Common freezer setting as of early</text><text x="322" y="936" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">2027, not a Code limit</text>
+</svg>

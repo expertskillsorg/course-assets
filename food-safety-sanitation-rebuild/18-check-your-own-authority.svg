@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 441" role="img" aria-label="A globe with three pins beside three steps for learners outside the United States">
+<title>A globe with three pins beside three steps for learners outside the United States</title>
+<rect width="640" height="441" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Outside the United States</text></g>
+<circle cx="150" cy="209" r="126" fill="#DCEBF7" stroke="#1E2A8E" stroke-width="4"/>
+<path d="M49.19999999999999 133.4H250.8" fill="none" stroke="#8FB4D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M29.803660621464843 171.2H270.1963393785352" fill="none" stroke="#8FB4D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M24 209H276" fill="none" stroke="#8FB4D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M29.803660621464843 246.8H270.1963393785352" fill="none" stroke="#8FB4D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M49.19999999999999 284.6H250.8" fill="none" stroke="#8FB4D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="150" cy="209" rx="40" ry="126" fill="none" stroke="#8FB4D6" stroke-width="2"/>
+<ellipse cx="150" cy="209" rx="84" ry="126" fill="none" stroke="#8FB4D6" stroke-width="2"/>
+<path d="M150 83V335" fill="none" stroke="#8FB4D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M92 195C66 165 72 139 92 139C112 139 118 165 92 195Z" fill="#C4683A" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="92" cy="160" r="8" fill="#FFFFFF"/>
+<path d="M206 223C180 193 186 167 206 167C226 167 232 193 206 223Z" fill="#C4683A" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="206" cy="188" r="8" fill="#FFFFFF"/>
+<path d="M128 301C102 271 108 245 128 245C148 245 154 271 128 301Z" fill="#C4683A" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="128" cy="266" r="8" fill="#FFFFFF"/>
+<g id="card"><rect x="300" y="61" width="320" height="108" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><circle cx="332" cy="115" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="332" y="122" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text><text x="364" y="92.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Find your authority</text><text x="364" y="120.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">The national or local food</text><text x="364" y="143.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">authority</text></g>
+<g id="card"><rect x="300" y="181" width="320" height="108" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><circle cx="332" cy="235" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="332" y="242" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text><text x="364" y="212.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Ask for three things</text><text x="364" y="240.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Holding temperatures, the</text><text x="364" y="263.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">allergen list, the training rule</text></g>
+<g id="card"><rect x="300" y="301" width="320" height="108" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><circle cx="332" cy="355" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="332" y="362" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text><text x="364" y="332.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Write its figures here</text><text x="364" y="360.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">On your own numbers sheet,</text><text x="364" y="383.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">with the date</text></g>
+</svg>

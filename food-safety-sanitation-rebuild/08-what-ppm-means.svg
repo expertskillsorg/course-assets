@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 448" role="img" aria-label="Ten liters of water plus one gram of chlorine equals 100 ppm, which is 100 milligrams in every liter">
+<title>Ten liters of water plus one gram of chlorine equals 100 ppm, which is 100 milligrams in every liter</title>
+<rect width="640" height="448" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">What 100 ppm means</text></g>
+<rect x="20" y="62" width="600" height="264" rx="12" fill="#F5F7FC" stroke="#1E2A8E" stroke-width="2.5" />
+<g transform="translate(44 76) scale(1.75)"><path d="M14 30L22 90h56L86 30z" fill="#D9DEEA" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="50" cy="30" rx="36" ry="10" fill="#D7E9F6" stroke="#141B5C" stroke-width="3" /><path d="M14 30q36 -44 72 0" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="38" cy="30" r="4" fill="#fff" stroke="#C9B56A" stroke-width="1.5"/><circle cx="54" cy="27" r="4" fill="#fff" stroke="#C9B56A" stroke-width="1.5"/><circle cx="62" cy="32" r="4" fill="#fff" stroke="#C9B56A" stroke-width="1.5"/></g>
+<text x="132" y="288" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">10 liters of water</text>
+<text x="262" y="186" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#141B5C" text-anchor="middle">+</text>
+<rect x="300" y="104" width="124" height="124" rx="10" fill="#fff" stroke="#C5CBD8" stroke-width="2" />
+<circle cx="362" cy="166" r="9" fill="#D4AF37" stroke="#8A6D14" stroke-width="2"/>
+<text x="362" y="288.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">1 gram of chlorine</text>
+<text x="460" y="186" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#141B5C" text-anchor="middle">=</text>
+<rect x="486" y="120" width="118" height="92" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3" />
+<text x="545" y="164" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#141B5C" text-anchor="middle">100</text>
+<text x="545" y="194" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">ppm</text>
+<g id="card"><rect x="20" y="342" width="600" height="86" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="373.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">100 milligrams in every liter</text><text x="38" y="402.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">1 milligram per liter (mg/L) is the same as 1 part per million (ppm).</text></g>
+</svg>
