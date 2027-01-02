@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 566" role="img" aria-label="A five minute timeline from the order to the drink going down">
+<title>A five minute timeline from the order to the drink going down</title>
+<rect width="640" height="566" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Where five unhurried minutes come from</text></g>
+<g id="card"><rect x="136" y="58" width="484" height="88" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><text x="154" y="90.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">He asks for another</text><text x="154" y="119" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">You: &quot;Coming up. I’ll get you a water first.&quot;</text></g>
+<g id="card"><rect x="136" y="158" width="484" height="88" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><text x="154" y="190.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Water and a menu go down</text><text x="154" y="219" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">He has something in his hand and something to read.</text></g>
+<g id="card"><rect x="136" y="258" width="484" height="88" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><text x="154" y="290.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">You serve the next two guests</text><text x="154" y="319" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">They were waiting too. It is their turn.</text></g>
+<g id="card"><rect x="136" y="358" width="484" height="88" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><text x="154" y="390.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">You clear his glass, then measure</text><text x="154" y="419" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Glass gone, bar wiped, jigger to the rim.</text></g>
+<g id="card"><rect x="136" y="458" width="484" height="88" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="154" y="490.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">The drink goes down</text><text x="154" y="519" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">You look, listen, and write it on the tally.</text></g>
+<path d="M70 102V502" fill="none" stroke="#C5CBD8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="70" cy="102" r="31" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<text x="70" y="104" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">0</text>
+<text x="70" y="121" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">min</text>
+<path d="M104 102L122.4 102" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M132 102L122.4 107.8L122.4 96.2Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="70" cy="202" r="31" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<text x="70" y="204" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="70" y="221" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">min</text>
+<path d="M104 202L122.4 202" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M132 202L122.4 207.8L122.4 196.2Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="70" cy="302" r="31" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<text x="70" y="304" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<text x="70" y="321" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">min</text>
+<path d="M104 302L122.4 302" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M132 302L122.4 307.8L122.4 296.2Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="70" cy="402" r="31" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<text x="70" y="404" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<text x="70" y="421" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">min</text>
+<path d="M104 402L122.4 402" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M132 402L122.4 407.8L122.4 396.2Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="70" cy="502" r="31" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<text x="70" y="504" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="middle">5</text>
+<text x="70" y="521" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">min</text>
+<path d="M104 502L122.4 502" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M132 502L122.4 507.8L122.4 496.2Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

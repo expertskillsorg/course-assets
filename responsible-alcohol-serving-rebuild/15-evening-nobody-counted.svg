@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 553" role="img" aria-label="Six drinks at a wedding with a running count that climbs from 1.0 to 5.8 standard drinks">
+<title>Six drinks at a wedding with a running count that climbs from 1.0 to 5.8 standard drinks</title>
+<rect width="640" height="553" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The evening nobody counted</text></g>
+<rect x="20" y="61" width="600" height="62" rx="8" fill="#FFFFFF" />
+<text x="32" y="87" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">6:10 pm</text>
+<text x="122" y="87" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">5 oz wine, on arrival</text>
+<rect x="122" y="97" width="70" height="16" rx="4" fill="#D4AF37" />
+<text x="606" y="99" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="end">1.0</text>
+<rect x="20" y="125" width="600" height="62" rx="8" fill="#F5F7FC" />
+<text x="32" y="151" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">6:50 pm</text>
+<text x="122" y="151" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">5 oz wine, with dinner</text>
+<rect x="122" y="161" width="140" height="16" rx="4" fill="#D4AF37" />
+<text x="606" y="163" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="end">2.0</text>
+<rect x="20" y="189" width="600" height="62" rx="8" fill="#FFFFFF" />
+<text x="32" y="215" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">7:15 pm</text>
+<text x="122" y="215" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">5 oz wine, topped up</text>
+<rect x="122" y="225" width="210" height="16" rx="4" fill="#D4AF37" />
+<text x="606" y="227" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="end">3.0</text>
+<rect x="20" y="253" width="600" height="62" rx="8" fill="#F5F7FC" />
+<text x="32" y="279" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">7:30 pm</text>
+<text x="122" y="279" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">4 oz sparkling, toast</text>
+<rect x="122" y="289" width="266" height="16" rx="4" fill="#C4683A" />
+<text x="606" y="291" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="end">3.8</text>
+<rect x="20" y="317" width="600" height="62" rx="8" fill="#FFFFFF" />
+<text x="32" y="343" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">8:20 pm</text>
+<text x="122" y="343" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Single and soda</text>
+<rect x="122" y="353" width="336" height="16" rx="4" fill="#C4683A" />
+<text x="606" y="355" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="end">4.8</text>
+<rect x="20" y="381" width="600" height="62" rx="8" fill="#F5F7FC" />
+<text x="32" y="407" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">9:15 pm</text>
+<text x="122" y="407" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Single and soda</text>
+<rect x="122" y="417" width="406" height="16" rx="4" fill="#C4683A" />
+<text x="606" y="419" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="end">5.8</text>
+<g id="card"><rect x="20" y="455" width="600" height="78" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="484.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Running count in standard drinks, in the right-hand column. Six small,</text><text x="38" y="507.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">polite drinks, 5.8 in all, and no receipt for any of them.</text></g>
+</svg>

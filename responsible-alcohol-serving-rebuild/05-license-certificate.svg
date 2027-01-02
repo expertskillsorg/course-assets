@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 503" role="img" aria-label="generic liquor license with six numbered parts">
+<title>generic liquor license with six numbered parts</title>
+<rect width="640" height="503" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">A liquor license, and the parts a server reads</text></g>
+<rect x="40" y="59" width="560" height="424" rx="6" fill="#FFFDF6" stroke="#D4AF37" stroke-width="7" />
+<rect x="52" y="71" width="536" height="400" rx="3" fill="none" stroke="#D4AF37" stroke-width="2" />
+<text x="320" y="111" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">STATE ALCOHOL AGENCY</text>
+<text x="320" y="139" font-family="Georgia, serif" font-size="22" font-style="italic" fill="#141B5C" text-anchor="middle">License to Sell Alcoholic Beverages</text>
+<path d="M90 153H550" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="80" cy="187" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="80" y="193.2" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="108" y="181" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">HOLDER</text>
+<text x="108" y="203" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Walter Hsu</text>
+<circle cx="80" cy="236" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="80" y="242.2" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="108" y="230" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">ADDRESS</text>
+<text x="108" y="252" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">The Tin Heron, Quarry Falls</text>
+<circle cx="80" cy="285" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="80" y="291.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="108" y="279" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">TYPE</text>
+<text x="108" y="301" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">On-premises: beer, wine, spirits</text>
+<circle cx="80" cy="334" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="80" y="340.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="108" y="328" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">LICENSED AREA</text>
+<text x="108" y="350" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Bar, dining room, patio, Boathouse Room</text>
+<circle cx="80" cy="383" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="80" y="389.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="108" y="377" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">CONDITIONS</text>
+<text x="108" y="399" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Hours of sale and any special terms</text>
+<circle cx="80" cy="432" r="15" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="80" y="438.1" font-family="Arial, sans-serif" font-size="17.25" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="108" y="426" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1E2A8E" text-anchor="start">EXPIRES</text>
+<text x="108" y="448" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Month, day and year printed here</text>
+<g id="pill"><rect x="462.1" y="173.5" width="119.9" height="31" rx="15.5" fill="#FFFFFF" stroke="#C4683A" stroke-width="2" /><text x="522" y="194.9" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#C4683A" text-anchor="middle">SPECIMEN</text></g>
+</svg>

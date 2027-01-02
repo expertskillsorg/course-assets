@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 469" role="img" aria-label="Two pairs of bars: at the last sip much alcohol is still waiting, and twenty minutes later more of it is in the blood">
+<title>Two pairs of bars: at the last sip much alcohol is still waiting, and twenty minutes later more of it is in the blood</title>
+<rect width="640" height="469" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The last sip, and twenty minutes later</text></g>
+<g id="box"><rect x="20" y="61" width="294" height="330" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" /></g>
+<text x="167" y="93" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">Last sip</text>
+<rect x="50" y="115" width="104" height="178" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="50" y="123" width="104" height="170" rx="6" fill="#8E2740" />
+<text x="102" y="329.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Waiting</text>
+<rect x="180" y="115" width="104" height="178" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="180" y="189.7" width="104" height="103.3" rx="6" fill="#B3322A" />
+<text x="232" y="329.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">In the blood</text>
+<text x="167" y="361" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#1E2A8E" text-anchor="middle">feels fine</text>
+<g id="box"><rect x="326" y="61" width="294" height="330" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" /></g>
+<text x="473" y="93" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">20 minutes later</text>
+<rect x="356" y="115" width="104" height="178" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="356" y="193.7" width="104" height="99.3" rx="6" fill="#8E2740" />
+<text x="408" y="329.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Waiting</text>
+<rect x="486" y="115" width="104" height="178" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="486" y="151.6" width="104" height="141.4" rx="6" fill="#B3322A" />
+<text x="538" y="329.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">In the blood</text>
+<text x="473" y="361" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#B3322A" text-anchor="middle">looks worse</text>
+<g id="note"><text x="320" y="418.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">&quot;Waiting&quot; means still in the stomach and intestine. Shape only, not a</text><text x="320" y="441.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">measurement.</text></g>
+</svg>

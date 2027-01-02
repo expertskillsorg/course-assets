@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 710" role="img" aria-label="A sample multiple-choice question with its scenario, question and four options labeled, one right and three distractors">
+<title>A sample multiple-choice question with its scenario, question and four options labeled, one right and three distractors</title>
+<rect width="640" height="710" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">A sample question, taken apart</text></g>
+<rect x="20" y="73" width="600" height="141" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" />
+<g id="pill"><rect x="33.1" y="57" width="169.8" height="32" rx="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2" /><text x="118" y="79.3" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">THE SCENARIO</text></g>
+<text x="40" y="114.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">A guest has had two 5 oz glasses of 12 percent wine, 2.0</text><text x="40" y="139.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">standard drinks. He is now slurring and swaying. His friend</text><text x="40" y="164.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">says, “He’s fine, I’ll keep an eye on him.”</text>
+<text x="40" y="196" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">What should the server do first?</text>
+<g id="pill"><rect x="40.1" y="224" width="155.8" height="32" rx="16" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2" /><text x="118" y="246.3" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">THE OPTIONS</text></g>
+<rect x="20" y="264" width="600" height="76" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2.5" />
+<circle cx="48" cy="302" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="48" y="309" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="78" y="295" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Serve one more, because 2.0 is a low count</text>
+<text x="78" y="322" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#C4683A" text-anchor="start">Trusts the number over the signs</text>
+<circle cx="594" cy="302" r="12.1" fill="#B3322A"/><path d="M589.6 297.6l8.8 8.8M598.4 297.6l-8.8 8.8" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="350" width="600" height="76" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<circle cx="48" cy="388" r="17" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="2"/><text x="48" y="395" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">B</text>
+<text x="78" y="381" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Stop alcohol service for him</text>
+<text x="78" y="408" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#3E9B6B" text-anchor="start">New slurring and swaying: stop</text>
+<circle cx="594" cy="388" r="12.1" fill="#3E9B6B"/><path d="M588.5 388.55l3.9600000000000004 4.18l7.26 -8.36" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="436" width="600" height="76" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2.5" />
+<circle cx="48" cy="474" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="48" y="481" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">C</text>
+<text x="78" y="467" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Ask the friend whether he should have more</text>
+<text x="78" y="494" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#C4683A" text-anchor="start">Hands the decision to a friend</text>
+<circle cx="594" cy="474" r="12.1" fill="#B3322A"/><path d="M589.6 469.6l8.8 8.8M598.4 469.6l-8.8 8.8" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="522" width="600" height="76" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2.5" />
+<circle cx="48" cy="560" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="48" y="567" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">D</text>
+<text x="78" y="553" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Serve a coffee, then his next wine</text>
+<text x="78" y="580" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#C4683A" text-anchor="start">Coffee does not sober anyone</text>
+<circle cx="594" cy="560" r="12.1" fill="#B3322A"/><path d="M589.6 555.6l8.8 8.8M598.4 555.6l-8.8 8.8" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<g id="card"><rect x="20" y="612" width="600" height="78" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="641.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">One best answer, in green. The other three are distractors: each one</text><text x="38" y="664.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">sounds possible and breaks a rule.</text></g>
+</svg>

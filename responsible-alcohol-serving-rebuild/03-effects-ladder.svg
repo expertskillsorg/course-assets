@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 536" role="img" aria-label="Ladder of typical effects from some loss of judgment at .02 up to major loss of balance at .15">
+<title>Ladder of typical effects from some loss of judgment at .02 up to major loss of balance at .15</title>
+<rect width="640" height="536" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">What usually happens as BAC rises</text></g>
+<path d="M40 452L40 87.4" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M40 65L53.4 87.4L26.6 87.4Z" fill="#141B5C" stroke="#141B5C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="70" y="61" width="550" height="72" rx="10" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<text x="88" y="106" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#141B5C" text-anchor="start">.15</text>
+<text x="164" y="89.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Far less muscle control, major loss of balance,</text><text x="164" y="113.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">possible vomiting</text>
+<rect x="70" y="142" width="550" height="72" rx="10" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.5" />
+<text x="88" y="187" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#141B5C" text-anchor="start">.10</text>
+<text x="164" y="170.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Slurred speech, slowed thinking, clearly slower</text><text x="164" y="194.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">reactions</text>
+<rect x="70" y="223" width="550" height="72" rx="10" fill="#FCF1E2" stroke="#D98A2B" stroke-width="2.5" />
+<text x="88" y="268" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#141B5C" text-anchor="start">.08</text>
+<text x="164" y="251.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Poor coordination: balance, speech, vision,</text><text x="164" y="275.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">reaction time. Weaker reasoning and memory</text>
+<rect x="70" y="304" width="550" height="72" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" />
+<text x="88" y="349" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#141B5C" text-anchor="start">.05</text>
+<text x="164" y="332.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Lowered alertness, impaired judgment, less</text><text x="164" y="356.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">inhibition, exaggerated behavior</text>
+<rect x="70" y="385" width="550" height="70" rx="10" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" />
+<text x="88" y="429" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#141B5C" text-anchor="start">.02</text>
+<text x="164" y="424.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Some loss of judgment, relaxation, altered mood</text>
+<g id="note"><text x="320" y="485.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">A general picture from a federal traffic safety guide. Read it from the</text><text x="320" y="508.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">bottom up. People differ.</text></g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 651" role="img" aria-label="A flow with two questions, age and visible intoxication, leading to service, with pregnancy marked as not a question">
+<title>A flow with two questions, age and visible intoxication, leading to service, with pregnancy marked as not a question</title>
+<rect width="640" height="651" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The same two questions for every guest</text></g>
+<rect x="20" y="61" width="372" height="60" rx="30" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5" />
+<text x="206" y="99" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">A guest orders a drink</text>
+<path d="M206 121L206 142.2" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M206 155L198.3 142.2L213.7 142.2Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="157" width="372" height="100" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" />
+<circle cx="50" cy="207" r="19" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="50" y="214.8" font-family="Arial, sans-serif" font-size="21.849999999999998" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="80" y="201.1" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">21 or over, with acceptable</text><text x="80" y="228.1" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">ID?</text>
+<path d="M392 207L427.2 207" fill="none" stroke="#C4683A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M440 207L427.2 214.7L427.2 199.3Z" fill="#C4683A" stroke="#C4683A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="442" y="163" width="178" height="88" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" />
+<text x="531" y="213.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">No alcohol</text>
+<text x="400" y="195" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#C4683A" text-anchor="start">No</text>
+<path d="M206 257L206 290.2" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M206 303L198.3 290.2L213.7 290.2Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="220" y="287" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#3E9B6B" text-anchor="start">Yes</text>
+<rect x="20" y="305" width="372" height="100" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" />
+<circle cx="50" cy="355" r="19" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="50" y="362.8" font-family="Arial, sans-serif" font-size="21.849999999999998" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="80" y="362.6" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Visible signs of intoxication?</text>
+<path d="M392 355L427.2 355" fill="none" stroke="#C4683A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M440 355L427.2 362.7L427.2 347.3Z" fill="#C4683A" stroke="#C4683A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="442" y="311" width="178" height="88" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" />
+<text x="531" y="361.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">No alcohol</text>
+<text x="400" y="343" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#C4683A" text-anchor="start">Yes</text>
+<path d="M206 405L206 438.2" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M206 451L198.3 438.2L213.7 438.2Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="220" y="435" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#3E9B6B" text-anchor="start">No</text>
+<rect x="20" y="453" width="372" height="70" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="3" />
+<text x="206" y="496" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#141B5C" text-anchor="middle">Serve, as for anyone</text>
+<rect x="20" y="547" width="600" height="84" rx="12" fill="#FBEFE8" stroke="#C4683A" stroke-width="2.5" />
+<circle cx="56" cy="589" r="16.5" fill="#B3322A"/><path d="M50 583l12 12M62 583l-12 12" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="88" y="582" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">“Is she pregnant?” is not on the path</text>
+<text x="88" y="611" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">You do not ask it, guess it or act on it.</text>
+</svg>

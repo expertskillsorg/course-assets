@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 663" role="img" aria-label="Three questions from the action card, each with a vague answer crossed out and an exact one ticked">
+<title>Three questions from the action card, each with a vague answer crossed out and an exact one ticked</title>
+<rect width="640" height="663" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">A note you can use next year</text></g>
+<rect x="20" y="59" width="600" height="174" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="38" y="92" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Who?</text>
+<rect x="36" y="105" width="568" height="40" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="1.5" />
+<circle cx="58" cy="125" r="11" fill="#B3322A"/><path d="M54 121l8 8M62 121l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="82" y="131" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Servers, I think.</text>
+<rect x="36" y="153" width="568" height="66" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5" />
+<circle cx="58" cy="186" r="11" fill="#3E9B6B"/><path d="M53 186.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="82" y="178.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Servers, bartenders and managers where guests drink on</text><text x="82" y="201.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">site. My job: server.</text>
+<rect x="20" y="243" width="600" height="174" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="38" y="276" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">By when?</text>
+<rect x="36" y="289" width="568" height="40" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="1.5" />
+<circle cx="58" cy="309" r="11" fill="#B3322A"/><path d="M54 305l8 8M62 305l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="82" y="315" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Soon.</text>
+<rect x="36" y="337" width="568" height="66" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5" />
+<circle cx="58" cy="370" r="11" fill="#3E9B6B"/><path d="M53 370.5l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="82" y="362.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">The page’s own number of days, counted from the day I was</text><text x="82" y="385.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">hired.</text>
+<rect x="20" y="427" width="600" height="151" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="38" y="460" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">How long?</text>
+<rect x="36" y="473" width="568" height="40" rx="8" fill="#FBEFE8" stroke="#C4683A" stroke-width="1.5" />
+<circle cx="58" cy="493" r="11" fill="#B3322A"/><path d="M54 489l8 8M62 489l-8 8" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="82" y="499" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Left blank, no reason given.</text>
+<rect x="36" y="521" width="568" height="43" rx="8" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="1.5" />
+<circle cx="58" cy="542.5" r="11" fill="#3E9B6B"/><path d="M53 543l3.6 3.8l6.6 -7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="82" y="546.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Page silent. Asked the agency, name and date written here.</text>
+<g id="card"><rect x="20" y="588" width="600" height="55" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="617.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">A date on the card turns a memory into a record.</text></g>
+</svg>

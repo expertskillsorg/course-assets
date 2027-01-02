@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 614" role="img" aria-label="Staircase of five steps from raised voices down to calm">
+<title>Staircase of five steps from raised voices down to calm</title>
+<rect width="640" height="614" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Five steps down, one at a time</text></g>
+<text x="20" y="86" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#C4683A" text-anchor="start">Raised voices</text>
+<rect x="20" y="100" width="64" height="92" rx="0" fill="#F3D3C2" />
+<rect x="20" y="192" width="110" height="92" rx="0" fill="#F5E0CC" />
+<rect x="20" y="284" width="156" height="92" rx="0" fill="#F4E8BF" />
+<rect x="20" y="376" width="202" height="92" rx="0" fill="#DDEBD3" />
+<rect x="20" y="468" width="248" height="92" rx="0" fill="#CFE7DA" />
+<path d="M20 100H84V192H130V284H176V376H222V468H268V560H620" fill="none" stroke="#141B5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="57" cy="146" r="19" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="57" y="153.8" font-family="Arial, sans-serif" font-size="21.849999999999998" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="100" y="141" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Breathe</text>
+<text x="100" y="167" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">One slow breath. Shoulders down.</text>
+<circle cx="103" cy="238" r="19" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="103" y="245.8" font-family="Arial, sans-serif" font-size="21.849999999999998" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="146" y="233" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Listen, name the feeling</text>
+<text x="146" y="259" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">“You’ve been on your feet all day.”</text>
+<circle cx="149" cy="330" r="19" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="149" y="337.8" font-family="Arial, sans-serif" font-size="21.849999999999998" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="192" y="325" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">State the decision once</text>
+<text x="192" y="351" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">“It’s our policy for everyone.”</text>
+<circle cx="195" cy="422" r="19" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="195" y="429.8" font-family="Arial, sans-serif" font-size="21.849999999999998" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="238" y="417" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Offer two choices</text>
+<text x="238" y="443" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Both of them fine with you.</text>
+<circle cx="241" cy="514" r="19" fill="#D4AF37" stroke="#FFFFFF" stroke-width="2"/><text x="241" y="521.8" font-family="Arial, sans-serif" font-size="21.849999999999998" font-weight="700" fill="#141B5C" text-anchor="middle">5</text>
+<text x="284" y="509" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Step back, get backup</text>
+<text x="284" y="535" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">If the answer is still no.</text>
+<text x="620" y="594" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#3E9B6B" text-anchor="end">Calm</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" role="img" aria-label="Tasha Greene’s four drinks stacked to 5.6 standard drinks">
+<title>Tasha Greene’s four drinks stacked to 5.6 standard drinks</title>
+<rect width="640" height="430" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Tasha Greene’s evening as one stack</text></g>
+<g id="avatar" transform="translate(40 90) scale(1.1)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M34 92C30 34 40 16 60 16C80 16 90 34 86 92C78 96 72 94 70 88H50C48 94 42 96 34 92Z" fill="#1F1A1D" /><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#E0A6B0" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#5A3626" /><ellipse cx="60" cy="48" rx="19" ry="23" fill="#744B36"/><path d="M41 52C40 32 47 24 60 24C73 24 80 32 79 52C76 42 70 36 62 33C56 39 46 42 41 52Z" fill="#1F1A1D" /><circle cx="52" cy="48" r="2.4" fill="#1B1210"/><circle cx="68" cy="48" r="2.4" fill="#1B1210"/><path d="M54 60q6 5 12 0" fill="none" stroke="#1B1210" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<text x="106" y="252" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Four drinks</text>
+<text x="106" y="290" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#1E2A8E" text-anchor="middle">5.6</text>
+<text x="106" y="316" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">standard drinks</text>
+<rect x="230" y="300" width="110" height="108" rx="4" fill="#CFDD8A" />
+<text x="285" y="362" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">1.8</text>
+<text x="356" y="356" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">House margarita</text>
+<text x="356" y="378" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">count now 1.8</text>
+<rect x="230" y="240" width="110" height="58" rx="4" fill="#C07F34" />
+<text x="285" y="277" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">1.0</text>
+<text x="356" y="271" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Shot</text>
+<text x="356" y="293" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">count now 2.8</text>
+<rect x="230" y="180" width="110" height="58" rx="4" fill="#C07F34" />
+<text x="285" y="217" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">1.0</text>
+<text x="356" y="211" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Shot</text>
+<text x="356" y="233" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">count now 3.8</text>
+<rect x="230" y="72" width="110" height="106" rx="4" fill="#8E2740" />
+<text x="285" y="133" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">1.8</text>
+<text x="356" y="127" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">9 oz house wine</text>
+<text x="356" y="149" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">count now 5.6</text>
+<path d="M214 410H620" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

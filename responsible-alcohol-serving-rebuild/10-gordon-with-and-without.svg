@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" role="img" aria-label="Gordon’s count at 6:50 pm with no third drink, a single, or the double">
+<title>Gordon’s count at 6:50 pm with no third drink, a single, or the double</title>
+<rect width="640" height="540" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Gordon at 6:50 pm: three possible counts</text></g>
+<path d="M70 404H610" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="410" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">0</text>
+<path d="M70 312H610" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="318" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">2</text>
+<path d="M70 220H610" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="226" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">4</text>
+<path d="M70 128H610" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="134" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">6</text>
+<rect x="110" y="318.1" width="112" height="83.9" rx="4" fill="#D4862B" />
+<text x="166" y="368.1" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">1.9</text>
+<rect x="110" y="232.3" width="112" height="83.9" rx="4" fill="#D4862B" />
+<text x="166" y="282.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">1.9</text>
+<text x="166" y="208.3" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1E2A8E" text-anchor="middle">3.7</text>
+<text x="166" y="432" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">No third drink</text>
+<text x="166" y="456" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">still two pints</text>
+<rect x="286" y="318.1" width="112" height="83.9" rx="4" fill="#D4862B" />
+<text x="342" y="368.1" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">1.9</text>
+<rect x="286" y="232.3" width="112" height="83.9" rx="4" fill="#D4862B" />
+<text x="342" y="282.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">1.9</text>
+<rect x="286" y="186.3" width="112" height="44" rx="4" fill="#C07F34" />
+<text x="342" y="216.3" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">1.0</text>
+<text x="342" y="174.3" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1E2A8E" text-anchor="middle">4.7</text>
+<text x="342" y="432" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">A single</text>
+<text x="342" y="456" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">adds 1.0</text>
+<rect x="462" y="318.1" width="112" height="83.9" rx="4" fill="#D4862B" />
+<text x="518" y="368.1" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">1.9</text>
+<rect x="462" y="232.3" width="112" height="83.9" rx="4" fill="#D4862B" />
+<text x="518" y="282.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">1.9</text>
+<rect x="462" y="140.3" width="112" height="90" rx="4" fill="#C07F34" />
+<text x="518" y="193.3" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">2.0</text>
+<text x="518" y="128.3" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1E2A8E" text-anchor="middle">5.7</text>
+<text x="518" y="432" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">The double</text>
+<text x="518" y="456" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">adds 2.0</text>
+<path d="M70 404H610" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70 220H610" fill="none" stroke="#B3322A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<g id="note"><text x="320" y="489.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Each orange block is one pint of Quarry IPA, 1.9. The red line is the house</text><text x="320" y="512.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">cue, about 4.</text></g>
+</svg>

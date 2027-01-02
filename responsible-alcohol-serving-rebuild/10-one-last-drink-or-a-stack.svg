@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 594" role="img" aria-label="A guest at 3.0 reaches 4.0 with one single or 7.0 with two doubles at last call">
+<title>A guest at 3.0 reaches 4.0 with one single or 7.0 with two doubles at last call</title>
+<rect width="640" height="594" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">One last drink, or a stack</text></g>
+<path d="M70 392H610" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="398" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">0</text>
+<path d="M70 316H610" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="322" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">2</text>
+<path d="M70 240H610" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="246" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">4</text>
+<path d="M70 164H610" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="170" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">6</text>
+<path d="M70 88H610" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="94" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">8</text>
+<rect x="150" y="278" width="140" height="112" rx="4" fill="#C9D0F0" />
+<text x="220" y="331" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">3.0</text>
+<text x="220" y="355" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">before 1:30</text>
+<rect x="150" y="240" width="140" height="36" rx="4" fill="#9CCFB2" />
+<text x="220" y="266" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">1.0</text>
+<text x="220" y="228" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#3E9B6B" text-anchor="middle">4.0</text>
+<text x="220" y="420" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">One single</text>
+<text x="220" y="444" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">the house way</text>
+<rect x="400" y="278" width="140" height="112" rx="4" fill="#C9D0F0" />
+<text x="470" y="331" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="middle">3.0</text>
+<text x="470" y="355" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">before 1:30</text>
+<rect x="400" y="202" width="140" height="74" rx="4" fill="#E3A585" />
+<text x="470" y="247" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">2.0</text>
+<rect x="400" y="126" width="140" height="74" rx="4" fill="#E3A585" />
+<text x="470" y="171" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">2.0</text>
+<text x="470" y="114" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#C4683A" text-anchor="middle">7.0</text>
+<text x="470" y="420" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Two doubles</text>
+<text x="470" y="444" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">never done here</text>
+<path d="M70 392H610" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<g id="card"><rect x="20" y="466" width="600" height="108" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="497.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">1:30 last call, 2:15 room clear</text><text x="38" y="525.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">45 minutes. Only time clears alcohol, so whatever is poured at 1:30</text><text x="38" y="548.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">is still at work at the door.</text></g>
+</svg>

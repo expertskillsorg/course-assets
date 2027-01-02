@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 517" role="img" aria-label="Two-step birth date math for the practice date">
+<title>Two-step birth date math for the practice date</title>
+<rect width="640" height="517" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The birth date math, in two steps</text></g>
+<rect x="20" y="59" width="600" height="190" rx="14" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" />
+<circle cx="48" cy="89" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="48" y="96" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="76" y="96" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Take today. Subtract 21 years.</text>
+<text x="150" y="155" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#111827" text-anchor="middle">10/16/2026</text>
+<text x="150" y="183" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">today</text>
+<text x="320" y="155" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#1E2A8E" text-anchor="middle">− 21</text>
+<text x="320" y="183" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">from the year only</text>
+<text x="490" y="155" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#111827" text-anchor="middle">10/16/2005</text>
+<text x="490" y="183" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">the line</text>
+<text x="320" y="227" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">The month and day stay the same.</text>
+<rect x="20" y="263" width="600" height="234" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<circle cx="48" cy="293" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="48" y="300" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="76" y="300" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">On or before the line? Yes. After? No.</text>
+<path d="M50 381H320" fill="none" stroke="#3E9B6B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 381H590" fill="none" stroke="#B3322A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 349V407" fill="none" stroke="#141B5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="320" y="341" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">10/16/2005</text>
+<text x="160" y="427.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Born earlier, or that day</text>
+<text x="480" y="427.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Born later</text>
+<g id="pill"><rect x="104.2" y="447" width="111.5" height="32" rx="16" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2" /><text x="160" y="469.3" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#3E9B6B" text-anchor="middle">21 or over</text></g>
+<g id="pill"><rect x="428" y="447" width="104" height="32" rx="16" fill="#FFFFFF" stroke="#B3322A" stroke-width="2" /><text x="480" y="469.3" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#B3322A" text-anchor="middle">Under 21</text></g>
+<g id="b"></g>
+</svg>

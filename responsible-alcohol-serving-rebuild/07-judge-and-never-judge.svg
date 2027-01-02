@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 493" role="img" aria-label="behavior a server may judge beside traits a server may not">
+<title>behavior a server may judge beside traits a server may not</title>
+<rect width="640" height="493" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">What you may judge, and what you may not</text></g>
+<rect x="20" y="59" width="294" height="416" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<path d="M20 105V71a12 12 0 0 1 12 -12H302a12 12 0 0 1 12 12V105Z" fill="#3E9B6B" />
+<text x="167" y="90" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Judge: behavior tonight</text>
+<circle cx="46" cy="133" r="10.4" fill="#3E9B6B"/><path d="M41.25 133.475l3.42 3.61l6.27 -7.22" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="138.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">How he speaks compared</text><text x="68" y="161.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">with when he came in</text>
+<circle cx="46" cy="195" r="10.4" fill="#3E9B6B"/><path d="M41.25 195.475l3.42 3.61l6.27 -7.22" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="200.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">How she walks, sits and</text><text x="68" y="223.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">reaches compared with</text><text x="68" y="246.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">earlier</text>
+<circle cx="46" cy="280" r="10.4" fill="#3E9B6B"/><path d="M41.25 280.475l3.42 3.61l6.27 -7.22" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="285.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Whether he can follow a</text><text x="68" y="308.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">question</text>
+<circle cx="46" cy="342" r="10.4" fill="#3E9B6B"/><path d="M41.25 342.475l3.42 3.61l6.27 -7.22" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="347.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">How she treats the people</text><text x="68" y="370.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">near her</text>
+<circle cx="46" cy="404" r="10.4" fill="#3E9B6B"/><path d="M41.25 404.475l3.42 3.61l6.27 -7.22" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="68" y="409.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">A sudden change in manner</text>
+<rect x="326" y="59" width="294" height="416" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<path d="M326 105V71a12 12 0 0 1 12 -12H608a12 12 0 0 1 12 12V105Z" fill="#B3322A" />
+<text x="473" y="90" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Never judge: who they are</text>
+<circle cx="352" cy="133" r="10.4" fill="#B3322A"/><path d="M348.2 129.2l7.6 7.6M355.8 129.2l-7.6 7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="374" y="138.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Age over 21, sex or race</text>
+<circle cx="352" cy="172" r="10.4" fill="#B3322A"/><path d="M348.2 168.2l7.6 7.6M355.8 168.2l-7.6 7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="374" y="177.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Body size</text>
+<circle cx="352" cy="211" r="10.4" fill="#B3322A"/><path d="M348.2 207.2l7.6 7.6M355.8 207.2l-7.6 7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="374" y="216.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Disability</text>
+<circle cx="352" cy="250" r="10.4" fill="#B3322A"/><path d="M348.2 246.2l7.6 7.6M355.8 246.2l-7.6 7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="374" y="255.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">An accent, or a first</text><text x="374" y="278.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">language</text>
+<circle cx="352" cy="312" r="10.4" fill="#B3322A"/><path d="M348.2 308.2l7.6 7.6M355.8 308.2l-7.6 7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="374" y="317.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Clothes, tattoos or money</text>
+<circle cx="352" cy="351" r="10.4" fill="#B3322A"/><path d="M348.2 347.2l7.6 7.6M355.8 347.2l-7.6 7.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="374" y="356.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Pregnancy or health</text>
+</svg>

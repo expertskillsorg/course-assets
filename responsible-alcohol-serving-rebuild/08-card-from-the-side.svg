@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 579" role="img" aria-label="Side views of one sound card and three with warning signs">
+<title>Side views of one sound card and three with warning signs</title>
+<rect width="640" height="579" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The card from the side</text></g>
+<rect x="20" y="59" width="600" height="116" rx="12" fill="#F5F7FC" stroke="#3E9B6B" stroke-width="2" />
+<rect x="44" y="112" width="230" height="18" rx="7" fill="#CFE3D6" stroke="#141B5C" stroke-width="2.5" />
+<text x="300" y="99" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Sound</text>
+<text x="300" y="126.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">One even layer, ends rounded.</text>
+<circle cx="592" cy="91" r="14.3" fill="#3E9B6B"/><path d="M585.5 91.65l4.680000000000001 4.9399999999999995l8.58 -9.879999999999999" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="187" width="600" height="116" rx="12" fill="#F5F7FC" stroke="#C4683A" stroke-width="2" />
+<rect x="44" y="240" width="230" height="18" rx="7" fill="#CFE3D6" stroke="#141B5C" stroke-width="2.5" /><path d="M44 237H206Q250 235 276 209" fill="none" stroke="#C4683A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="300" y="227" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Lifted corner</text>
+<text x="300" y="254.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">A top layer peels up at one end.</text>
+<circle cx="592" cy="219" r="14.3" fill="#B3322A"/><path d="M586.8 213.8l10.4 10.4M597.2 213.8l-10.4 10.4" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="315" width="600" height="116" rx="12" fill="#F5F7FC" stroke="#C4683A" stroke-width="2" />
+<rect x="44" y="368" width="230" height="18" rx="7" fill="#CFE3D6" stroke="#141B5C" stroke-width="2.5" /><rect x="110" y="357" width="74" height="11" rx="4" fill="#F0B99E" stroke="#C4683A" stroke-width="2.5" />
+<text x="300" y="355" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Bump or ridge</text>
+<text x="300" y="382.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">A step you can catch with a nail,</text><text x="300" y="405.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">by the photo or the birth date.</text>
+<circle cx="592" cy="347" r="14.3" fill="#B3322A"/><path d="M586.8 341.8l10.4 10.4M597.2 341.8l-10.4 10.4" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="443" width="600" height="116" rx="12" fill="#F5F7FC" stroke="#C4683A" stroke-width="2" />
+<path d="M44 499Q160 543 274 499" fill="none" stroke="#141B5C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<text x="300" y="483" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Wrong body</text>
+<text x="300" y="510.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Thin and floppy, or thick and soft.</text>
+<circle cx="592" cy="475" r="14.3" fill="#B3322A"/><path d="M586.8 469.8l10.4 10.4M597.2 469.8l-10.4 10.4" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<g id="b"></g>
+</svg>

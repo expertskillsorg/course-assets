@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 702" role="img" aria-label="Four rows showing Gordon Pike’s running count and color at 5:15, 6:05, 6:50 and 7:40 pm">
+<title>Four rows showing Gordon Pike’s running count and color at 5:15, 6:05, 6:50 and 7:40 pm</title>
+<rect width="640" height="702" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Gordon Pike: the count and the color</text></g>
+<rect x="20" y="59" width="600" height="132" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<text x="38" y="91" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">5:15 pm</text>
+<text x="146" y="91" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Pint of Quarry IPA</text>
+<rect x="38" y="107" width="79.3" height="26" rx="4" fill="#D4862B" stroke="#374151" stroke-width="1.5" />
+<text x="130.3" y="128" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="start">1.9</text>
+<text x="174.3" y="127" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">standard drinks</text>
+<g id="pill"><rect x="499" y="70" width="78" height="32" rx="16" fill="#3E9B6B" stroke="#3E9B6B" stroke-width="2" /><text x="538" y="92.3" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Green</text></g>
+<text x="38" y="167" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Clear and steady. Serve and count.</text>
+<rect x="20" y="201" width="600" height="132" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" />
+<text x="38" y="233" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">6:05 pm</text>
+<text x="146" y="233" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Second pint</text>
+<rect x="38" y="249" width="79.3" height="26" rx="4" fill="#D4862B" stroke="#374151" stroke-width="1.5" />
+<rect x="120.3" y="249" width="79.3" height="26" rx="4" fill="#D4862B" stroke="#374151" stroke-width="1.5" />
+<text x="212.6" y="270" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="start">3.7</text>
+<text x="256.6" y="269" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">standard drinks</text>
+<g id="pill"><rect x="497.4" y="212" width="81.3" height="32" rx="16" fill="#D4AF37" stroke="#D4AF37" stroke-width="2" /><text x="538" y="234.3" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Yellow</text></g>
+<text x="38" y="309" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Past two in an hour: a closer look.</text>
+<rect x="20" y="343" width="600" height="132" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" />
+<text x="38" y="375" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">6:50 pm</text>
+<text x="146" y="375" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Double bourbon</text>
+<rect x="38" y="391" width="79.3" height="26" rx="4" fill="#D4862B" stroke="#374151" stroke-width="1.5" />
+<rect x="120.3" y="391" width="79.3" height="26" rx="4" fill="#D4862B" stroke="#374151" stroke-width="1.5" />
+<rect x="202.6" y="391" width="85" height="26" rx="4" fill="#C07F34" stroke="#374151" stroke-width="1.5" />
+<text x="300.6" y="412" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="start">5.7</text>
+<text x="344.6" y="411" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">standard drinks</text>
+<g id="pill"><rect x="497.4" y="354" width="81.3" height="32" rx="16" fill="#D4AF37" stroke="#D4AF37" stroke-width="2" /><text x="538" y="376.3" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="middle">Yellow</text></g>
+<text x="38" y="451" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Louder. Water, menu, tell the team.</text>
+<rect x="20" y="485" width="600" height="132" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2.5" />
+<text x="38" y="517" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">7:40 pm</text>
+<text x="146" y="517" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Asks for another</text>
+<rect x="38" y="533" width="79.3" height="26" rx="4" fill="#D4862B" stroke="#374151" stroke-width="1.5" />
+<rect x="120.3" y="533" width="79.3" height="26" rx="4" fill="#D4862B" stroke="#374151" stroke-width="1.5" />
+<rect x="202.6" y="533" width="85" height="26" rx="4" fill="#C07F34" stroke="#374151" stroke-width="1.5" />
+<text x="300.6" y="554" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#141B5C" text-anchor="start">5.7</text>
+<text x="344.6" y="553" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="start">standard drinks</text>
+<g id="pill"><rect x="508.2" y="496" width="59.7" height="32" rx="16" fill="#B3322A" stroke="#B3322A" stroke-width="2" /><text x="538" y="518.3" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Red</text></g>
+<text x="38" y="593" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Loud, repeating, fumbling. No more.</text>
+<g id="card"><rect x="20" y="627" width="600" height="55" rx="12" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" /><text x="38" y="656.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">The colors are this course’s teaching aid, not an official scale.</text></g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 613" role="img" aria-label="A bathtub filled by five gold coins from a tap while a narrow drain lets out about two, leaving about three">
+<title>A bathtub filled by five gold coins from a tap while a narrow drain lets out about two, leaving about three</title>
+<rect width="640" height="613" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The tub and the drain</text></g>
+<path d="M390 123h-90v30" fill="none" stroke="#374151" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M390 123h-90v30" fill="none" stroke="#C9D1DE" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="284" cy="171" r="12" fill="#D4AF37" stroke="#141B5C" stroke-width="1.8"/>
+<circle cx="316" cy="188" r="12" fill="#D4AF37" stroke="#141B5C" stroke-width="1.8"/>
+<circle cx="284" cy="205" r="12" fill="#D4AF37" stroke="#141B5C" stroke-width="1.8"/>
+<circle cx="316" cy="222" r="12" fill="#D4AF37" stroke="#141B5C" stroke-width="1.8"/>
+<circle cx="284" cy="239" r="12" fill="#D4AF37" stroke="#141B5C" stroke-width="1.8"/>
+<g id="pill"><rect x="94.6" y="90" width="190.9" height="34" rx="17" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="190" y="114" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">5 in, over 2 hours</text></g>
+<clipPath id="tub"><path d="M90 259h360l-26 144q-4 26 -32 26H148q-28 0 -32 -26Z"/></clipPath><g clip-path="url(#tub)"><rect x="90" y="259" width="360" height="170" rx="0" fill="#FFFFFF" /><rect x="90" y="321" width="360" height="170" rx="0" fill="#F1DE9F" /></g>
+<path d="M90 259h360l-26 144q-4 26 -32 26H148q-28 0 -32 -26Z" fill="none" stroke="#141B5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M76 259h388" fill="none" stroke="#141B5C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="200" cy="371" r="20" fill="#D4AF37" stroke="#141B5C" stroke-width="1.8"/>
+<circle cx="270" cy="371" r="20" fill="#D4AF37" stroke="#141B5C" stroke-width="1.8"/>
+<circle cx="340" cy="371" r="20" fill="#D4AF37" stroke="#141B5C" stroke-width="1.8"/>
+<text x="270" y="305" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="middle"></text>
+<path d="M261 429v26M279 429v26" fill="none" stroke="#141B5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="270" cy="477" r="12" fill="#D4AF37" stroke="#141B5C" stroke-width="1.8"/>
+<circle cx="270" cy="513" r="12" fill="#D4AF37" stroke="#141B5C" stroke-width="1.8"/>
+<text x="474" y="343" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#B3322A" text-anchor="start">about 3</text>
+<text x="474" y="369" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">still waiting</text>
+<text x="310" y="481" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#3E9B6B" text-anchor="start">about 2 out</text>
+<text x="310" y="507" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">one narrow drain, the liver</text>
+<g id="note"><text x="320" y="562.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Each coin is one standard drink. Rough guide: about one an hour leaves,</text><text x="320" y="585.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">and many people are slower.</text></g>
+</svg>

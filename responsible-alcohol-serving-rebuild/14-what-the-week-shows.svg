@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 871" role="img" aria-label="Bar charts of eleven refusals over four nights by hour, by station and by night, and a note on repeat names">
+<title>Bar charts of eleven refusals over four nights by hour, by station and by night, and a note on repeat names</title>
+<rect width="640" height="871" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Four nights, eleven refusals: what Dee sees</text></g>
+<rect x="20" y="59" width="600" height="240" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="38" y="91" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">When?</text>
+<text x="226" y="129" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">6 to 8 pm</text>
+<rect x="238" y="109" width="80" height="27" rx="4" fill="#1E2A8E" />
+<text x="330" y="129" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">2</text>
+<text x="226" y="167" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">8 to 10 pm</text>
+<rect x="238" y="147" width="160" height="27" rx="4" fill="#1E2A8E" />
+<text x="410" y="167" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">4</text>
+<text x="226" y="205" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">10 pm to midnight</text>
+<rect x="238" y="185" width="120" height="27" rx="4" fill="#1E2A8E" />
+<text x="370" y="205" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">3</text>
+<text x="226" y="243" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">midnight to 2 am</text>
+<rect x="238" y="223" width="80" height="27" rx="4" fill="#1E2A8E" />
+<text x="330" y="243" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">2</text>
+<text x="38" y="285" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Busiest: 8 to 10 pm. Is the door covered then?</text>
+<rect x="20" y="311" width="600" height="202" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="38" y="343" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Where?</text>
+<text x="226" y="381" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">Tables and booth</text>
+<rect x="238" y="361" width="200" height="27" rx="4" fill="#3E9B6B" />
+<text x="450" y="381" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">5</text>
+<text x="226" y="419" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">Bar</text>
+<rect x="238" y="399" width="120" height="27" rx="4" fill="#3E9B6B" />
+<text x="370" y="419" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">3</text>
+<text x="226" y="457" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">Door</text>
+<rect x="238" y="437" width="120" height="27" rx="4" fill="#3E9B6B" />
+<text x="370" y="457" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">3</text>
+<text x="38" y="499" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#141B5C" text-anchor="start">Every station has some. A zero would be a question.</text>
+<rect x="20" y="525" width="600" height="206" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="38" y="557" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Which night?</text>
+<text x="226" y="595" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">Tue, Oct 13</text>
+<rect x="238" y="575" width="3" height="27" rx="4" fill="#C5CBD8" />
+<text x="250" y="595" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">0</text>
+<text x="226" y="633" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">Wed, Oct 14</text>
+<rect x="238" y="613" width="40" height="27" rx="4" fill="#D4AF37" />
+<text x="290" y="633" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">1</text>
+<text x="226" y="671" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">Thu, Oct 15</text>
+<rect x="238" y="651" width="80" height="27" rx="4" fill="#D4AF37" />
+<text x="330" y="671" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">2</text>
+<text x="226" y="709" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="end">Fri, Oct 16</text>
+<rect x="238" y="689" width="320" height="27" rx="4" fill="#D4AF37" />
+<text x="570" y="709" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">8</text>
+<g id="card"><rect x="20" y="743" width="600" height="108" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" /><text x="38" y="774.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Who?</text><text x="38" y="802.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">No name appears twice this week. A name on page after page is a</text><text x="38" y="825.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">talk for Dee to have.</text></g>
+</svg>

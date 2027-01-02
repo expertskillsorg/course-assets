@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 461" role="img" aria-label="The letters F, A, S and D, each with its word and a short plain meaning">
+<title>The letters F, A, S and D, each with its word and a short plain meaning</title>
+<rect width="640" height="461" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">FASDs, one word at a time</text></g>
+<rect x="20" y="61" width="600" height="82" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<rect x="20" y="61" width="82" height="82" rx="12" fill="#1E2A8E" />
+<text x="61" y="117" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="middle">F</text>
+<text x="122" y="94" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Fetal</text>
+<text x="122" y="122.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Before birth.</text>
+<rect x="20" y="153" width="600" height="82" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<rect x="20" y="153" width="82" height="82" rx="12" fill="#1E2A8E" />
+<text x="61" y="209" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="122" y="186" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Alcohol</text>
+<text x="122" y="214.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Caused by alcohol during pregnancy.</text>
+<rect x="20" y="245" width="600" height="82" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<rect x="20" y="245" width="82" height="82" rx="12" fill="#1E2A8E" />
+<text x="61" y="301" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="middle">S</text>
+<text x="122" y="278" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Spectrum</text>
+<text x="122" y="306.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">A range. It is not the same in every person.</text>
+<rect x="20" y="337" width="600" height="104" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<rect x="20" y="337" width="82" height="104" rx="12" fill="#1E2A8E" />
+<text x="61" y="404" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="middle">D</text>
+<text x="122" y="370" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#141B5C" text-anchor="start">Disorders</text>
+<text x="122" y="398.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Behavioral, intellectual and physical disabilities. They</text><text x="122" y="423.2" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">last for life.</text>
+</svg>

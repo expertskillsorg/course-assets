@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 414" role="img" aria-label="Birth years sorted into yes, look closer and no">
+<title>Birth years sorted into yes, look closer and no</title>
+<rect width="640" height="414" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Start with the year</text></g>
+<g id="card"><rect x="20" y="59" width="600" height="92" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" /><text x="38" y="92.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">2004 or earlier</text><text x="38" y="122.7" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">21 or over, whatever the month.</text></g>
+<g id="card"><rect x="20" y="163" width="600" height="92" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="196.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">2005</text><text x="38" y="226.7" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Now read the month and the day. On or before October 16?</text></g>
+<g id="card"><rect x="20" y="267" width="600" height="92" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" /><text x="38" y="300.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">2006 or later</text><text x="38" y="330.7" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">Under 21, whatever the month.</text></g>
+<g id="note"><text x="320" y="386.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">For the practice year, 2026. Every New Year all three move up by one.</text></g>
+</svg>

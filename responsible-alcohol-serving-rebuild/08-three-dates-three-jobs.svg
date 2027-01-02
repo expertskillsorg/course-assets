@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 465" role="img" aria-label="Issue, birth and expiry dates on one card">
+<title>Issue, birth and expiry dates on one card</title>
+<rect width="640" height="465" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Three dates, three jobs</text></g>
+<rect x="20" y="59" width="600" height="100" rx="12" fill="#F4F8F4" stroke="#1E2A8E" stroke-width="3" />
+<text x="40" y="95" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">DATE OF BIRTH</text>
+<text x="40" y="129" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#111827" text-anchor="start">11/20/2005</text>
+<text x="280" y="96.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Is the holder 21?</text>
+<text x="280" y="120.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">The only date for the math. Here: 20,</text><text x="280" y="143.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">so no.</text>
+<rect x="20" y="171" width="600" height="100" rx="12" fill="#F4F8F4" stroke="#C5CBD8" stroke-width="3" />
+<text x="40" y="207" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">ISSUED</text>
+<text x="40" y="241" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#111827" text-anchor="start">09/08/2023</text>
+<text x="280" y="208.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">When was the card made?</text>
+<text x="280" y="232.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Never goes into the math.</text>
+<rect x="20" y="283" width="600" height="100" rx="12" fill="#F4F8F4" stroke="#D4AF37" stroke-width="3" />
+<text x="40" y="319" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">EXPIRES</text>
+<text x="40" y="353" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#111827" text-anchor="start">11/20/2027</text>
+<text x="280" y="320.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Is the card current?</text>
+<text x="280" y="344.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Must not have passed.</text>
+<g id="note"><text x="320" y="414.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Month and day from one line with the year from another gives a birthday</text><text x="320" y="437.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">nobody has.</text></g>
+</svg>

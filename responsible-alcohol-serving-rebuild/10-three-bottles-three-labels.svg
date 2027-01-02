@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 491" role="img" aria-label="Three similar beer bottles marked 0.0, 0.5 and 3.0 percent with their standard drinks">
+<title>Three similar beer bottles marked 0.0, 0.5 and 3.0 percent with their standard drinks</title>
+<rect width="640" height="491" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Three bottles that look alike</text></g>
+<rect x="24" y="58" width="188" height="378" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<rect x="77.2" y="179.9" width="81.6" height="174.1" rx="14.687999999999999" fill="#D9B36A" stroke="#141B5C" stroke-width="2.5" /><path d="M77.2 190.8C77.2 147.28 101.68 152.72 101.68 101.03999999999999H134.32C134.32 152.72 158.8 147.28 158.8 190.8Z" fill="#D9B36A" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="98.4" y="82" width="39.2" height="21.8" rx="2" fill="#D4AF37" stroke="#141B5C" stroke-width="2" />
+<rect x="66" y="214" width="104" height="94" rx="4" fill="#FFFDF6" stroke="#141B5C" stroke-width="2" />
+<text x="118" y="250" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#141B5C" text-anchor="middle">0.0%</text>
+<text x="118" y="274" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">ABV</text>
+<text x="118" y="298" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">12 fl oz</text>
+<text x="118" y="384.1" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">ALCOHOL FREE</text>
+<text x="118" y="420" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1E2A8E" text-anchor="middle">0.0</text>
+<rect x="226" y="58" width="188" height="378" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<rect x="279.2" y="179.9" width="81.6" height="174.1" rx="14.687999999999999" fill="#C4913F" stroke="#141B5C" stroke-width="2.5" /><path d="M279.2 190.8C279.2 147.28 303.68 152.72 303.68 101.03999999999999H336.32C336.32 152.72 360.8 147.28 360.8 190.8Z" fill="#C4913F" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="300.4" y="82" width="39.2" height="21.8" rx="2" fill="#D4AF37" stroke="#141B5C" stroke-width="2" />
+<rect x="268" y="214" width="104" height="94" rx="4" fill="#FFFDF6" stroke="#141B5C" stroke-width="2" />
+<text x="320" y="250" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#141B5C" text-anchor="middle">0.5%</text>
+<text x="320" y="274" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">ABV</text>
+<text x="320" y="298" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">12 fl oz</text>
+<text x="320" y="384.1" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">NO-ALCOHOL</text>
+<text x="320" y="420" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1E2A8E" text-anchor="middle">0.1</text>
+<rect x="428" y="58" width="188" height="378" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<rect x="481.2" y="179.9" width="81.6" height="174.1" rx="14.687999999999999" fill="#A9722A" stroke="#141B5C" stroke-width="2.5" /><path d="M481.2 190.8C481.2 147.28 505.68 152.72 505.68 101.03999999999999H538.32C538.32 152.72 562.8 147.28 562.8 190.8Z" fill="#A9722A" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="502.4" y="82" width="39.2" height="21.8" rx="2" fill="#D4AF37" stroke="#141B5C" stroke-width="2" />
+<rect x="470" y="214" width="104" height="94" rx="4" fill="#FFFDF6" stroke="#141B5C" stroke-width="2" />
+<text x="522" y="250" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#141B5C" text-anchor="middle">3.0%</text>
+<text x="522" y="274" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">ABV</text>
+<text x="522" y="298" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">12 fl oz</text>
+<text x="522" y="384.1" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">LOW ALCOHOL</text>
+<text x="522" y="420" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1E2A8E" text-anchor="middle">0.6</text>
+<g id="note"><text x="320" y="463.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Bottom number: standard drinks in the bottle.</text></g>
+</svg>

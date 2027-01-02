@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 657" role="img" aria-label="Rings of harm spreading out from one over-served guest">
+<title>Rings of harm spreading out from one over-served guest</title>
+<rect width="640" height="657" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Who one over-served guest can hurt</text></g>
+<circle cx="320" cy="347" r="290" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2"/>
+<text x="320" y="97" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Family and work, next day</text>
+<circle cx="320" cy="347" r="226" fill="#D5D9F0" stroke="#1E2A8E" stroke-width="2"/>
+<text x="320" y="161" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Drivers and walkers</text>
+<circle cx="320" cy="347" r="162" fill="#FBF6E3" stroke="#1E2A8E" stroke-width="2"/>
+<text x="320" y="225" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">Guests and staff</text>
+<circle cx="320" cy="347" r="98" fill="#FBEFE8" stroke="#1E2A8E" stroke-width="2"/>
+<g id="avatar" transform="translate(276 277) scale(0.73)"><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#8796B5" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#E6BFA8" /><circle cx="41" cy="50" r="4.5" fill="#E6BFA8"/><circle cx="79" cy="50" r="4.5" fill="#E6BFA8"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#F8DFCF"/><path d="M41 52C42 62 46 74 60 74C74 74 78 62 79 52C76 57 70 56 60 56C50 56 44 57 41 52Z" fill="#A3A9B3" /><path d="M40 53C38 43 39 37 43 33C43 41 42 47 42 54ZM80 53C82 43 81 37 77 33C77 41 78 47 78 54Z" fill="#A3A9B3" /><circle cx="52" cy="48" r="2.4" fill="#3A2A24"/><circle cx="68" cy="48" r="2.4" fill="#3A2A24"/><path d="M54 62q6 4 12 0" fill="none" stroke="#F3E6DC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="320" y="383" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">The guest</text>
+<text x="320" y="405" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">falls, poisoning</text>
+<text x="320" y="477" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">fights, falls</text>
+<text x="320" y="541" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">crashes, assaults</text>
+<text x="320" y="605" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">arguments, missed shifts</text>
+</svg>

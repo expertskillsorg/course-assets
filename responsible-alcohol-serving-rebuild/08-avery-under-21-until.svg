@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Avery Dunn’s under-21 date against the practice date">
+<title>Avery Dunn’s under-21 date against the practice date</title>
+<rect width="640" height="400" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Avery Dunn’s strip, and today’s date</text></g>
+<rect x="20" y="59" width="600" height="64" rx="8" fill="#B3322A" />
+<text x="320" y="102" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">UNDER 21 UNTIL 11/02/2026</text>
+<path d="M70 229H570" fill="none" stroke="#B3322A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M570 229H620" fill="none" stroke="#3E9B6B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="99.4" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="128.8" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="158.2" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="187.6" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="217.1" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="246.5" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="275.9" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="305.3" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="334.7" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="364.1" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="393.5" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="422.9" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="452.4" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="481.8" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="511.2" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="540.6" cy="229" r="4" fill="#FFFFFF"/>
+<circle cx="70" cy="229" r="13" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="3"/>
+<circle cx="570" cy="229" r="13" fill="#3E9B6B" stroke="#FFFFFF" stroke-width="3"/>
+<text x="96" y="179.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">Today</text><text x="96" y="204.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">Oct 16</text>
+<text x="552" y="179.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#3E9B6B" text-anchor="middle">21 from</text><text x="552" y="204.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#3E9B6B" text-anchor="middle">Nov 2</text>
+<text x="320" y="270.9" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#B3322A" text-anchor="middle">17 days short</text>
+<g id="card"><rect x="20" y="295" width="600" height="85" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" /><text x="38" y="326.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Tonight: 20 years old. No.</text><text x="38" y="354.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">The strip gives the day the holder turns 21. It has not come yet.</text></g>
+</svg>

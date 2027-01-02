@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 753" role="img" aria-label="Rough chart layout with the 140 pound row traced to .09 and .14 and the 160 pound row traced to .15">
+<title>Rough chart layout with the 140 pound row traced to .09 and .14 and the 160 pound row traced to .15</title>
+<rect width="640" height="753" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">How a rough chart is laid out</text></g>
+<g id="pill"><rect x="114.8" y="56.5" width="410.5" height="33" rx="16.5" fill="#C4683A" stroke="#C4683A" stroke-width="2" /><text x="320" y="79.7" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">ROUGH GUIDE, NOT A MEASUREMENT</text></g>
+<path d="M20 143V113a10 10 0 0 1 10 -10H610a10 10 0 0 1 10 10V143Z" fill="#141B5C" />
+<text x="34" y="130" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">Women</text>
+<text x="606" y="130" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="end">number of drinks</text>
+<rect x="20" y="143" width="600" height="36" rx="0" fill="#E8EAF6" />
+<text x="34" y="168" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Weight</text>
+<text x="215" y="169" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">1</text>
+<text x="305" y="169" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">2</text>
+<text x="395" y="169" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">3</text>
+<text x="485" y="169" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">4</text>
+<text x="575" y="169" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">5</text>
+<rect x="20" y="179" width="600" height="42" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1" />
+<text x="34" y="207" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">120 lb</text>
+<rect x="20" y="221" width="600" height="42" rx="0" fill="#FBF6E3" stroke="#E5E7EB" stroke-width="1" />
+<text x="34" y="249" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">140 lb</text>
+<rect x="20" y="263" width="600" height="42" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1" />
+<text x="34" y="291" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">160 lb</text>
+<rect x="20" y="305" width="600" height="42" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1" />
+<text x="34" y="333" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">180 lb</text>
+<rect x="260" y="179" width="90" height="168" rx="0" fill="#D4AF37" fill-opacity="0.16"/>
+<rect x="350" y="179" width="90" height="168" rx="0" fill="#D4AF37" fill-opacity="0.16"/>
+<path d="M203 200h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M293 200h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M383 200h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M473 200h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M563 200h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M203 242h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="267" y="224" width="76" height="36" rx="8" fill="#FFFFFF" stroke="#B3322A" stroke-width="3" />
+<text x="305" y="249" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#B3322A" text-anchor="middle">.09</text>
+<rect x="357" y="224" width="76" height="36" rx="8" fill="#FFFFFF" stroke="#B3322A" stroke-width="3" />
+<text x="395" y="249" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#B3322A" text-anchor="middle">.14</text>
+<path d="M473 242h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M563 242h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M203 284h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M293 284h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M383 284h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M473 284h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M563 284h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M203 326h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M293 326h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M383 326h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M473 326h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M563 326h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="103" width="600" height="244" rx="10" fill="none" stroke="#141B5C" stroke-width="2" />
+<path d="M20 403V373a10 10 0 0 1 10 -10H610a10 10 0 0 1 10 10V403Z" fill="#141B5C" />
+<text x="34" y="390" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">Men</text>
+<text x="606" y="390" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="end">number of drinks</text>
+<rect x="20" y="403" width="600" height="36" rx="0" fill="#E8EAF6" />
+<text x="34" y="428" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1E2A8E" text-anchor="start">Weight</text>
+<text x="215" y="429" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">1</text>
+<text x="305" y="429" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">2</text>
+<text x="395" y="429" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">3</text>
+<text x="485" y="429" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">4</text>
+<text x="575" y="429" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">5</text>
+<rect x="20" y="439" width="600" height="42" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1" />
+<text x="34" y="467" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">120 lb</text>
+<rect x="20" y="481" width="600" height="42" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1" />
+<text x="34" y="509" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">140 lb</text>
+<rect x="20" y="523" width="600" height="42" rx="0" fill="#FBF6E3" stroke="#E5E7EB" stroke-width="1" />
+<text x="34" y="551" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">160 lb</text>
+<rect x="20" y="565" width="600" height="42" rx="0" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1" />
+<text x="34" y="593" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">180 lb</text>
+<rect x="440" y="439" width="90" height="168" rx="0" fill="#D4AF37" fill-opacity="0.16"/>
+<path d="M203 460h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M293 460h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M383 460h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M473 460h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M563 460h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M203 502h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M293 502h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M383 502h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M473 502h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M563 502h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M203 544h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M293 544h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M383 544h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="447" y="526" width="76" height="36" rx="8" fill="#FFFFFF" stroke="#B3322A" stroke-width="3" />
+<text x="485" y="551" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#B3322A" text-anchor="middle">.15</text>
+<path d="M563 544h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M203 586h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M293 586h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M383 586h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M473 586h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M563 586h24" fill="none" stroke="#C5CBD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="363" width="600" height="244" rx="10" fill="none" stroke="#141B5C" stroke-width="2" />
+<g id="card"><rect x="20" y="623" width="600" height="53" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="654.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Take off .01 for each 40 minutes of drinking time</text></g>
+<g id="note"><text x="320" y="702.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Three example figures from the California agency’s chart (source:</text><text x="320" y="725.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">California Highway Patrol). Gray dashes: figures left out here.</text></g>
+</svg>

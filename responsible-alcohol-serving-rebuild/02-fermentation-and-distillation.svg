@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 556" role="img" aria-label="Two process strips: fermentation in three steps and distillation in three steps">
+<title>Two process strips: fermentation in three steps and distillation in three steps</title>
+<rect width="640" height="556" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Fermentation makes alcohol. Distillation</text><text x="320" y="68.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">concentrates it.</text></g>
+<rect x="20" y="88" width="600" height="216" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" />
+<text x="38" y="118" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Fermentation</text>
+<g id="cap"><text x="120" y="263.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Sugary liquid from</text><text x="120" y="286.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">grain or grapes</text></g>
+<g id="cap"><text x="320" y="263.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Yeast turns the sugar</text><text x="320" y="286.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">into alcohol</text></g>
+<g id="cap"><text x="520" y="263.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Beer or wine</text></g>
+<path d="M185 184L234.2 184" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M247 184L234.2 191.7L234.2 176.3Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M385 184L434.2 184" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M447 184L434.2 191.7L434.2 176.3Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M76 136V220Q76 232 90 232H150Q164 232 164 220V136" fill="#FFFFFF" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="77.5" y="164" width="85" height="54" rx="0" fill="#E6CE8C" />
+<path d="M77.5 216Q77.5 230.5 90 230.5H150Q162.5 230.5 162.5 216Z" fill="#E6CE8C" />
+<rect x="90" y="182" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#374151" stroke-width="1.2" />
+<rect x="106" y="198" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#374151" stroke-width="1.2" />
+<rect x="122" y="180" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#374151" stroke-width="1.2" />
+<rect x="138" y="196" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#374151" stroke-width="1.2" />
+<rect x="96" y="212" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#374151" stroke-width="1.2" />
+<rect x="130" y="214" width="8" height="8" rx="1" fill="#FFFFFF" stroke="#374151" stroke-width="1.2" />
+<path d="M276 136V220Q276 232 290 232H350Q364 232 364 220V136" fill="#FFFFFF" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="277.5" y="164" width="85" height="54" rx="0" fill="#DDB45A" />
+<path d="M277.5 216Q277.5 230.5 290 230.5H350Q362.5 230.5 362.5 216Z" fill="#DDB45A" />
+<circle cx="296" cy="198" r="5" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<circle cx="312" cy="180" r="5" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<circle cx="330" cy="206" r="5" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<circle cx="344" cy="186" r="5" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<circle cx="318" cy="154" r="5" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<circle cx="338" cy="146" r="5" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<circle cx="300" cy="142" r="5" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<g id="glass-pint"><path d="M467.6 149L475 227.1L505 227.1L512.4 149Z" fill="#F8FBFE" /><path d="M468.1 153.8L475 227.1L505 227.1L511.9 153.8Z" fill="#E9B949" /><path d="M467.6 149L475 227.1L505 227.1L512.4 149" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="475" y="227.1" width="29.9" height="4.9" rx="3" fill="#E3E9F2" stroke="#374151" stroke-width="2.5" /></g>
+<g id="glass-wine"><path d="M537.2 132.9L536.7 135.2L536 137.5L535.2 139.8L534.3 142L533.6 144.3L532.9 147.8L532.1 151.2L531.4 154.6L530.8 158L530.5 161.5L530.3 163.7L530.3 166L530.6 168.3L531 170.6L531.9 172.9L533.1 175.3L534.7 177.7L536.6 180.2L538.6 182.6L540.7 185L543.1 186L545.9 187L548.7 188L551.2 189L552.9 190L557.1 190L558.8 189L561.3 188L564.1 187L566.9 186L569.3 185L571.4 182.6L573.4 180.2L575.3 177.7L576.9 175.3L578.1 172.9L579 170.6L579.4 168.3L579.7 166L579.7 163.7L579.5 161.5L579.2 158L578.6 154.6L577.9 151.2L577.1 147.8L576.4 144.3L575.7 142L574.8 139.8L574 137.5L573.3 135.2L572.8 132.9Z" fill="#F8FBFE" /><path d="M530.5 167.7L530.6 168.3L531 170.6L531.9 172.9L533.1 175.3L534.7 177.7L536.6 180.2L538.6 182.6L540.7 185L543.1 186L545.9 187L548.7 188L551.2 189L552.9 190L557.1 190L558.8 189L561.3 188L564.1 187L566.9 186L569.3 185L571.4 182.6L573.4 180.2L575.3 177.7L576.9 175.3L578.1 172.9L579 170.6L579.4 168.3L579.5 167.7Z" fill="#8E2740" /><path d="M537.2 132.9L536.7 135.2L536 137.5L535.2 139.8L534.3 142L533.6 144.3L532.9 147.8L532.1 151.2L531.4 154.6L530.8 158L530.5 161.5L530.3 163.7L530.3 166L530.6 168.3L531 170.6L531.9 172.9L533.1 175.3L534.7 177.7L536.6 180.2L538.6 182.6L540.7 185L543.1 186L545.9 187L548.7 188L551.2 189L552.9 190L557.1 190L558.8 189L561.3 188L564.1 187L566.9 186L569.3 185L571.4 182.6L573.4 180.2L575.3 177.7L576.9 175.3L578.1 172.9L579 170.6L579.4 168.3L579.7 166L579.7 163.7L579.5 161.5L579.2 158L578.6 154.6L577.9 151.2L577.1 147.8L576.4 144.3L575.7 142L574.8 139.8L574 137.5L573.3 135.2L572.8 132.9" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M555 190V229" fill="none" stroke="#374151" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><path d="M536.1 230H573.9" fill="none" stroke="#374151" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="20" y="320" width="600" height="216" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" />
+<text x="38" y="350" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="start">Distillation</text>
+<g id="cap"><text x="120" y="495.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Heat it: the alcohol</text><text x="120" y="518.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">rises first as vapor</text></g>
+<g id="cap"><text x="320" y="495.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Cool the vapor back</text><text x="320" y="518.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">into liquid</text></g>
+<g id="cap"><text x="520" y="495.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Spirits, far stronger</text></g>
+<path d="M185 416L234.2 416" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M247 416L234.2 423.7L234.2 408.3Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M385 416L434.2 416" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M447 416L434.2 423.7L434.2 408.3Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="120" cy="418" r="38" fill="#C98B54" stroke="#374151" stroke-width="2"/>
+<path d="M104 384L112 364H128L136 384Z" fill="#C98B54" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 476q-9 -9 0 -18q9 9 0 18Z" fill="#C4683A" stroke="#C4683A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M120 476q-9 -9 0 -18q9 9 0 18Z" fill="#C4683A" stroke="#C4683A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M140 476q-9 -9 0 -18q9 9 0 18Z" fill="#C4683A" stroke="#C4683A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M264 370H300C316 370 316 388 332 388H350C366 388 366 406 350 406H318C302 406 302 424 318 424H352V440" fill="none" stroke="#1E2A8E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M352 448q-5 7 0 9q5 -2 0 -9Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M352 462q-5 7 0 9q5 -2 0 -9Z" fill="#1E2A8E" stroke="#1E2A8E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<g id="bottle"><path d="M503.2 464V395.156Q503.2 388.35200000000003 514.225 383.81600000000003V356.6H525.775V383.81600000000003Q536.8 388.35200000000003 536.8 395.156V464Q536.8 470 530.8 470H509.2Q503.2 470 503.2 464Z" fill="#DDE9F0" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="512.2" y="354.6" width="15.6" height="11.6" rx="2" fill="#141B5C" /><rect x="506.2" y="407.1" width="27.6" height="46.4" rx="3" fill="#FFFDF6" stroke="#D4AF37" stroke-width="1.5" /><text x="520" y="435.7" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#141B5C" text-anchor="middle">40%</text></g>
+</svg>

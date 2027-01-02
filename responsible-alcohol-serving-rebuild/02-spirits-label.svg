@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 556" role="img" aria-label="A vodka label with the type, ABV, proof and bottle size numbered">
+<title>A vodka label with the type, ABV, proof and bottle size numbered</title>
+<rect width="640" height="556" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Reading a spirits label</text></g>
+<path d="M215 60V98Q215 112 190 124Q130 150 130 190V520Q130 536 146 536H344Q360 536 360 520V190Q360 150 300 124Q275 112 275 98V60Z" fill="#DDE9F0" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="211" y="48" width="68" height="28" rx="4" fill="#141B5C" />
+<rect x="140" y="210" width="210" height="270" rx="6" fill="#FFFDF6" stroke="#D4AF37" stroke-width="3" />
+<text x="245" y="258" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#141B5C" text-anchor="middle">HOUSE</text>
+<text x="245" y="292" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#141B5C" text-anchor="middle">VODKA</text>
+<path d="M165 314H325" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="245" y="352" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#B3322A" text-anchor="middle">40% ALC/VOL</text>
+<text x="245" y="388" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#B3322A" text-anchor="middle">80 PROOF</text>
+<path d="M165 410H325" fill="none" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="245" y="448" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">750 ML</text>
+<path d="M306 275L388 250" fill="none" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="404" cy="250" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="404" y="257" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="430" y="254.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Type of drink</text>
+<path d="M326 345L388 326" fill="none" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="404" cy="326" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="404" y="333" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="430" y="318.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">ABV: the number</text><text x="430" y="342.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">you count with</text>
+<path d="M326 380L388 394" fill="none" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="404" cy="394" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="404" y="401" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="430" y="386.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Proof: twice the</text><text x="430" y="410.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">ABV</text>
+<path d="M292 441L388 460" fill="none" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="404" cy="460" r="17" fill="#1E2A8E" stroke="#FFFFFF" stroke-width="2"/><text x="404" y="467" font-family="Arial, sans-serif" font-size="19.549999999999997" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="430" y="452.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">Size of the whole</text><text x="430" y="476.3" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="start">bottle</text>
+</svg>

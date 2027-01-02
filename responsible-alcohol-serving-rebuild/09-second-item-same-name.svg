@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 537" role="img" aria-label="Two pairs of cards: one with matching names, one without">
+<title>Two pairs of cards: one with matching names, one without</title>
+<rect width="640" height="537" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Does the second item carry the same name?</text></g>
+<rect x="20" y="59" width="600" height="222" rx="14" fill="#F5F7FC" stroke="#3E9B6B" stroke-width="2.5" />
+<rect x="36" y="77" width="210" height="130" rx="12" fill="#F4F8F4" stroke="#141B5C" stroke-width="2.5" />
+<path d="M37 104V88a10 10 0 0 1 10 -10H235a10 10 0 0 1 10 10V104Z" fill="#3E9B6B" />
+<text x="48" y="97" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start">WEXMOOR</text>
+<g><rect x="48" y="115" width="62" height="80" rx="4" fill="#DCE6F0" stroke="#C5CBD8" stroke-width="1.5" /><svg x="48" y="115" width="62" height="80" viewBox="18 8 84 108.38709677419355"><g id="avatar" transform="translate(0 0) scale(1)"><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#8FA3B8" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#B47C4E" /><circle cx="41" cy="50" r="4.5" fill="#B47C4E"/><circle cx="79" cy="50" r="4.5" fill="#B47C4E"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#CF9A6C"/><path d="M40 49C36 27 48 17 62 18C78 18 84 32 80 49C79 42 76 37 71 35C61 39 50 37 45 38C42 41 41 45 40 49Z" fill="#5A3A28" /><circle cx="52" cy="48" r="2.4" fill="#3A2A24"/><circle cx="68" cy="48" r="2.4" fill="#3A2A24"/><path d="M54 60q6 5 12 0" fill="none" stroke="#3A2A24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g></svg></g>
+<text x="122" y="131" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1E2A8E" text-anchor="start">NAME</text>
+<text x="122" y="155" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">SAMPLE</text>
+<text x="122" y="177" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">PAT</text>
+<rect x="394" y="77" width="210" height="130" rx="12" fill="#3C4A7A" stroke="#141B5C" stroke-width="2" />
+<rect x="410" y="117" width="34" height="26" rx="4" fill="#D4AF37" />
+<text x="410" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start">BANK CARD, SAMPLE</text>
+<text x="410" y="189" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">PAT SAMPLE</text>
+<text x="410" y="167" font-family="Arial, sans-serif" font-size="16" fill="#D5DBF0" text-anchor="start">0000 0000 0000</text>
+<circle cx="320" cy="139" r="20.9" fill="#3E9B6B"/><path d="M310.5 139.95l6.84 7.22l12.54 -14.44" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="36" y="236.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Same name. It supports the license. Age still comes from the license</text><text x="36" y="259.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">alone.</text>
+<rect x="20" y="295" width="600" height="222" rx="14" fill="#F5F7FC" stroke="#B3322A" stroke-width="2.5" />
+<rect x="36" y="313" width="210" height="130" rx="12" fill="#F4F8F4" stroke="#141B5C" stroke-width="2.5" />
+<path d="M37 340V324a10 10 0 0 1 10 -10H235a10 10 0 0 1 10 10V340Z" fill="#3E9B6B" />
+<text x="48" y="333" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start">WEXMOOR</text>
+<g><rect x="48" y="351" width="62" height="80" rx="4" fill="#DCE6F0" stroke="#C5CBD8" stroke-width="1.5" /><svg x="48" y="351" width="62" height="80" viewBox="18 8 84 108.38709677419355"><g id="avatar" transform="translate(0 0) scale(1)"><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#8D9199" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#D3A077" /><circle cx="41" cy="50" r="4.5" fill="#D3A077"/><circle cx="79" cy="50" r="4.5" fill="#D3A077"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#EABF9B"/><path d="M41 52C42 62 46 74 60 74C74 74 78 62 79 52C76 57 70 56 60 56C50 56 44 57 41 52Z" fill="#1F1A1D" /><path d="M40 49C36 27 48 17 62 18C78 18 84 32 80 49C79 42 76 37 71 35C61 39 50 37 45 38C42 41 41 45 40 49Z" fill="#1F1A1D" /><circle cx="52" cy="48" r="2.4" fill="#3A2A24"/><circle cx="68" cy="48" r="2.4" fill="#3A2A24"/><path d="M54 62q6 4 12 0" fill="none" stroke="#F3E6DC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></g></svg></g>
+<text x="122" y="367" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1E2A8E" text-anchor="start">NAME</text>
+<text x="122" y="391" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">VANCE</text>
+<text x="122" y="413" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">ADAM REID</text>
+<rect x="394" y="313" width="210" height="130" rx="12" fill="#3C4A7A" stroke="#141B5C" stroke-width="2" />
+<rect x="410" y="353" width="34" height="26" rx="4" fill="#D4AF37" />
+<text x="410" y="341" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start">BANK CARD, SAMPLE</text>
+<text x="410" y="425" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">LEO VANCE</text>
+<text x="410" y="403" font-family="Arial, sans-serif" font-size="16" fill="#D5DBF0" text-anchor="start">0000 0000 0000</text>
+<circle cx="320" cy="375" r="20.9" fill="#B3322A"/><path d="M312.4 367.4l15.2 15.2M327.6 367.4l-15.2 15.2" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="36" y="472.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Different first name. Together with the face, that settles it: do not</text><text x="36" y="495.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">accept.</text>
+<g id="b"></g>
+</svg>

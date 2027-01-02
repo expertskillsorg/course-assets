@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 505" role="img" aria-label="Two dates read month first and day first">
+<title>Two dates read month first and day first</title>
+<rect width="640" height="505" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Same digits, two birthdays</text></g>
+<rect x="20" y="59" width="600" height="206" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="320" y="105" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#111827" text-anchor="middle">03 04 1998</text>
+<rect x="36" y="123" width="274" height="96" rx="10" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" />
+<text x="173" y="149" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Read month first</text>
+<text x="173" y="179" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">March 4, 1998</text>
+<text x="173" y="205" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Age 28 today</text>
+<rect x="330" y="123" width="274" height="96" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" />
+<text x="467" y="149" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Read day first</text>
+<text x="467" y="179" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">April 3, 1998</text>
+<text x="467" y="205" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Age 28 today</text>
+<text x="320" y="248.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#3E9B6B" text-anchor="middle">Ingrid’s passport. 21 or over either way.</text>
+<rect x="20" y="279" width="600" height="206" rx="14" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="320" y="325" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#111827" text-anchor="middle">10 11 2005</text>
+<rect x="36" y="343" width="274" height="96" rx="10" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" />
+<text x="173" y="369" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Read month first</text>
+<text x="173" y="399" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">October 11, 2005</text>
+<text x="173" y="425" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Age 21 today</text>
+<rect x="330" y="343" width="274" height="96" rx="10" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" />
+<text x="467" y="369" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Read day first</text>
+<text x="467" y="399" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">November 10, 2005</text>
+<text x="467" y="425" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">Age 20 today</text>
+<text x="320" y="468.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#B3322A" text-anchor="middle">The order decides it. Settle the order before you answer.</text>
+<g id="b"></g>
+</svg>

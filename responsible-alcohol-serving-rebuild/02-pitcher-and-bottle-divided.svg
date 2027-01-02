@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 516" role="img" aria-label="A lager pitcher and a wine bottle each divided into five numbered standard drinks">
+<title>A lager pitcher and a wine bottle each divided into five numbered standard drinks</title>
+<rect width="640" height="516" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">A pitcher and a bottle, cut into standard drinks</text></g>
+<g id="box"><rect x="20" y="58" width="310" height="440" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" /></g>
+<g id="box"><rect x="344" y="58" width="276" height="440" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" /></g>
+<g id="glass-pitcher"><path d="M220.8 160.1c48 0 48 146.4 0 146.4" fill="none" stroke="#C5CBD8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><path d="M85 112.1L75.5 219.9L86.6 378.4L213.4 378.4L224.5 219.9L215 112.1Z" fill="#F8FBFE" /><path d="M82 146.2L75.5 219.9L86.6 378.4L213.4 378.4L224.5 219.9L218 146.2Z" fill="#E9B949" /><path d="M85 112.1L75.5 219.9L86.6 378.4L213.4 378.4L224.5 219.9L215 112.1" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="86.6" y="378.4" width="126.8" height="9.6" rx="3" fill="#E3E9F2" stroke="#374151" stroke-width="2.5" /><path d="M82.9 325.4H217.1" fill="none" stroke="#B3322A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/><path d="M79.5 277.6H220.5" fill="none" stroke="#B3322A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/><path d="M76.5 234H223.5" fill="none" stroke="#B3322A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/><path d="M77.9 192.2H222.1" fill="none" stroke="#B3322A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/><path d="M82 146.2H218" fill="none" stroke="#B3322A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/></g>
+<text x="150" y="359.9" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#141B5C" text-anchor="middle">1</text>
+<text x="150" y="309.5" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#141B5C" text-anchor="middle">2</text>
+<text x="150" y="263.8" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#141B5C" text-anchor="middle">3</text>
+<text x="150" y="221.1" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#141B5C" text-anchor="middle">4</text>
+<text x="150" y="177.2" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#141B5C" text-anchor="middle">5</text>
+<g id="cap"><text x="175" y="421.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Pitcher of Heron Lager</text><text x="175" y="442.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">60 oz = five pours of 12 oz</text><text x="175" y="467.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">5.0 standard drinks</text></g>
+<g id="bottle"><path d="M441.5 382V201.70000000000002Q441.5 170.02900000000002 467.15 148.91500000000002V77.5H496.85V148.91500000000002Q522.5 170.02900000000002 522.5 201.70000000000002V382Q522.5 388 516.5 388H447.5Q441.5 388 441.5 382Z" fill="#F8FBFE" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><rect x="465.1" y="75.5" width="33.7" height="29.7" rx="2" fill="#141B5C" /></g>
+<rect x="443.5" y="339.1" width="77" height="44.9" rx="3" fill="#8E2740" />
+<path d="M443.5 339.10843373493975H520.5" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="482" y="369.6" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<rect x="443.5" y="294.2" width="77" height="44.9" rx="0" fill="#8E2740" />
+<path d="M443.5 294.2168674698795H520.5" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="482" y="324.7" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<rect x="443.5" y="249.3" width="77" height="44.9" rx="0" fill="#8E2740" />
+<path d="M443.5 249.3253012048193H520.5" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="482" y="279.8" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<rect x="443.5" y="204.4" width="77" height="44.9" rx="0" fill="#8E2740" />
+<path d="M443.5 204.43373493975906H520.5" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="482" y="234.9" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<path d="M443.5 204.43373493975906Q447.5 180.43373493975906 469 158.43373493975906H495Q516.5 180.43373493975906 520.5 204.43373493975906Z" fill="#8E2740" />
+<text x="482" y="194.4" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<g id="cap"><text x="482" y="421.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Bottle of house wine</text><text x="482" y="442.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">750 ml = five 5 oz glasses</text><text x="482" y="467.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1E2A8E" text-anchor="middle">5 standard drinks</text></g>
+</svg>

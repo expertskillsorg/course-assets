@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 745" role="img" aria-label="Two step charts of the same two hours reaching 7.2 and 3.8 standard drinks">
+<title>Two step charts of the same two hours reaching 7.2 and 3.8 standard drinks</title>
+<rect width="640" height="745" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The same two hours, two paces</text></g>
+<text x="70" y="88" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Nobody paces it: four large wines</text>
+<path d="M70 330H588.75" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="336" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="end">0</text>
+<path d="M70 278H588.75" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="284" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="end">2</text>
+<path d="M70 226H588.75" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="232" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="end">4</text>
+<path d="M70 174H588.75" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="180" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="end">6</text>
+<path d="M70 122H588.75" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="128" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="end">8</text>
+<rect x="70" y="283.2" width="124.5" height="46.8" rx="0" fill="#FBEFE8" />
+<text x="78" y="307.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">1.8</text>
+<rect x="194.5" y="236.4" width="124.5" height="93.6" rx="0" fill="#FBEFE8" />
+<text x="202.5" y="260.4" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">3.6</text>
+<rect x="319" y="189.6" width="124.5" height="140.4" rx="0" fill="#FBEFE8" />
+<text x="327" y="213.6" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">5.4</text>
+<rect x="443.5" y="142.8" width="145.2" height="187.2" rx="0" fill="#FBEFE8" />
+<text x="451.5" y="166.8" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">7.2</text>
+<path d="M70 330V283.2H194.5V236.39999999999998H319V189.6H443.50000000000006V142.79999999999998H588.75" fill="none" stroke="#C4683A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70 330H588.75" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70 226H588.75" fill="none" stroke="#B3322A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<path d="M70 330v8" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="357" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">7:00</text>
+<path d="M319 330v8" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="319" y="357" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">8:00</text>
+<path d="M568 330v8" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="568" y="357" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">9:00 pm</text>
+<text x="70" y="418" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Paced: one large wine, two 5 oz wines</text>
+<path d="M70 660H588.75" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="666" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="end">0</text>
+<path d="M70 608H588.75" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="614" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="end">2</text>
+<path d="M70 556H588.75" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="562" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="end">4</text>
+<path d="M70 504H588.75" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="510" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="end">6</text>
+<path d="M70 452H588.75" fill="none" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="58" y="458" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="end">8</text>
+<rect x="70" y="613.2" width="207.5" height="46.8" rx="0" fill="#EAF5EF" />
+<text x="78" y="637.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">1.8</text>
+<rect x="277.5" y="587.2" width="207.5" height="72.8" rx="0" fill="#EAF5EF" />
+<text x="285.5" y="611.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">2.8</text>
+<rect x="485" y="561.2" width="103.7" height="98.8" rx="0" fill="#EAF5EF" />
+<text x="493" y="585.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">3.8</text>
+<path d="M70 660V613.2H277.5V587.2H485.00000000000006V561.2H588.75" fill="none" stroke="#3E9B6B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70 660H588.75" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70 556H588.75" fill="none" stroke="#B3322A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<path d="M70 660v8" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="70" y="687" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">7:00</text>
+<path d="M319 660v8" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="319" y="687" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">8:00</text>
+<path d="M568 660v8" fill="none" stroke="#141B5C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="568" y="687" font-family="Arial, sans-serif" font-size="17" fill="#111827" text-anchor="middle">9:00 pm</text>
+<text x="588.8" y="218" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#B3322A" text-anchor="end">house cue, about 4</text>
+<g id="note"><text x="320" y="717.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Running count in standard drinks, as served.</text></g>
+</svg>

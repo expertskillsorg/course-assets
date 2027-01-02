@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 577" role="img" aria-label="Three wheels standing for breathing: one brake from alcohol, one from an opioid, then both brakes at once">
+<title>Three wheels standing for breathing: one brake from alcohol, one from an opioid, then both brakes at once</title>
+<rect width="640" height="577" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Two brakes on breathing at once</text></g>
+<rect x="20" y="61" width="192" height="312" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="116" y="95" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Alcohol alone</text>
+<circle cx="116" cy="203" r="52" fill="#FFFFFF" stroke="#141B5C" stroke-width="8"/>
+<path d="M116 203L163.0 203.0" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M116 203L139.5 243.7" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M116 203L92.5 243.7" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M116 203L69.0 203.0" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M116 203L92.5 162.3" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M116 203L139.5 162.3" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="116" cy="203" r="8" fill="#141B5C"/>
+<rect x="27" y="171" width="30" height="64" rx="6" fill="#D4AF37" stroke="#111827" stroke-width="2" />
+<path d="M83.0 145.6A66 66 0 0 1 149.0 145.6" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M78.5 137.8A75 75 0 0 1 153.5 137.8" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="116" y="311.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">One brake on</text><text x="116" y="336.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">breathing</text>
+<rect x="224" y="61" width="192" height="312" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="320" y="95" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Opioid alone</text>
+<circle cx="320" cy="203" r="52" fill="#FFFFFF" stroke="#141B5C" stroke-width="8"/>
+<path d="M320 203L367.0 203.0" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 203L343.5 243.7" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 203L296.5 243.7" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 203L273.0 203.0" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 203L296.5 162.3" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 203L343.5 162.3" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="320" cy="203" r="8" fill="#141B5C"/>
+<rect x="379" y="171" width="30" height="64" rx="6" fill="#C4683A" stroke="#111827" stroke-width="2" />
+<path d="M287.0 145.6A66 66 0 0 1 353.0 145.6" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M282.5 137.8A75 75 0 0 1 357.5 137.8" fill="none" stroke="#1E2A8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="320" y="311.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">One brake on</text><text x="320" y="336.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">breathing</text>
+<rect x="428" y="61" width="192" height="312" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="3" />
+<text x="524" y="95" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Both together</text>
+<circle cx="524" cy="203" r="52" fill="#FFFFFF" stroke="#141B5C" stroke-width="8"/>
+<path d="M524 203L571.0 203.0" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M524 203L547.5 243.7" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M524 203L500.5 243.7" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M524 203L477.0 203.0" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M524 203L500.5 162.3" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M524 203L547.5 162.3" fill="none" stroke="#C5CBD8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="524" cy="203" r="8" fill="#141B5C"/>
+<rect x="435" y="171" width="30" height="64" rx="6" fill="#D4AF37" stroke="#111827" stroke-width="2" />
+<rect x="583" y="171" width="30" height="64" rx="6" fill="#C4683A" stroke="#111827" stroke-width="2" />
+<text x="524" y="311.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#B3322A" text-anchor="middle">Both brakes on:</text><text x="524" y="336.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#B3322A" text-anchor="middle">very dangerous</text>
+<rect x="40" y="397" width="22" height="34" rx="5" fill="#D4AF37" stroke="#111827" stroke-width="2" />
+<text x="74" y="421" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">alcohol</text>
+<rect x="190" y="397" width="22" height="34" rx="5" fill="#C4683A" stroke="#111827" stroke-width="2" />
+<text x="224" y="421" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">opioid</text>
+<circle cx="360" cy="414" r="14" fill="#FFFFFF" stroke="#141B5C" stroke-width="5"/>
+<text x="386" y="421" font-family="Arial, sans-serif" font-size="20" fill="#111827" text-anchor="start">the drive to breathe</text>
+<g id="card"><rect x="20" y="449" width="600" height="108" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" /><text x="38" y="480.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Each one slows the part of the brain that controls breathing</text><text x="38" y="508.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Alcohol with sleep or anxiety medicines also raises the risk of</text><text x="38" y="531.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">overdose.</text></g>
+</svg>

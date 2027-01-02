@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 568" role="img" aria-label="Typical alcohol by volume of five drink types as rising steps">
+<title>Typical alcohol by volume of five drink types as rising steps</title>
+<rect width="640" height="568" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Typical strength, from beer to spirits</text></g>
+<rect x="34" y="397" width="108" height="43" rx="6" fill="#E9B949" stroke="#141B5C" stroke-width="2" />
+<text x="88" y="385" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">about 5%</text>
+<text x="88" y="460.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Regular</text><text x="88" y="484.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">beer</text>
+<rect x="150" y="336.8" width="108" height="103.2" rx="6" fill="#8E2740" stroke="#141B5C" stroke-width="2" />
+<text x="204" y="324.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">about 12%</text>
+<text x="204" y="472.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Table wine</text>
+<rect x="266" y="293.8" width="108" height="146.2" rx="6" fill="#B0572F" stroke="#141B5C" stroke-width="2" />
+<text x="320" y="281.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">about 17%</text>
+<text x="320" y="460.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Fortified</text><text x="320" y="484.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">wine</text>
+<rect x="382" y="233.6" width="108" height="206.4" rx="6" fill="#D9743A" stroke="#141B5C" stroke-width="2" />
+<text x="436" y="221.6" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">about 24%</text>
+<text x="436" y="472.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Liqueur</text>
+<rect x="498" y="96" width="108" height="344" rx="6" fill="#C07F34" stroke="#141B5C" stroke-width="2" />
+<text x="552" y="84" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#141B5C" text-anchor="middle">about 40%</text>
+<text x="552" y="472.8" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Spirits</text>
+<path d="M20 440H620" fill="none" stroke="#141B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<g id="note"><text x="320" y="517.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Share of the liquid that is pure alcohol (ABV). Any one bottle can be</text><text x="320" y="540.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">weaker or stronger than its type.</text></g>
+</svg>

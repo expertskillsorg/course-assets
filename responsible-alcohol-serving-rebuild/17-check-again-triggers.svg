@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 775" role="img" aria-label="Six triggers that mean check your state’s rule again: new job, new role, new state, renewal date, new policy or insurer, and one year">
+<title>Six triggers that mean check your state’s rule again: new job, new role, new state, renewal date, new policy or insurer, and one year</title>
+<rect width="640" height="775" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Check again when...</text></g>
+<rect x="20" y="59" width="600" height="104" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5" />
+<rect x="21.5" y="60.5" width="178" height="101" rx="11" fill="#F5F7FC" />
+<rect x="75" y="93" width="68" height="44" rx="6" fill="#B48F5A" stroke="#111827" stroke-width="2" /><path d="M96 93v-10h26v10" fill="none" stroke="#111827" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M75 113h68" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="214" y="97.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">New job</text>
+<text x="214" y="129" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Ask what this employer and its insurer require.</text>
+<rect x="20" y="175" width="600" height="110" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5" />
+<rect x="21.5" y="176.5" width="178" height="107" rx="11" fill="#F5F7FC" />
+<g id="jigger"><path d="M88.6 194L103 233.6H115L129.4 194Z" fill="#DDE3EC" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M93.4 266L103 233.6H115L124.6 266Z" fill="#C9D1DE" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="214" y="205.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">New role</text>
+<text x="214" y="236.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Bartender and manager may have their own</text><text x="214" y="259.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">rule and age.</text>
+<rect x="20" y="297" width="600" height="104" rx="12" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5" />
+<rect x="21.5" y="298.5" width="178" height="101" rx="11" fill="#F5F7FC" />
+<path d="M49 375V335l20 -12l20 12V375Z" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M129 375V335l20 -12l20 12V375Z" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M95 355L111.8 355" fill="none" stroke="#C4683A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M123 355L111.8 361.7L111.8 348.3Z" fill="#C4683A" stroke="#C4683A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="214" y="335.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">New state</text>
+<text x="214" y="367" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Start all six questions again.</text>
+<rect x="20" y="413" width="600" height="110" rx="12" fill="#FFFFFF" stroke="#B3322A" stroke-width="2.5" />
+<rect x="21.5" y="414.5" width="178" height="107" rx="11" fill="#FAEAE8" />
+<rect x="63" y="440" width="92" height="56" rx="7" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5" /><rect x="71" y="450" width="24" height="30" rx="3" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="1.5" /><path d="M103 456h42M103 468h30" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="147" y="489" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#B3322A" text-anchor="end">date</text>
+<text x="214" y="443.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Renewal date</text>
+<text x="214" y="474.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Your permit or card runs out on a day. Know the</text><text x="214" y="497.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">day.</text>
+<rect x="20" y="535" width="600" height="104" rx="12" fill="#FFFFFF" stroke="#D4AF37" stroke-width="2.5" />
+<rect x="21.5" y="536.5" width="178" height="101" rx="11" fill="#FBF6E3" />
+<rect x="83" y="553" width="52" height="68" rx="4" fill="#FFFDF6" stroke="#D4AF37" stroke-width="2.5" /><path d="M93 569h32M93 581h32M93 593h20" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="214" y="573.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">New policy or new insurer</text>
+<text x="214" y="605" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Your employer’s half of the card may change.</text>
+<rect x="20" y="651" width="600" height="104" rx="12" fill="#FFFFFF" stroke="#3E9B6B" stroke-width="2.5" />
+<rect x="21.5" y="652.5" width="178" height="101" rx="11" fill="#EAF5EF" />
+<rect x="77" y="675" width="64" height="58" rx="6" fill="#FFFFFF" stroke="#1E2A8E" stroke-width="2.5" /><path d="M77 693V681a6 6 0 0 1 6 -6H135a6 6 0 0 1 6 6V693Z" fill="#1E2A8E" /><text x="109" y="723" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#141B5C" text-anchor="middle">1 year</text>
+<text x="214" y="689.7" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">One year gone by</text>
+<text x="214" y="721" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Rules change, even when you do not.</text>
+
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 734" role="img" aria-label="green, yellow and red guide with what you see and what you do">
+<title>green, yellow and red guide with what you see and what you do</title>
+<rect width="640" height="734" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">The traffic-light guide: what you see, what you do</text></g>
+<g id="note"><text x="320" y="64.5" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#374151" text-anchor="middle">This course’s teaching aid. Not an official scale.</text></g>
+<rect x="20" y="84" width="600" height="202" rx="14" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="3" />
+<rect x="36" y="98" width="112" height="174" rx="20" fill="#111827" />
+<circle cx="92" cy="139" r="20" fill="#374151"/>
+<circle cx="92" cy="185" r="20" fill="#374151"/>
+<circle cx="92" cy="231" r="20" fill="#3E9B6B"/>
+<text x="168" y="116" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#141B5C" text-anchor="start">Green</text>
+<text x="168" y="142" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#374151" text-anchor="start">You see or hear</text>
+<text x="168" y="164.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">No signs, or one that fits this guest’s normal</text><text x="168" y="188.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">manner.</text>
+<text x="168" y="218" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#374151" text-anchor="start">You do</text>
+<text x="168" y="240.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Serve, count and pace as usual. Look again at</text><text x="168" y="264.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">the next order.</text>
+<rect x="20" y="298" width="600" height="202" rx="14" fill="#FBF6E3" stroke="#D4AF37" stroke-width="3" />
+<rect x="36" y="312" width="112" height="174" rx="20" fill="#111827" />
+<circle cx="92" cy="353" r="20" fill="#374151"/>
+<circle cx="92" cy="399" r="20" fill="#D4AF37"/>
+<circle cx="92" cy="445" r="20" fill="#374151"/>
+<text x="168" y="330" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#141B5C" text-anchor="start">Yellow</text>
+<text x="168" y="356" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#374151" text-anchor="start">You see or hear</text>
+<text x="168" y="378.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Inhibition or judgment signs are starting, or the</text><text x="168" y="402.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">count is climbing fast.</text>
+<text x="168" y="432" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#374151" text-anchor="start">You do</text>
+<text x="168" y="454.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Slow down: water, food, a longer gap, a smaller</text><text x="168" y="478.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">serve. Talk to the guest. Tell the team.</text>
+<rect x="20" y="512" width="600" height="202" rx="14" fill="#FAEAE8" stroke="#B3322A" stroke-width="3" />
+<rect x="36" y="526" width="112" height="174" rx="20" fill="#111827" />
+<circle cx="92" cy="567" r="20" fill="#B3322A"/>
+<circle cx="92" cy="613" r="20" fill="#374151"/>
+<circle cx="92" cy="659" r="20" fill="#374151"/>
+<text x="168" y="544" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#141B5C" text-anchor="start">Red</text>
+<text x="168" y="570" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#374151" text-anchor="start">You see or hear</text>
+<text x="168" y="592.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Several signs together, new slurring or</text><text x="168" y="616.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">unsteadiness, or a sudden change.</text>
+<text x="168" y="646" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#374151" text-anchor="start">You do</text>
+<text x="168" y="668.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">Stop alcohol now. Tell the manager. Keep the</text><text x="168" y="692.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="start">guest safe and arrange the way home.</text>
+</svg>

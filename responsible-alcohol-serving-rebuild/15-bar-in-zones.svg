@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 715" role="img" aria-label="The 14 bar seats split into a far end of 3, a middle of 4 and a door end of 7, with who watches each">
+<title>The 14 bar seats split into a far end of 3, a middle of 4 and a door end of 7, with who watches each</title>
+<rect width="640" height="715" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Fourteen seats, three zones</text></g>
+<rect x="20" y="59" width="150" height="318" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" />
+<text x="95" y="87" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Far end</text>
+<text x="95" y="111" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">3 seats</text>
+<rect x="174" y="59" width="180" height="318" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" />
+<text x="264" y="87" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Middle</text>
+<text x="264" y="111" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">4 seats</text>
+<rect x="358" y="59" width="262" height="318" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" />
+<text x="489" y="87" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="middle">Door end</text>
+<text x="489" y="111" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="middle">7 seats</text>
+<path d="M32 235H560V359H520V273H32Z" fill="#DCC59A" stroke="#8A6D3B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="262" y="261" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">Bar</text>
+<rect x="36" y="285" width="24" height="24" rx="2" fill="#8E97A8" stroke="#141B5C" stroke-width="2" />
+<text x="36" y="351" font-family="Arial, sans-serif" font-size="17" fill="#374151" text-anchor="start">pillar</text>
+<circle cx="82" cy="297" r="13" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<circle cx="114" cy="297" r="13" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<circle cx="146" cy="297" r="13" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<circle cx="200" cy="297" r="13" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<circle cx="242" cy="297" r="13" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<circle cx="284" cy="297" r="13" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<circle cx="326" cy="297" r="13" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<circle cx="382" cy="297" r="13" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<circle cx="418" cy="297" r="13" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<circle cx="454" cy="297" r="13" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<circle cx="490" cy="297" r="13" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<circle cx="586" cy="259" r="13" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<circle cx="586" cy="295" r="13" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<circle cx="586" cy="331" r="13" fill="#FFFFFF" stroke="#141B5C" stroke-width="2.5"/>
+<g id="you" transform="translate(61 133) scale(0.5666666666666667)"><circle cx="60" cy="60" r="58" fill="#1E2A8E" stroke="#D4AF37" stroke-width="5"/><text x="60" y="71" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="middle">You</text></g>
+<g id="avatar" transform="translate(296 133) scale(0.5666666666666667)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#141B5C" /><path d="M46 80V112M74 80V112M46 94H74" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#B47C4E" /><circle cx="41" cy="50" r="4.5" fill="#B47C4E"/><circle cx="79" cy="50" r="4.5" fill="#B47C4E"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#CF9A6C"/><path d="M41 52C42 62 46 74 60 74C74 74 78 62 79 52C76 57 70 56 60 56C50 56 44 57 41 52Z" fill="#1F1A1D" /><path d="M40 49C36 27 48 17 62 18C78 18 84 32 80 49C79 42 76 37 71 35C61 39 50 37 45 38C42 41 41 45 40 49Z" fill="#1F1A1D" /><circle cx="52" cy="48" r="2.4" fill="#3A2A24"/><circle cx="68" cy="48" r="2.4" fill="#3A2A24"/><path d="M54 62q6 4 12 0" fill="none" stroke="#F3E6DC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<path d="M372 167H460" fill="none" stroke="#1E2A8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+<text x="416" y="153" font-family="Arial, sans-serif" font-size="17" fill="#374151" text-anchor="middle">moves</text>
+<text x="264" y="173" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">Ramon</text>
+<g id="avatar" transform="translate(554 117) scale(0.4666666666666667)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#111827" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#E6BFA8" /><circle cx="41" cy="50" r="4.5" fill="#E6BFA8"/><circle cx="79" cy="50" r="4.5" fill="#E6BFA8"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#F8DFCF"/><path d="M40 49C36 27 48 17 62 18C78 18 84 32 80 49C79 42 76 37 71 35C61 39 50 37 45 38C42 41 41 45 40 49Z" fill="#C99A4B" /><circle cx="52" cy="48" r="2.4" fill="#3A2A24"/><circle cx="68" cy="48" r="2.4" fill="#3A2A24"/><path d="M54 60q6 5 12 0" fill="none" stroke="#3A2A24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<text x="546" y="193" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">Toby, at the door</text>
+<g id="card"><rect x="20" y="393" width="600" height="85" rx="12" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2" /><text x="38" y="424.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Far end: you</text><text x="38" y="452.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Three seats by the pillar. Walk there; do not glance there.</text></g>
+<g id="card"><rect x="20" y="490" width="600" height="85" rx="12" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2" /><text x="38" y="521.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Middle and door end: Ramon</text><text x="38" y="549.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">Eleven seats, the line of waiting guests and the entrance in view.</text></g>
+<g id="card"><rect x="20" y="587" width="600" height="108" rx="12" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2" /><text x="38" y="618.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Just inside the entrance: Toby</text><text x="38" y="646.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">He sees who comes in and who heads out. He looks back along the</text><text x="38" y="669.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">bar when the door is quiet.</text></g>
+</svg>

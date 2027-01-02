@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 484" role="img" aria-label="The same guest drawn twice with equal impairment bars; with caffeine added, his feeling awake bar is much longer">
+<title>The same guest drawn twice with equal impairment bars; with caffeine added, his feeling awake bar is much longer</title>
+<rect width="640" height="484" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">More awake, no less impaired</text></g>
+<rect x="20" y="61" width="294" height="366" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="167" y="95" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">Alcohol</text>
+<g id="avatar" transform="translate(107 111) scale(1)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#A9B58E" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#825033" /><circle cx="41" cy="50" r="4.5" fill="#825033"/><circle cx="79" cy="50" r="4.5" fill="#825033"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#A06A47"/><path d="M40 53C38 43 39 37 43 33C43 41 42 47 42 54ZM80 53C82 43 81 37 77 33C77 41 78 47 78 54Z" fill="#1F1A1D" /><path d="M48 48H56" fill="none" stroke="#1B1210" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><path d="M50 50H54" fill="none" stroke="#1B1210" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M64 48H72" fill="none" stroke="#1B1210" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><path d="M66 50H70" fill="none" stroke="#1B1210" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M54 61H66" fill="none" stroke="#1B1210" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<text x="40" y="265" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">How awake they feel</text>
+<rect x="40" y="277" width="254" height="28" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="40" y="277" width="63.5" height="28" rx="6" fill="#D4AF37" />
+<text x="40" y="345" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">How impaired they are</text>
+<rect x="40" y="357" width="254" height="28" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="40" y="357" width="203.2" height="28" rx="6" fill="#B3322A" />
+<rect x="326" y="61" width="294" height="366" rx="12" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="473" y="95" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#141B5C" text-anchor="middle">Alcohol plus caffeine</text>
+<g id="avatar" transform="translate(413 111) scale(1)"><circle cx="60" cy="60" r="58" fill="#E8EAF6"/><path d="M18 100C21 84 40 79 60 79C80 79 99 84 102 100A58 58 0 0 1 18 100Z" fill="#A9B58E" /><path d="M51 64H69V79C69 88 51 88 51 79Z" fill="#825033" /><circle cx="41" cy="50" r="4.5" fill="#825033"/><circle cx="79" cy="50" r="4.5" fill="#825033"/><ellipse cx="60" cy="48" rx="19" ry="23" fill="#A06A47"/><path d="M40 53C38 43 39 37 43 33C43 41 42 47 42 54ZM80 53C82 43 81 37 77 33C77 41 78 47 78 54Z" fill="#1F1A1D" /><circle cx="52" cy="48" r="2.4" fill="#1B1210"/><circle cx="68" cy="48" r="2.4" fill="#1B1210"/><path d="M54 60q6 5 12 0" fill="none" stroke="#1B1210" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="60" cy="60" r="58" fill="none" stroke="#C5CBD8" stroke-width="2"/></g>
+<text x="346" y="265" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">How awake they feel</text>
+<rect x="346" y="277" width="254" height="28" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="346" y="277" width="215.9" height="28" rx="6" fill="#D4AF37" />
+<text x="346" y="345" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">How impaired they are</text>
+<rect x="346" y="357" width="254" height="28" rx="6" fill="#FFFFFF" stroke="#C5CBD8" stroke-width="2" />
+<rect x="346" y="357" width="203.2" height="28" rx="6" fill="#B3322A" />
+<g id="note"><text x="320" y="456.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Bars show the idea only. They are not measurements.</text></g>
+</svg>

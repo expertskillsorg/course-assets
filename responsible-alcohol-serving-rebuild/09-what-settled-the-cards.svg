@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 429" role="img" aria-label="Bar chart of what decided each of ten practice cards">
+<title>Bar chart of what decided each of ten practice cards</title>
+<rect width="640" height="429" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">What settled the ten cards</text></g>
+<text x="20" y="81" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Dates</text>
+<rect x="20" y="91" width="360" height="26" rx="4" fill="#1E2A8E" />
+<text x="392" y="110" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">4: cards 2, 3, 5, 10</text>
+<text x="20" y="151" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Type of document</text>
+<rect x="20" y="161" width="270" height="26" rx="4" fill="#1E2A8E" />
+<text x="302" y="180" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">3: cards 7, 8, 9</text>
+<text x="20" y="221" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Face and answer</text>
+<rect x="20" y="231" width="90" height="26" rx="4" fill="#1E2A8E" />
+<text x="122" y="250" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">1: card 6</text>
+<text x="20" y="291" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Feel</text>
+<rect x="20" y="301" width="90" height="26" rx="4" fill="#1E2A8E" />
+<text x="122" y="320" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">1: card 4</text>
+<text x="20" y="361" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Nothing odd at all</text>
+<rect x="20" y="371" width="90" height="26" rx="4" fill="#3E9B6B" />
+<text x="122" y="390" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">1: card 1</text>
+<g id="b"></g>
+</svg>

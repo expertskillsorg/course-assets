@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 478" role="img" aria-label="state, city and house stop times compared">
+<title>state, city and house stop times compared</title>
+<rect width="640" height="478" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">When the layers differ, work to the stricter rule</text></g>
+<text x="150" y="77" font-family="Arial, sans-serif" font-size="17" fill="#374151" text-anchor="middle">10 pm</text>
+<path d="M150 89V297" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="262.5" y="77" font-family="Arial, sans-serif" font-size="17" fill="#374151" text-anchor="middle">11 pm</text>
+<path d="M262.5 89V297" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="77" font-family="Arial, sans-serif" font-size="17" fill="#374151" text-anchor="middle">12 am</text>
+<path d="M375 89V297" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="487.5" y="77" font-family="Arial, sans-serif" font-size="17" fill="#374151" text-anchor="middle">1 am</text>
+<path d="M487.5 89V297" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="600" y="77" font-family="Arial, sans-serif" font-size="17" fill="#374151" text-anchor="middle">2 am</text>
+<path d="M600 89V297" fill="none" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="24" y="133" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">State</text>
+<rect x="150" y="101" width="450" height="48" rx="6" fill="#3E9B6B" />
+<text x="166" y="132" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">until 2:00 am</text>
+<text x="24" y="199" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">City</text>
+<rect x="150" y="167" width="337.5" height="48" rx="6" fill="#D4AF37" />
+<text x="166" y="198" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">until 1:00 am</text>
+<text x="24" y="265" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">House</text>
+<rect x="150" y="233" width="309.4" height="48" rx="6" fill="#1E2A8E" />
+<text x="166" y="264" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">until 12:45 am</text>
+<path d="M459.375 87V303" fill="none" stroke="#B3322A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<g id="card"><rect x="20" y="315" width="600" height="85" rx="12" fill="#FAEAE8" stroke="#B3322A" stroke-width="2" /><text x="38" y="346.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#141B5C" text-anchor="start">Last pour: 12:45 am</text><text x="38" y="374.5" font-family="Arial, sans-serif" font-size="18" fill="#111827" text-anchor="start">All three rules are met only up to the red line.</text></g>
+<g id="note"><text x="320" y="427.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">Made-up times for a made-up bar. Yours are set by your state, your city</text><text x="320" y="450.5" font-family="Arial, sans-serif" font-size="18" fill="#374151" text-anchor="middle">and your license.</text></g>
+</svg>

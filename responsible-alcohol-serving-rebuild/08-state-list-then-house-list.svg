@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 499" role="img" aria-label="Nested boxes of accepted IDs">
+<title>Nested boxes of accepted IDs</title>
+<rect width="640" height="499" fill="#FFFFFF"/>
+<g id="title"><text x="320" y="37.5" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#141B5C" text-anchor="middle">Which IDs can you accept?</text></g>
+<rect x="20" y="59" width="600" height="420" rx="18" fill="#F5F7FC" stroke="#C5CBD8" stroke-width="2" />
+<text x="320" y="94.2" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#374151" text-anchor="middle">Everything guests will hand you</text>
+<rect x="60" y="113" width="520" height="346" rx="18" fill="#E8EAF6" stroke="#1E2A8E" stroke-width="2.5" />
+<text x="320" y="144.8" font-family="Arial, sans-serif" font-size="19" fill="#141B5C" text-anchor="middle">Your state’s list</text><text x="320" y="170.8" font-family="Arial, sans-serif" font-size="19" fill="#141B5C" text-anchor="middle">The legal limit. Never go outside it.</text>
+<rect x="110" y="187" width="420" height="252" rx="18" fill="#FBF6E3" stroke="#D4AF37" stroke-width="2.5" />
+<text x="320" y="218.8" font-family="Arial, sans-serif" font-size="19" fill="#141B5C" text-anchor="middle">What your house accepts</text><text x="320" y="244.8" font-family="Arial, sans-serif" font-size="19" fill="#141B5C" text-anchor="middle">Can be shorter. Can never be longer.</text>
+<rect x="160" y="261" width="320" height="156" rx="16" fill="#EAF5EF" stroke="#3E9B6B" stroke-width="2.5" />
+<text x="320" y="302.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="middle">Start with the common list:</text><text x="320" y="331.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="middle">State license or ID card</text><text x="320" y="360.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="middle">Passport</text><text x="320" y="389.3" font-family="Arial, sans-serif" font-size="19" fill="#111827" text-anchor="middle">US military ID</text>
+<g id="x"></g>
+</svg>
